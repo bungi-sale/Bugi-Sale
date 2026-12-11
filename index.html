@@ -205,12 +205,8 @@
     </div>
   </header>
 
-  <nav class="categories" id="categoryBar">
+    <nav class="categories" id="categoryBar">
     <button class="cat-btn active" data-cat="Todos">Todos</button>
-    <button class="cat-btn" data-cat="Casa & Cozinha">Casa & Cozinha</button>
-    <button class="cat-btn" data-cat="Eletrônicos">Eletrônicos</button>
-    <button class="cat-btn" data-cat="Beleza">Beleza</button>
-    <button class="cat-btn" data-cat="Moda">Moda</button>
   </nav>
 
   <main class="container">
@@ -240,11 +236,18 @@
         if (data.updatedAt) {
           document.getElementById("updateText").textContent = "Atualizado: " + data.updatedAt;
         }
+        buildCategoryButtons();
       } catch (e) {
         document.getElementById("countText").textContent = "Erro ao carregar produtos.json";
-        console.error(e);
       }
       render();
+    }
+
+    function buildCategoryButtons() {
+      const bar = document.getElementById("categoryBar");
+      const categoriasUnicas = [...new Set(allProducts.map(p => p.category).filter(Boolean))];
+      bar.innerHTML = `<button class="cat-btn active" data-cat="Todos">Todos (${allProducts.length})</button>` +
+        categoriasUnicas.map(cat => `<button class="cat-btn" data-cat="${cat}">${cat}</button>`).join("");
     }
 
     function render() {
@@ -259,7 +262,7 @@
       document.getElementById("countText").textContent = filtered.length + " oferta(s) encontrada(s)";
 
       if (filtered.length === 0) {
-        grid.innerHTML = '<div class="empty">Nenhum achadinho encontrado. Verifique se o robô já preencheu o produtos.json.</div>';
+        grid.innerHTML = '<div class="empty">Nenhum achadinho encontrado para essa busca.</div>';
         return;
       }
 
@@ -302,3 +305,4 @@
   </script>
 </body>
 </html>
+
