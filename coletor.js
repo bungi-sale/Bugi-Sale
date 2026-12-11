@@ -44,7 +44,13 @@ async function buscarCategoria(cat) {
     body: payload
   });
 
-  const json = await res.json();
+  const rawText = await res.text();
+  if (!rawText) {
+    console.error(`Resposta vazia (${res.status}) na categoria ${cat.nome}`);
+    return [];
+  }
+
+  const json = JSON.parse(rawText);
   if (json.errors) {
     console.error(`Erro na categoria ${cat.nome}:`, JSON.stringify(json.errors));
   }
