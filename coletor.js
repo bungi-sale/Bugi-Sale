@@ -21,7 +21,7 @@ async function buscarCategoria(cat) {
   const timestamp = Math.floor(Date.now() / 1000);
   const query = `
     query {
-      productOfferV2(keyword: "${cat.keyword}", listType: 1, sortType: 2, limit: 15) {
+      productOfferV2(keyword: "${cat.keyword}", listType: 1, sortType: 2, limit: 15, subIds: ["site-vitrine"]) {
         nodes {
           itemId
           productName
