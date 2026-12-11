@@ -1,8 +1,8 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const APP_ID = process.env.SHOPEE_APP_ID;
-const SECRET = process.env.SHOPEE_SECRET;
-const ENDPOINT = 'https://open-api.affiliate.shopee.com.br/graphql';
+const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
+const SECRET = (process.env.SHOPEE_SECRET || '').trim();
 const CATEGORIAS = [
  { nome: "Casa & Cozinha", keyword: "cozinha organizador" },
  { nome: "Eletrônicos", keyword: "fone bluetooth carregador" },
