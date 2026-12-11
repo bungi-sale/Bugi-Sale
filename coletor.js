@@ -3,8 +3,8 @@ const fs = require('fs');
 
 const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
 const SECRET = (process.env.SHOPEE_SECRET || '').trim();
-const ENDPOINT = ['https:/', 'https://shopee.com.br', 'graphql'].join('/');
-
+const host = ['open-api', 'affiliate', 'shopee', 'com', 'br'].join('.');
+const ENDPOINT = `https://${host}/graphql`;
 // Você pode adicionar ou editar quantas categorias quiser aqui (use 1 palavra simples)
 const CATEGORIAS = [
   { nome: "Casa & Cozinha", keyword: "cozinha" },
