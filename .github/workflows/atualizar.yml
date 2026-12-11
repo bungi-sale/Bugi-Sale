@@ -1,0 +1,24 @@
+name: Atualizar Ofertas Shopee
+on:
+ schedule:
+ - cron: '0 */3 * * *'
+ workflow_dispatch:
+jobs:
+ build:
+ runs-on: ubuntu-latest
+ steps:
+ - uses: actions/checkout@v4
+ - uses: actions/setup-node@v4
+ with:
+ node-version: '20'
+ - run: node coletor.js
+ env:
+ SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+ SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+ - name: Salvar JSON atualizado
+ run: |
+ git config user.name "Bot Vitrine"
+ git config user.email "bot@vitrine.com"
+ git add produtos.json
+ git commit -m "Atualiza ofertas" || exit 0
+ git push
