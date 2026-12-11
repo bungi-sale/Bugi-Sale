@@ -1,4 +1,815 @@
 {
-  "updatedAt": "11/12/2026, 10:03:04",
-  "items": []
+  "updatedAt": "11/12/2026, 10:18:09",
+  "items": [
+    {
+      "itemId": 22494456015,
+      "productName": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+      "priceMin": "24.87",
+      "priceDiscountRate": 49,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "offerLink": "https://s.shopee.com.br/8fUcJzotav",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 58214853079,
+      "productName": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+      "priceMin": "19.99",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+      "offerLink": "https://s.shopee.com.br/9AQsuumza2",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 40331456554,
+      "productName": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova ",
+      "priceMin": "20.37",
+      "priceDiscountRate": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
+      "offerLink": "https://s.shopee.com.br/907Sibncv1",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 22797412872,
+      "productName": "Balança Corporal Bioimpedância Profissional Bluetooth",
+      "priceMin": "25.82",
+      "priceDiscountRate": 74,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdt-lt6ul9keg9hf19",
+      "offerLink": "https://s.shopee.com.br/6q2y8cvsJc",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 58208889792,
+      "productName": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
+      "priceMin": "46.99",
+      "priceDiscountRate": 41,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mozd89yz0xdx96",
+      "offerLink": "https://s.shopee.com.br/6fjXwJwVeb",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 23098440348,
+      "productName": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
+      "priceMin": "33.99",
+      "priceDiscountRate": 66,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
+      "offerLink": "https://s.shopee.com.br/7AfoXEubdi",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 23798855636,
+      "productName": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
+      "priceMin": "20.99",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
+      "offerLink": "https://s.shopee.com.br/70MOKvvEyh",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 22793090494,
+      "productName": "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para Android / Ios iphone",
+      "priceMin": "21.99",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwghsqx5css501",
+      "offerLink": "https://s.shopee.com.br/7VIevqtKxo",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 54508095749,
+      "productName": "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop-Up para iOS E Android",
+      "priceMin": "39.98",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82608-mmfzk1001czo45",
+      "offerLink": "https://s.shopee.com.br/7KzEjXtyIn",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 22892686035,
+      "productName": "Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth",
+      "priceMin": "11.49",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkc-lpcgfnwj651k1e",
+      "offerLink": "https://s.shopee.com.br/7pvVKSs4Hu",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 22794271989,
+      "productName": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
+      "priceMin": "19.87",
+      "priceDiscountRate": 31,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mctjrn6q55a16e",
+      "offerLink": "https://s.shopee.com.br/7fc589shct",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 22593614484,
+      "productName": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "priceMin": "19.3",
+      "priceDiscountRate": 52,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
+      "offerLink": "https://s.shopee.com.br/5VXaYB0x1U",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 58270300105,
+      "productName": "X55 Fones De Ouvido Para Dormir Bluetooth 5.3 Sem Fio HiFi Estéreo Com Cancelamento De Ruído À Prova D'água Fone Es",
+      "priceMin": "23.98",
+      "priceDiscountRate": 52,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825an-muke6ixe92ps5b",
+      "offerLink": "https://s.shopee.com.br/5LEALs1aMT",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 19899586753,
+      "productName": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+      "priceMin": "42.89",
+      "priceDiscountRate": 78,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+      "offerLink": "https://s.shopee.com.br/5qAQwmzgLa",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 18598350302,
+      "productName": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
+      "priceMin": "46.99",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
+      "offerLink": "https://s.shopee.com.br/5fr0kU0JgZ",
+      "category": "Eletrônicos"
+    },
+    {
+      "itemId": 21235699753,
+      "productName": "Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes Profissionais Suaves",
+      "priceMin": "22.25",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6bx6xsx71f2",
+      "offerLink": "https://s.shopee.com.br/4Vf3Qvzh6x",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 23993471317,
+      "productName": "BB CreamBase/Corretivo com Esponja com Formato de Cogumelo Base Clareador Maquiagem Creme Clareador Cor Marfim e Natural",
+      "priceMin": "27.59",
+      "priceDiscountRate": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
+      "offerLink": "https://s.shopee.com.br/4fyTdEz3m0",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 49912454334,
+      "productName": "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabricado Estilo W Natural Macio",
+      "priceMin": "18.99",
+      "priceDiscountRate": 49,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpj7tsq5r0gb60",
+      "offerLink": "https://s.shopee.com.br/4qHtpXyQR3",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 15295040993,
+      "productName": "FADVAN Cílios Volume Formato YY 0,05 0,07 C D L M 6-15MM Olhos de Raposa Cílios Brasileiras",
+      "priceMin": "14.99",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6dhhwatj801",
+      "offerLink": "https://s.shopee.com.br/50bK1qxn66",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 21299677651,
+      "productName": "BB CreamBase/Corretivo com Esponja com Formato de Cogumelo Base Clareador Maquiagem Creme Clareador Cor Marfim e Natural",
+      "priceMin": "31.66",
+      "priceDiscountRate": 29,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reop-m817hciex8sg71",
+      "offerLink": "https://s.shopee.com.br/5AukE9x9l9",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 58254975674,
+      "productName": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
+      "priceMin": "11.99",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82620-mkjr5fqpg26e40",
+      "offerLink": "https://s.shopee.com.br/2gDPFZ6fpg",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 23698311645,
+      "productName": "Caneta de Sobrancelha Fio a Fio 4 Pontas maquiagem À Prova D'Água Preenche Falhas Natural Maquiagem",
+      "priceMin": "17.98",
+      "priceDiscountRate": 80,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+      "offerLink": "https://s.shopee.com.br/2qWpRs62Uj",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 58260720450,
+      "productName": "BB Cream Foundation/Concealer with Mushroom-Shaped Sponge Makeup Whitening Cream Martin Natural  HB2006",
+      "priceMin": "31.99",
+      "priceDiscountRate": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yk-mo94qpmn0j5y3a",
+      "offerLink": "https://s.shopee.com.br/30qFeB5P9m",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 19698719773,
+      "productName": "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viagem Organizador De Bagagem De Beleza yobel",
+      "priceMin": "15.33",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
+      "offerLink": "https://s.shopee.com.br/3B9fqU4lop",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 27819896650,
+      "productName": "XIUSUZAKI Cílios yy 3D 4D 5D 6D 7D 8D W Floração Automática Premade Volume Brasileiro Naturais Para Extensão De Cílios",
+      "priceMin": "9.99",
+      "priceDiscountRate": 92,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu2znzzjxa14e5",
+      "offerLink": "https://s.shopee.com.br/3LT62n48Ts",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 23792858001,
+      "productName": "Lápis para Olhos Delineador à Prova D'água - Carbon Black / Preto - Ruby Rose (HB050",
+      "priceMin": "12.98",
+      "priceDiscountRate": 10,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lh-mqy99jft3u2s24",
+      "offerLink": "https://s.shopee.com.br/3VmWF63V8v",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 13494334390,
+      "productName": "Cílios Fadvan W 4D Extensão De Cílios Alongamento W Novidade Volume Híbrido Maquiagem",
+      "priceMin": "21.99",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6eay68vm295",
+      "offerLink": "https://s.shopee.com.br/3g5wRP2rny",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 58257263745,
+      "productName": "New Show Cílios Postiços MINK Tufos sem Nó 20P+30P/40P+50P D Mix9-14mm-Extensão Profissional",
+      "priceMin": "18.98",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mm0zoiak42yse5",
+      "offerLink": "https://s.shopee.com.br/3qPMdi2ET1",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 43533277347,
+      "productName": "Bastão de sombra de olhos vibrante e de longa duração, à prova d’água e resistente a borrões com um único traço",
+      "priceMin": "15.53",
+      "priceDiscountRate": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134253-8259b-mrgqqti52vbg56",
+      "offerLink": "https://s.shopee.com.br/1Li1f7BkXY",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 22098760582,
+      "productName": "Extrato de Henna Pronto para Uso Desing Sobrancelha Henna Castanho Claro 15g Pigmento Dura Até 24h Na Pele",
+      "priceMin": "22.95",
+      "priceDiscountRate": 34,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-msa9tarhtpmvac",
+      "offerLink": "https://s.shopee.com.br/1W1RrQB7Cb",
+      "category": "Beleza"
+    },
+    {
+      "itemId": 20699758504,
+      "productName": "Guarda Chuva Automático Abre e Fecha Grande Reforçado Contra Vento Com Proteção Solar Blackout Haste Dupla Cabe na Bolsa",
+      "priceMin": "27",
+      "priceDiscountRate": 46,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-ma319xguvrkp75",
+      "offerLink": "https://s.shopee.com.br/7fc58AAN44",
+      "category": "Moda"
+    },
+    {
+      "itemId": 19698719773,
+      "productName": "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viagem Organizador De Bagagem De Beleza yobel",
+      "priceMin": "15.33",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
+      "offerLink": "https://s.shopee.com.br/3B9fqU4lop",
+      "category": "Moda"
+    },
+    {
+      "itemId": 22893111141,
+      "productName": "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100L",
+      "priceMin": "16.99",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzk5o3hhfa4e",
+      "offerLink": "https://s.shopee.com.br/7KzEjYBdk2",
+      "category": "Moda"
+    },
+    {
+      "itemId": 22693895539,
+      "productName": "Bolsa Térmica Portátil de Mão Lancheira Marmita Viagem Piquenique Prático",
+      "priceMin": "9.8",
+      "priceDiscountRate": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rep7-m8c1ubtcuibaae",
+      "offerLink": "https://s.shopee.com.br/7VIevrB0P5",
+      "category": "Moda"
+    },
+    {
+      "itemId": 23995790130,
+      "productName": "2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Transparente Cor Universal Praia Piscina Viajar Promoção",
+      "priceMin": "15.99",
+      "priceDiscountRate": 42,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82598-mtbzagotnri807",
+      "offerLink": "https://s.shopee.com.br/70MOKwCuQ0",
+      "category": "Moda"
+    },
+    {
+      "itemId": 21299241591,
+      "productName": "Rfid Mini Slim AlumíNio Auto POP Up Presente De AniversáRio Carteira Para Homens Porta CartãO",
+      "priceMin": "17.99",
+      "priceDiscountRate": 55,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aw-mvblgiaz92iqe9",
+      "offerLink": "https://s.shopee.com.br/7AfoXFCH53",
+      "category": "Moda"
+    },
+    {
+      "itemId": 58267301442,
+      "productName": "Mini Ferro De Passar Roupa Cabe Na Mala Bolsa Viagem Bivolt",
+      "priceMin": "27.42",
+      "priceDiscountRate": 45,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-msk9f4e14tmqd9",
+      "offerLink": "https://s.shopee.com.br/6fjXwKEB5y",
+      "category": "Moda"
+    },
+    {
+      "itemId": 19999299895,
+      "productName": "Bolsa Pochete Unissex Esportiva Sem Volume Compacta Leve impermeável porta celular porta garrafa",
+      "priceMin": "12.98",
+      "priceDiscountRate": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lwy27q27qmll8c",
+      "offerLink": "https://s.shopee.com.br/6fjXwKaFEV",
+      "category": "Moda"
+    },
+    {
+      "itemId": 20199094891,
+      "productName": "Bolsa de Viagem Mala Dobrável Capacidade Impermeável",
+      "priceMin": "14.69",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-mvyqzybl6ubmb9",
+      "offerLink": "https://s.shopee.com.br/907Sic5IMS",
+      "category": "Moda"
+    },
+    {
+      "itemId": 22198344930,
+      "productName": "Necessaire Bolsa masculino feminina de Viagem Organizador de Objetos de Higiene Pessoal Com Divisória 002",
+      "priceMin": "21",
+      "priceDiscountRate": 13,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5d-m7czzczu0cmu08",
+      "offerLink": "https://s.shopee.com.br/9AQsuv4f1V",
+      "category": "Moda"
+    },
+    {
+      "itemId": 58211424394,
+      "productName": "Kit 3 Bolsas Necessaires Washbag Transparente À Prova d’água",
+      "priceMin": "23.98",
+      "priceDiscountRate": 52,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
+      "offerLink": "https://s.shopee.com.br/8fUcK06Z2Q",
+      "category": "Moda"
+    },
+    {
+      "itemId": 58252152185,
+      "productName": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas",
+      "priceMin": "21.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zwr-mieih5tm8i6b73",
+      "offerLink": "https://s.shopee.com.br/8po2WJ5vhT",
+      "category": "Moda"
+    },
+    {
+      "itemId": 58257687130,
+      "productName": "Zíper de Conserto Universal e Reparo Instantâneo Sem Costura Prático Para Bolsa Mochila Malas",
+      "priceMin": "11.69",
+      "priceDiscountRate": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mnndy9qsm1aafa",
+      "offerLink": "https://s.shopee.com.br/8KrlvO7piO",
+      "category": "Moda"
+    },
+    {
+      "itemId": 23198950047,
+      "productName": "Mochila Reforçada Impermeável 45cm 25 Litros Notebook Masculina Feminina Escola Trabalho Faculdade",
+      "priceMin": "37.78",
+      "priceDiscountRate": 49,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824h7-mpl0gkmwesjyea",
+      "offerLink": "https://s.shopee.com.br/8VBC7h7CNR",
+      "category": "Moda"
+    },
+    {
+      "itemId": 18350470458,
+      "productName": "Mochila Bolsa Reforçada Notebook Resistente Trabalho Faculdade Coreana",
+      "priceMin": "29.8",
+      "priceDiscountRate": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkz9ur4r4lj3c1",
+      "offerLink": "https://s.shopee.com.br/80EvWm96OM",
+      "category": "Moda"
+    },
+    {
+      "itemId": 58207044987,
+      "productName": "Sutiã Adesivo Push up Invisível Sem Alças para Mulheres Reutilizáveis Com Capas de Mamilo para Vestidos Sem Costas",
+      "priceMin": "14.95",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mlx8757ulwxs8d",
+      "offerLink": "https://s.shopee.com.br/30qFeBwCYl",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 20133655928,
+      "productName": "1 Par Capa Protetora De Sapatos/Botas De Chuva De Silicone Reutilizável Antiderrapante M Promoção",
+      "priceMin": "13.59",
+      "priceDiscountRate": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/a9bb651305ced2f15daa035d6ab961ba",
+      "offerLink": "https://s.shopee.com.br/3VmWF6uIXs",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 22992945609,
+      "productName": "Capa Para Colchão Impermeavel Matelado Com Elastico",
+      "priceMin": "30.9",
+      "priceDiscountRate": 37,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltwjwwwq5uudff",
+      "offerLink": "https://s.shopee.com.br/3LT62nuvsr",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 22298716184,
+      "productName": "TOYADENT PRO Escova de Dental Com Cerdas Premium Alemãs da Pedex +Capa Protetora",
+      "priceMin": "17.9",
+      "priceDiscountRate": 40,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mo3mmcjo6bk26f",
+      "offerLink": "https://s.shopee.com.br/3qPMdit1ry",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58250594114,
+      "productName": "Capa Capinha Silicone Aveludada Cor PRETO BRANCO Para iPhone XR 11 12 13 14 15 16 17 PRO MAX PLUS",
+      "priceMin": "9.99",
+      "priceDiscountRate": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-820m0-mn5zwa9a639d3f",
+      "offerLink": "https://s.shopee.com.br/3g5wRPtfCx",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 23498317667,
+      "productName": "Capa De Cadeira Lisas Kit Com 2 4 E 6 Capas Com Elástico",
+      "priceMin": "19.9",
+      "priceDiscountRate": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztk-mkvdv64qw9vld3",
+      "offerLink": "https://s.shopee.com.br/6fjY0viF7Y",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 20597689349,
+      "productName": "Protetor Impermeável Capa Colchão Matelada Cama Quarto Berço, Solteiro, Casal, Queen, King com Elástico",
+      "priceMin": "27.9",
+      "priceDiscountRate": 37,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m97a2cdipgcic6",
+      "offerLink": "https://s.shopee.com.br/6q2yDEhbmb",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 23995790130,
+      "productName": "2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Transparente Cor Universal Praia Piscina Viajar Promoção",
+      "priceMin": "15.99",
+      "priceDiscountRate": 42,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82598-mtbzagotnri807",
+      "offerLink": "https://s.shopee.com.br/70MOPXgyRe",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 22197552043,
+      "productName": "Capa Protetor de Colchão Box Matelado Impermeável Varias Cores Promoção",
+      "priceMin": "35.9",
+      "priceDiscountRate": 31,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjg19lbzelmr5f",
+      "offerLink": "https://s.shopee.com.br/7AfobqgL6h",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 43768709346,
+      "productName": "Capa de Porta Natal Decoração de Natal Tecido Sublimado C/Elástico 0,85x2,10m Enfeite de Porta Natal",
+      "priceMin": "39.88",
+      "priceDiscountRate": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-muc84raf6aype1",
+      "offerLink": "https://s.shopee.com.br/7KzEo9fhlk",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58266908272,
+      "productName": "BGM—Capinha Case Silicone Aveludada Para capinha iphone 11 12 13 14 15 16 Pro Max Premium",
+      "priceMin": "17.1",
+      "priceDiscountRate": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b7-msbnf70zxfk90a",
+      "offerLink": "https://s.shopee.com.br/7VIf0Sf4Qn",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58216946431,
+      "productName": "BGM—Capinha Case Silicone Aveludada Para capinha iphone 18 Pro Max /17 Pro Max Premium",
+      "priceMin": "16.45",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259y-msbvor6ixyq17c",
+      "offerLink": "https://s.shopee.com.br/7fc5CleR5q",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58257659517,
+      "productName": "Capa Capinha Magnética Space Transparente Anti Impacto TPU Case Apple IPhone 11 12 13 14 15 16 17 Pro Max 17 Air 7 8 XR",
+      "priceMin": "9.99",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mm9pu77ilgcmd7",
+      "offerLink": "https://s.shopee.com.br/7pvVP4dnkt",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58203885743,
+      "productName": "Protetor Impermeável Capa De Colchão Matelado Ultrassônico Com Elástico",
+      "priceMin": "31.43",
+      "priceDiscountRate": 37,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsy6h4fn477e6",
+      "offerLink": "https://s.shopee.com.br/5LEAQTnJpQ",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58203881254,
+      "productName": "Capa Protetora Impermeável Com Elástico Colchão Cama Matelado",
+      "priceMin": "31.43",
+      "priceDiscountRate": 37,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsy6h4hqyv5c8",
+      "offerLink": "https://s.shopee.com.br/5VXacmmgUT",
+      "category": "Celulares & Acessórios"
+    },
+    {
+      "itemId": 58265543926,
+      "productName": "Fatiador de Legumes com Lâmina de Aço Inoxidável, Cabo de Madeira, Corta Couve e Repolho Fino e Abridor de Garrafas",
+      "priceMin": "11.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a7-mrhe2nmogoi416",
+      "offerLink": "https://s.shopee.com.br/7pvVKTVnrc",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 22192647025,
+      "productName": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
+      "priceMin": "29.98",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "offerLink": "https://s.shopee.com.br/7fc58AWRCb",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 58256909383,
+      "productName": "Abridor De Latas 3 Em 1 Garrafas Aço Inox Profissional Casa",
+      "priceMin": "18.49",
+      "priceDiscountRate": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mls74xl1upz4d4",
+      "offerLink": "https://s.shopee.com.br/7VIevrX4Xa",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 58201874378,
+      "productName": "Tampa com canudo para Copo Termico 1200ML, com canudo Flip para Drinks (NAO VEM COPO)",
+      "priceMin": "10",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
+      "offerLink": "https://s.shopee.com.br/7KzEjYXhsZ",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 52858085838,
+      "productName": "Garrafa Térmica Cabo Madeira Para Café 1l",
+      "priceMin": "44.99",
+      "priceDiscountRate": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+      "offerLink": "https://s.shopee.com.br/7AfoXFYLDY",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 58218336342,
+      "productName": "Descascador de legumes premium com lâmina de aço inoxidável cabo de madeira e abridor de garrafas",
+      "priceMin": "13.98",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mt8m4yhvls0387",
+      "offerLink": "https://s.shopee.com.br/70MOKwYyYX",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 45963749827,
+      "productName": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "priceMin": "34.98",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "offerLink": "https://s.shopee.com.br/6q2y8dZbtW",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 19999299895,
+      "productName": "Bolsa Pochete Unissex Esportiva Sem Volume Compacta Leve impermeável porta celular porta garrafa",
+      "priceMin": "12.98",
+      "priceDiscountRate": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lwy27q27qmll8c",
+      "offerLink": "https://s.shopee.com.br/6fjXwKaFEV",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 22319639419,
+      "productName": "Pulverizador E Borrifador Pressão Manual Para Garrafa Pet Adaptável Pulverizador De Espuma Borrifador De Água",
+      "priceMin": "12.15",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-23010-d9jrkqt7hlmv40",
+      "offerLink": "https://s.shopee.com.br/3qPMZ7l1yy",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 55666184367,
+      "productName": "ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 Grande Capacidade com 2 Formas de Beber para Viagem e Esporte",
+      "priceMin": "44.98",
+      "priceDiscountRate": 55,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-muvpgy6h648z59",
+      "offerLink": "https://s.shopee.com.br/3g5wMolfJx",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 26980788215,
+      "productName": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
+      "priceMin": "34.98",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
+      "offerLink": "https://s.shopee.com.br/3VmWAVmIew",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 23297249063,
+      "productName": "Abridor De Latas E Garrafas Aço Inox Profissional Casa Envio Imediato",
+      "priceMin": "20.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m8vn94a9lonxfb",
+      "offerLink": "https://s.shopee.com.br/3LT5yCmvzv",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 58255822645,
+      "productName": "Garrafa Térmica Alça Academia Inox 350ml/600ml/800ml/1000ml",
+      "priceMin": "31.99",
+      "priceDiscountRate": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mp9r35av9wjq14",
+      "offerLink": "https://s.shopee.com.br/3B9fltnZKu",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 22099191110,
+      "productName": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
+      "priceMin": "27.98",
+      "priceDiscountRate": 76,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+      "offerLink": "https://s.shopee.com.br/30qFZaoCft",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 7395263805,
+      "productName": "Escovas para limpar garrafa  e mamadeiras (1 PÇ OU 2 PÇ'S)",
+      "priceMin": "7",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/b5796d198684bb9ae7f5e1f31a6bfd97",
+      "offerLink": "https://s.shopee.com.br/2qWpNHoq0s",
+      "category": "Fitness & Saúde"
+    },
+    {
+      "itemId": 22099046331,
+      "productName": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+      "priceMin": "11.45",
+      "priceDiscountRate": 73,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+      "offerLink": "https://s.shopee.com.br/9fN9aSJ9Me",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 21797631048,
+      "productName": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+      "priceMin": "19.98",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
+      "offerLink": "https://s.shopee.com.br/9pgZmlIW1h",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 23093960843,
+      "productName": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
+      "priceMin": "11.45",
+      "priceDiscountRate": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
+      "offerLink": "https://s.shopee.com.br/9KkJBqKQ2c",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 58203349505,
+      "productName": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
+      "priceMin": "17.53",
+      "priceDiscountRate": 2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
+      "offerLink": "https://s.shopee.com.br/9V3jO9Jmhf",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 23694425028,
+      "productName": "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Para Sapatos Calçados a",
+      "priceMin": "39.99",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvo-mcb1mf1khcohec",
+      "offerLink": "https://s.shopee.com.br/AKcqNgGc0q",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 58258562285,
+      "productName": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
+      "priceMin": "15.99",
+      "priceDiscountRate": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
+      "offerLink": "https://s.shopee.com.br/AUwGZzFyft",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 22993575936,
+      "productName": "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escolar",
+      "priceMin": "11.89",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3njv00ndrugd2",
+      "offerLink": "https://s.shopee.com.br/9zzzz4Hsgo",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 20197726295,
+      "productName": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
+      "priceMin": "15.99",
+      "priceDiscountRate": 73,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
+      "offerLink": "https://s.shopee.com.br/AAJQBNHFLr",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 19999844971,
+      "productName": "Suporte De Parede Banheiro Caixa Organizadora De Papel Higiênico Sem Furar Parede",
+      "priceMin": "23.99",
+      "priceDiscountRate": 52,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdapuoptm52q5b",
+      "offerLink": "https://s.shopee.com.br/5fr0p6YNU0",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 23096150316,
+      "productName": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+      "priceMin": "9.89",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
+      "offerLink": "https://s.shopee.com.br/5qAR1PXk93",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 19698719773,
+      "productName": "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viagem Organizador De Bagagem De Beleza yobel",
+      "priceMin": "15.33",
+      "priceDiscountRate": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
+      "offerLink": "https://s.shopee.com.br/5LEAQUZe9y",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 22893111141,
+      "productName": "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100L",
+      "priceMin": "16.99",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzk5o3hhfa4e",
+      "offerLink": "https://s.shopee.com.br/5VXacnZ0p1",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 58268277624,
+      "productName": "Suporte De Parede Para Banheiro Caixa Organizadora Papel Higiênico Sem Furar TRANSPARENTE",
+      "priceMin": "19.99",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-muc1k6a5xu6870",
+      "offerLink": "https://s.shopee.com.br/6L6hcKVq8C",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 46360468172,
+      "productName": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+      "priceMin": "39.99",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
+      "offerLink": "https://s.shopee.com.br/6VQ7odVCnF",
+      "category": "Papelaria & Escritório"
+    },
+    {
+      "itemId": 23398892792,
+      "productName": "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritório",
+      "priceMin": "11.88",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meligd367qipdc",
+      "offerLink": "https://s.shopee.com.br/60TrDiX6oA",
+      "category": "Papelaria & Escritório"
+    }
+  ]
 }
