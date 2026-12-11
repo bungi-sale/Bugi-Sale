@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achadinhos & Ofertas do Dia</title>
+  <title>Bugi Sale | Achadinhos & Ofertas</title>
   <style>
     :root {
       --primary: #ee4d2d;
@@ -179,6 +179,25 @@
 
     .btn-buy:hover { background: var(--primary-dark); }
 
+    .btn-copy {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: #f0f0f0;
+      color: #333333;
+      border: 1px solid #dcdcdc;
+      padding: 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 6px;
+    }
+
+    .btn-copy:hover { background: #e4e4e4; }
+    .btn-copy.copied { background: #25d366; color: white; border-color: #25d366; }
+
     .empty {
       text-align: center;
       padding: 40px;
@@ -199,13 +218,13 @@
 <body>
 
   <header>
-    <h1>Achadinhos da Shopee</h1>
+    <h1>Bugi Sale | Achadinhos</h1>
     <div class="search-box">
       <input type="text" id="searchInput" placeholder="Buscar produto (ex: fone, garrafa, cozinha)..." />
     </div>
   </header>
 
-    <nav class="categories" id="categoryBar">
+  <nav class="categories" id="categoryBar">
     <button class="cat-btn active" data-cat="Todos">Todos</button>
   </nav>
 
@@ -226,6 +245,14 @@
     let allProducts = [];
     let currentCategory = "Todos";
     let searchTerm = "";
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("admin") === "1") {
+      localStorage.setItem("bugisale_admin", "true");
+    } else if (params.get("admin") === "0") {
+      localStorage.removeItem("bugisale_admin");
+    }
+    const isAdmin = localStorage.getItem("bugisale_admin") === "true";
 
     async function loadProducts() {
       try {
@@ -250,6 +277,27 @@
         categoriasUnicas.map(cat => `<button class="cat-btn" data-cat="${cat}">${cat}</button>`).join("");
     }
 
+    function copyPost(btn, index) {
+      const p = window.currentFiltered[index];
+      if (!p) return;
+
+      const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
+      const discount = Number(p.priceDiscountRate || 0);
+      const discountLine = discount > 0 ? `\n📉 Desconto de ${discount}% OFF!` : "";
+
+      const texto = `🔥 ACHADINHO DO DIA!\n\n🛍️ ${p.productName}${discountLine}\n💰 Por apenas R$ ${price}\n\n👉 Compre aqui:\n${p.offerLink}\n\n⚠️ O preço pode mudar a qualquer momento!`;
+
+      navigator.clipboard.writeText(texto).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = "Post Copiado!";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove("copied");
+        }, 2000);
+      });
+    }
+
     function render() {
       const grid = document.getElementById("productGrid");
       const filtered = allProducts.filter(p => {
@@ -259,6 +307,7 @@
         return matchCat && matchSearch;
       });
 
+      window.currentFiltered = filtered;
       document.getElementById("countText").textContent = filtered.length + " oferta(s) encontrada(s)";
 
       if (filtered.length === 0) {
@@ -266,15 +315,19 @@
         return;
       }
 
-      grid.innerHTML = filtered.map(p => {
+      grid.innerHTML = filtered.map((p, idx) => {
         const discount = Number(p.priceDiscountRate || 0);
         const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
-        const img = p.imageUrl || "https://placehold.co";
+        const img = p.imageUrl || "https://placehold.co/300x300?text=Oferta";
         const link = p.offerLink || "#";
+        const adminButton = isAdmin
+          ? `<button type="button" class="btn-copy" onclick="copyPost(this, ${idx})">Copiar Post Pronto</button>`
+          : "";
+
         return `
           <article class="card">
             ${discount > 0 ? `<span class="badge">-${discount}% OFF</span>` : ""}
-            <img src="${img}" alt="${p.productName}" loading="lazy" onerror="this.src='https://placehold.co'" />
+            <img src="${img}" alt="${p.productName}" loading="lazy" onerror="this.src='https://placehold.co/300x300?text=Oferta'" />
             <div class="card-body">
               <span class="cat-tag">${p.category || "Oferta"}</span>
               <h2 class="card-title">${p.productName}</h2>
@@ -282,6 +335,7 @@
               <a href="${link}" target="_blank" rel="nofollow sponsored noopener" class="btn-buy">
                 Pegar Promoção
               </a>
+              ${adminButton}
             </div>
           </article>
         `;
@@ -301,79 +355,6 @@
       render();
     });
 
-    loadProducts();
-  </script>
-</body>
-</html>
-  <script>
-    let allProducts = [];
-    let currentCategory = "Todos";
-    let searchTerm = "";
-
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("admin") === "1") localStorage.setItem("bugisale_admin", "true");
-    if (params.get("admin") === "0") localStorage.removeItem("bugisale_admin");
-    const isAdmin = localStorage.getItem("bugisale_admin") === "true";
-
-    async function loadProducts() {
-      try {
-        const res = await fetch("./produtos.json?v=" + Date.now());
-        const data = await res.json();
-        allProducts = Array.isArray(data) ? data : (data.items || []);
-        if (data.updatedAt) document.getElementById("updateText").textContent = "Atualizado: " + data.updatedAt;
-        const bar = document.getElementById("categoryBar");
-        const cats = [...new Set(allProducts.map(p => p.category).filter(Boolean))];
-        bar.innerHTML = `<button class="cat-btn active" data-cat="Todos">Todos (${allProducts.length})</button>` +
-          cats.map(c => `<button class="cat-btn" data-cat="${c}">${c}</button>`).join("");
-      } catch (e) {
-        document.getElementById("countText").textContent = "Erro ao carregar produtos.json";
-      }
-      render();
-    }
-
-    function copyPost(btn, idx) {
-      const p = window.currentFiltered[idx];
-      if (!p) return;
-      const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
-      const desc = Number(p.priceDiscountRate || 0) > 0 ? `\n📉 ${p.priceDiscountRate}% OFF!` : "";
-      const txt = `🔥 ACHADINHO DO DIA!\n\n🛍️ ${p.productName}${desc}\n💰 Por apenas R$ ${price}\n\n👉 Compre aqui:\n${p.offerLink}`;
-      navigator.clipboard.writeText(txt).then(() => {
-        btn.textContent = "Copiado!";
-        btn.style.background = "#25d366";
-        btn.style.color = "#fff";
-        setTimeout(() => { btn.textContent = "Copiar Post Pronto"; btn.style.background = ""; btn.style.color = ""; }, 2000);
-      });
-    }
-
-    function render() {
-      const grid = document.getElementById("productGrid");
-      const filtered = allProducts.filter(p => (currentCategory === "Todos" || p.category === currentCategory) && (p.productName || "").toLowerCase().includes(searchTerm.toLowerCase()));
-      window.currentFiltered = filtered;
-      document.getElementById("countText").textContent = filtered.length + " oferta(s)";
-      if (!filtered.length) { grid.innerHTML = '<div class="empty">Nenhum produto encontrado.</div>'; return; }
-      grid.innerHTML = filtered.map((p, idx) => `
-        <article class="card">
-          ${Number(p.priceDiscountRate || 0) > 0 ? `<span class="badge">-${p.priceDiscountRate}% OFF</span>` : ""}
-          <img src="${p.imageUrl}" alt="${p.productName}" loading="lazy" />
-          <div class="card-body">
-            <span class="cat-tag">${p.category || "Oferta"}</span>
-            <h2 class="card-title">${p.productName}</h2>
-            <div class="price">R$ ${Number(p.priceMin || 0).toFixed(2).replace(".", ",")}</div>
-            <a href="${p.offerLink}" target="_blank" rel="nofollow sponsored noopener" class="btn-buy">Pegar Promoção</a>
-            ${isAdmin ? `<button type="button" onclick="copyPost(this, ${idx})" style="margin-top:6px;width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;background:#f0f0f0;font-weight:600;font-size:0.8rem;cursor:pointer;">Copiar Post Pronto</button>` : ""}
-          </div>
-        </article>`).join("");
-    }
-
-    document.getElementById("categoryBar").addEventListener("click", (e) => {
-      if (!e.target.classList.contains("cat-btn")) return;
-      document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
-      e.target.classList.add("active");
-      currentCategory = e.target.dataset.cat;
-      render();
-    });
-
-    document.getElementById("searchInput").addEventListener("input", (e) => { searchTerm = e.target.value; render(); });
     loadProducts();
   </script>
 </body>
