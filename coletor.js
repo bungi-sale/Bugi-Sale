@@ -5,7 +5,7 @@ const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
 const SECRET = (process.env.SHOPEE_SECRET || '').trim();
 const host = ['open-api', 'affiliate', 'shopee', 'com', 'br'].join('.');
 const ENDPOINT = `https://${host}/graphql`;
-// Você pode adicionar ou editar quantas categorias quiser aqui (use 1 palavra simples)
+
 const CATEGORIAS = [
   { nome: "Casa & Cozinha", keyword: "cozinha" },
   { nome: "Eletrônicos", keyword: "bluetooth" },
@@ -17,11 +17,13 @@ const CATEGORIAS = [
   { nome: "Papelaria & Escritório", keyword: "organizador" }
 ];
 
+const esperar = (ms) => new Promise(r => setTimeout(r, ms));
+
 async function buscarCategoria(cat) {
   const timestamp = Math.floor(Date.now() / 1000);
   const query = `
     query {
-      productOfferV2(keyword: "${cat.keyword}", listType: 1, sortType: 2, limit: 15, subIds: ["site-vitrine"]) {
+      productOfferV2(keyword: "${cat.keyword}", listType: 1, sortType: 2, limit: 15) {
         nodes {
           itemId
           productName
@@ -50,19 +52,31 @@ async function buscarCategoria(cat) {
   });
 
   const rawText = await res.text();
-  if (!rawText) return [];
+  if (!rawText) {
+    console.log(`${cat.nome}: Resposta vazia (HTTP ${res.status})`);
+    return [];
+  }
 
   const json = JSON.parse(rawText);
+  if (json.errors) {
+    console.log(`${cat.nome} ERRO API:`, JSON.stringify(json.errors));
+  }
   const nodes = json?.data?.productOfferV2?.nodes || [];
   console.log(`${cat.nome}: ${nodes.length} produtos encontrados`);
   return nodes.map(item => ({ ...item, category: cat.nome }));
 }
 
 async function main() {
+  if (!APP_ID || !SECRET) {
+    console.error("ERRO: SHOPEE_APP_ID ou SHOPEE_SECRET vazios!");
+    process.exit(1);
+  }
+
   let todosProdutos = [];
   for (const cat of CATEGORIAS) {
     const itens = await buscarCategoria(cat);
     todosProdutos = todosProdutos.concat(itens);
+    await esperar(1200);
   }
 
   const saida = {
