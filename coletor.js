@@ -3,7 +3,7 @@ const fs = require('fs');
 
 const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
 const SECRET = (process.env.SHOPEE_SECRET || '').trim();
-const ENDPOINT = 'https://shopee.com.br';
+const ENDPOINT = 'https://' + 'https://shopee.com.br' + '/graphql';
 
 // Você pode adicionar ou editar quantas categorias quiser aqui (use 1 palavra simples)
 const CATEGORIAS = [
