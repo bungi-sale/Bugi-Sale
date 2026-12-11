@@ -3,7 +3,7 @@ const fs = require('fs');
 
 const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
 const SECRET = (process.env.SHOPEE_SECRET || '').trim();
-const ENDPOINT = 'https://shopee.com.br';
+const ENDPOINT = 'https://open-api.affiliate.shopee.com.br/graphql';
 
 const CATEGORIAS = [
   { nome: "Casa & Cozinha", keyword: "cozinha organizador" },
