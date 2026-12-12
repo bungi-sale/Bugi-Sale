@@ -30,10 +30,7 @@
 
     header h1 { font-size: 1.5rem; margin-bottom: 12px; }
 
-    .search-box {
-      max-width: 600px;
-      margin: 0 auto;
-    }
+    .search-box { max-width: 600px; margin: 0 auto; }
 
     .search-box input {
       width: 100%;
@@ -74,11 +71,7 @@
       border-color: var(--primary);
     }
 
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 16px 40px;
-    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 
     .status-bar {
       font-size: 0.85rem;
@@ -132,12 +125,7 @@
       background: #eee;
     }
 
-    .card-body {
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-    }
+    .card-body { padding: 12px; display: flex; flex-direction: column; flex-grow: 1; }
 
     .cat-tag {
       font-size: 0.7rem;
@@ -157,12 +145,7 @@
       flex-grow: 1;
     }
 
-    .price {
-      font-size: 1.25rem;
-      font-weight: bold;
-      color: var(--primary);
-      margin-bottom: 10px;
-    }
+    .price { font-size: 1.25rem; font-weight: bold; color: var(--primary); margin-bottom: 10px; }
 
     .btn-buy {
       display: block;
@@ -198,12 +181,23 @@
     .btn-copy:hover { background: #e4e4e4; }
     .btn-copy.copied { background: #25d366; color: white; border-color: #25d366; }
 
-    .empty {
-      text-align: center;
-      padding: 40px;
-      color: var(--muted);
-      grid-column: 1 / -1;
+    .load-more-wrap { text-align: center; margin-top: 24px; }
+
+    .btn-load-more {
+      background: white;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
     }
+
+    .btn-load-more:hover { background: var(--primary); color: white; }
+
+    .empty { text-align: center; padding: 40px; color: var(--muted); grid-column: 1 / -1; }
 
     footer {
       text-align: center;
@@ -234,6 +228,9 @@
       <span id="updateText"></span>
     </div>
     <div class="grid" id="productGrid"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display: none;">
+      <button type="button" class="btn-load-more" id="loadMoreBtn">Carregar mais produtos</button>
+    </div>
   </main>
 
   <footer>
@@ -242,9 +239,11 @@
   </footer>
 
   <script>
+    const PAGE_SIZE = 24;
     let allProducts = [];
     let currentCategory = "Todos";
     let searchTerm = "";
+    let visibleCount = PAGE_SIZE;
 
     const params = new URLSearchParams(window.location.search);
     if (params.get("admin") === "1") {
@@ -300,6 +299,9 @@
 
     function render() {
       const grid = document.getElementById("productGrid");
+      const loadMoreWrap = document.getElementById("loadMoreWrap");
+      const loadMoreBtn = document.getElementById("loadMoreBtn");
+
       const filtered = allProducts.filter(p => {
         const matchCat = currentCategory === "Todos" || p.category === currentCategory;
         const name = (p.productName || "").toLowerCase();
@@ -308,14 +310,19 @@
       });
 
       window.currentFiltered = filtered;
-      document.getElementById("countText").textContent = filtered.length + " oferta(s) encontrada(s)";
+      const slice = filtered.slice(0, visibleCount);
+      document.getElementById("countText").textContent =
+        filtered.length > 0
+          ? `Mostrando ${slice.length} de ${filtered.length} oferta(s)`
+          : "0 oferta(s) encontrada(s)";
 
       if (filtered.length === 0) {
         grid.innerHTML = '<div class="empty">Nenhum achadinho encontrado para essa busca.</div>';
+        loadMoreWrap.style.display = "none";
         return;
       }
 
-      grid.innerHTML = filtered.map((p, idx) => {
+      grid.innerHTML = slice.map((p, idx) => {
         const discount = Number(p.priceDiscountRate || 0);
         const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
         const img = p.imageUrl || "https://placehold.co/300x300?text=Oferta";
@@ -340,18 +347,33 @@
           </article>
         `;
       }).join("");
+
+      const restantes = filtered.length - slice.length;
+      if (restantes > 0) {
+        loadMoreWrap.style.display = "block";
+        loadMoreBtn.textContent = `Carregar mais produtos (${restantes} restantes)`;
+      } else {
+        loadMoreWrap.style.display = "none";
+      }
     }
+
+    document.getElementById("loadMoreBtn").addEventListener("click", () => {
+      visibleCount += PAGE_SIZE;
+      render();
+    });
 
     document.getElementById("categoryBar").addEventListener("click", (e) => {
       if (!e.target.classList.contains("cat-btn")) return;
       document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
       e.target.classList.add("active");
       currentCategory = e.target.dataset.cat;
+      visibleCount = PAGE_SIZE;
       render();
     });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchTerm = e.target.value;
+      visibleCount = PAGE_SIZE;
       render();
     });
 
