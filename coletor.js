@@ -112,7 +112,7 @@ async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
 
       const query = `
         query {
-          productOfferV2(keyword: "${kw}", limit: 50, page: ${page}, subIds: ["site-vitrine"]) {
+          productOfferV2(keyword: "${kw}", limit: 50, page: ${page}) {
             nodes {
               itemId
               productName
@@ -172,7 +172,7 @@ function carregarExistentes() {
 }
 
 async function main() {
-  console.log("INICIANDO COLETOR V5 (meta: 55 por categoria)");
+  console.log("INICIANDO COLETOR V6 (sem subIds em productOfferV2 - meta: 55 por categoria)");
   if (!APP_ID || !SECRET) {
     console.error("ERRO: SHOPEE_APP_ID ou SHOPEE_SECRET vazios!");
     process.exit(1);
