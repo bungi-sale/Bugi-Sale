@@ -7,6 +7,7 @@ const host = ['open-api', 'affiliate', 'shopee', 'com', 'br'].join('.');
 const ENDPOINT = `https://${host}/graphql`;
 
 const LIMITE_POR_CATEGORIA = 45;
+const PAGINAS_POR_KEYWORD = 2;
 const MAX_REVALIDACOES_POR_RODADA = 40;
 const FALHAS_PARA_REMOVER = 3;
 
@@ -14,81 +15,61 @@ const CATEGORIAS = [
   {
     nome: "Casa & Cozinha",
     keywords: ["panela", "pote hermetico", "escorredor louca", "fritadeira", "porta tempero", "prateleira banheiro", "sapateira"],
-    incluir: ["cozinha", "panela", "pote", "talher", "fritadeira", "air fryer", "liquidificador", "copo", "prato", "escorredor", "utensilio", "forma", "jarra", "tempero", "shampoo", "banheiro", "sapateira", "guarda roupa", "cobertor"],
-    excluir: ["capinha", "pelicula", "maquiagem", "tenis"]
+    excluir: ["capinha", "pelicula", "maquiagem", "tenis", "racao"]
   },
   {
     nome: "Eletrônicos",
     keywords: ["fone bluetooth", "caixa de som", "smartwatch", "mouse sem fio", "teclado mecanico"],
-    incluir: ["fone", "headset", "caixa de som", "smartwatch", "relogio inteligente", "teclado", "mouse", "microfone", "bluetooth", "tws", "lampada", "camera"],
-    excluir: ["capinha", "pelicula", "adesivo"]
+    excluir: ["capinha", "pelicula", "adesivo", "roupa"]
   },
   {
     nome: "Beleza",
     keywords: ["maquiagem", "batom", "perfume", "hidratante facial", "pincel maquiagem"],
-    incluir: ["batom", "base", "rimel", "mascara", "sombra", "blush", "pincel", "serum", "hidratante", "perfume", "gloss", "maquiagem", "skincare", "protetor solar", "oleo capilar", "esponja"],
-    excluir: ["maleta vazia", "parede", "banheiro"]
+    excluir: ["maleta vazia", "parede", "banheiro", "sapateira"]
   },
   {
     nome: "Moda",
     keywords: ["bolsa feminina", "mochila", "vestido", "camiseta", "calca jeans"],
-    incluir: ["bolsa", "mochila", "carteira", "vestido", "blusa", "calca", "jaqueta", "camiseta", "short", "saia", "conjunto"],
-    excluir: ["ferramenta", "maquiagem", "cobertor", "guarda roupa"]
+    excluir: ["ferramenta", "maquiagem", "cobertor", "guarda roupa", "cachorro", "gato"]
   },
   {
     nome: "Calçados",
     keywords: ["tenis", "sandalia", "chinelo", "bota", "rasteirinha"],
-    incluir: ["tenis", "sandalia", "chinelo", "bota", "rasteirinha", "sapatilha", "sapato", "papete", "tamanco", "calcado"],
     excluir: ["palmilha", "cadarco", "sapateira", "prateleira"]
   },
   {
     nome: "Celulares & Acessórios",
     keywords: ["carregador celular", "cabo usb", "power bank", "capinha celular", "pelicula vidro"],
-    incluir: ["carregador", "cabo", "usb", "type c", "tipo c", "capinha", "pelicula", "power bank", "suporte celular", "iphone", "samsung", "xiaomi"],
-    excluir: ["cadeira", "shampoo", "banheiro"]
+    excluir: ["cadeira", "shampoo", "banheiro", "sapateira"]
   },
   {
     nome: "Fitness & Saúde",
     keywords: ["garrafa termica", "creatina", "elastico treino", "tapete yoga", "halter"],
-    incluir: ["garrafa", "squeeze", "elastico", "halter", "tapete yoga", "yoga", "creatina", "whey", "corda pular", "academia", "treino", "massageador"],
-    excluir: ["bebe"]
+    excluir: ["bebe", "cachorro", "gato"]
   },
   {
     nome: "Papelaria & Escritório",
     keywords: ["caderno", "caneta", "marca texto", "suporte notebook", "fichario"],
-    incluir: ["caneta", "caderno", "agenda", "suporte notebook", "notebook", "luminaria mesa", "fichario", "marca texto", "lapis", "planner", "escritorio", "estojo", "post it", "papelaria"],
     excluir: ["shampoo", "banheiro", "sapateira", "guarda roupa", "cobertor", "celular", "tomada", "geladeira"]
   },
   {
     nome: "Pet Shop",
     keywords: ["coleira cachorro", "arranhador gato", "comedouro pet", "caminha pet", "brinquedo cachorro"],
-    incluir: ["pet", "cachorro", "gato", "caes", "coleira", "guia", "comedouro", "bebedouro", "arranhador", "caminha", "racao", "tapete higienico"],
-    excluir: []
+    excluir: ["bebe", "infantil"]
   },
   {
     nome: "Automotivo",
     keywords: ["suporte veicular", "aspirador carro", "cera automotiva", "pano microfibra", "lampada led carro"],
-    incluir: ["carro", "automotivo", "moto", "aspirador", "veicular", "cera", "microfibra", "painel", "pneu", "parabrisa"],
-    excluir: ["controle remoto"]
+    excluir: ["controle remoto", "brinquedo"]
   }
 ];
 
 const esperar = (ms) => new Promise(r => setTimeout(r, ms));
 const normalizar = (txt) => (txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
-function classificarProduto(nomeProduto, categoriaPreferida) {
+function temPalavraProibida(nomeProduto, cat) {
   const titulo = normalizar(nomeProduto);
-  const listaOrdenada = categoriaPreferida
-    ? [CATEGORIAS.find(c => c.nome === categoriaPreferida), ...CATEGORIAS.filter(c => c.nome !== categoriaPreferida)].filter(Boolean)
-    : CATEGORIAS;
-
-  for (const cat of listaOrdenada) {
-    const temProibida = (cat.excluir || []).some(p => titulo.includes(normalizar(p)));
-    if (temProibida) continue;
-    const temObrigatoria = (cat.incluir || []).some(p => titulo.includes(normalizar(p)));
-    if (temObrigatoria) return cat.nome;
-  }
-  return null;
+  return (cat.excluir || []).some(p => titulo.includes(normalizar(p)));
 }
 
 async function chamarGraphQL(query) {
@@ -155,59 +136,69 @@ async function verificarDisponibilidade(itemAntigo) {
     };
   }
 
-  const novaCat = classificarProduto(encontrado.productName, itemAntigo.category) || itemAntigo.category;
   return {
     ...encontrado,
-    category: novaCat,
+    category: itemAntigo.category,
     falhasVerificacao: 0,
     lastChecked: Date.now()
   };
 }
 
-async function buscarCategoria(cat) {
+async function buscarCategoria(cat, jaNaCategoria) {
   const coletados = [];
+  const idsVistos = new Set(jaNaCategoria);
 
   for (const kw of cat.keywords) {
-    const query = `
-      query {
-        productOfferV2(keyword: "${kw}", listType: 1, sortType: 2, limit: 50, page: 1, subIds: ["site-vitrine"]) {
-          nodes {
-            itemId
-            productName
-            priceMin
-            priceDiscountRate
-            imageUrl
-            offerLink
-            productCatIds
+    if (idsVistos.size >= LIMITE_POR_CATEGORIA) break;
+
+    for (let page = 1; page <= PAGINAS_POR_KEYWORD; page++) {
+      if (idsVistos.size >= LIMITE_POR_CATEGORIA) break;
+
+      const query = `
+        query {
+          productOfferV2(keyword: "${kw}", listType: 0, sortType: 1, limit: 50, page: ${page}, subIds: ["site-vitrine"]) {
+            nodes {
+              itemId
+              productName
+              priceMin
+              priceDiscountRate
+              imageUrl
+              offerLink
+              productCatIds
+            }
           }
         }
+      `;
+
+      const json = await chamarGraphQL(query);
+      if (json?.errors) {
+        console.log(`${cat.nome} [${kw} pág ${page}] ERRO API:`, JSON.stringify(json.errors));
+        break;
       }
-    `;
 
-    const json = await chamarGraphQL(query);
-    if (json?.errors) {
-      console.log(`${cat.nome} [${kw}] ERRO API:`, JSON.stringify(json.errors));
-      continue;
-    }
+      const nodes = json?.data?.productOfferV2?.nodes || [];
+      for (const item of nodes) {
+        const id = String(item.itemId);
+        if (idsVistos.has(id)) continue;
+        if (temPalavraProibida(item.productName, cat)) continue;
 
-    const nodes = json?.data?.productOfferV2?.nodes || [];
-    for (const item of nodes) {
-      const catReal = classificarProduto(item.productName, cat.nome);
-      if (catReal === cat.nome) {
+        idsVistos.add(id);
         coletados.push({
           ...item,
           category: cat.nome,
           falhasVerificacao: 0,
           lastChecked: Date.now()
         });
-      }
-    }
 
-    await esperar(750);
-    if (coletados.length >= LIMITE_POR_CATEGORIA) break;
+        if (idsVistos.size >= LIMITE_POR_CATEGORIA) break;
+      }
+
+      await esperar(650);
+      if (nodes.length < 50) break;
+    }
   }
 
-  console.log(`${cat.nome}: ${coletados.length} produtos validados`);
+  console.log(`${cat.nome}: +${coletados.length} novos (total na categoria: ${idsVistos.size})`);
   return coletados;
 }
 
@@ -215,11 +206,7 @@ function carregarExistentes() {
   try {
     if (!fs.existsSync('./produtos.json')) return [];
     const antigo = JSON.parse(fs.readFileSync('./produtos.json', 'utf8'));
-    const lista = Array.isArray(antigo) ? antigo : (antigo.items || []);
-    return lista.map(item => {
-      const catCorrigida = classificarProduto(item.productName, null);
-      return catCorrigida ? { ...item, category: catCorrigida } : item;
-    });
+    return Array.isArray(antigo) ? antigo : (antigo.items || []);
   } catch {
     return [];
   }
@@ -244,17 +231,26 @@ async function main() {
       } else {
         removidos++;
       }
-      await esperar(400);
+      await esperar(350);
     } else {
       mapaPorId.set(String(item.itemId), item);
     }
   }
 
   for (const cat of CATEGORIAS) {
-    const novos = await buscarCategoria(cat);
-    for (const item of novos) {
-      if (!mapaPorId.has(String(item.itemId))) {
-        mapaPorId.set(String(item.itemId), item);
+    const idsCategoria = [];
+    for (const item of mapaPorId.values()) {
+      if (item.category === cat.nome) {
+        idsCategoria.push(String(item.itemId));
+      }
+    }
+
+    if (idsCategoria.length < LIMITE_POR_CATEGORIA) {
+      const novos = await buscarCategoria(cat, idsCategoria);
+      for (const item of novos) {
+        if (!mapaPorId.has(String(item.itemId))) {
+          mapaPorId.set(String(item.itemId), item);
+        }
       }
     }
   }
