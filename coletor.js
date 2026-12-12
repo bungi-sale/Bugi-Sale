@@ -7,69 +7,68 @@ const host = ['open-api', 'affiliate', 'shopee', 'com', 'br'].join('.');
 const ENDPOINT = `https://${host}/graphql`;
 
 const LIMITE_POR_CATEGORIA = 45;
-const PAGINAS_POR_CATEGORIA = 3;
 const MAX_REVALIDACOES_POR_RODADA = 40;
 const FALHAS_PARA_REMOVER = 3;
 
 const CATEGORIAS = [
   {
     nome: "Casa & Cozinha",
-    keyword: "cozinha",
-    incluir: ["cozinha", "panela", "pote", "talher", "fritadeira", "air fryer", "liquidificador", "copo", "prato", "escorredor", "utensilio", "forma", "jarra", "garrafa", "organizador"],
+    keywords: ["panela", "pote hermetico", "escorredor louca", "fritadeira", "porta tempero", "prateleira banheiro", "sapateira"],
+    incluir: ["cozinha", "panela", "pote", "talher", "fritadeira", "air fryer", "liquidificador", "copo", "prato", "escorredor", "utensilio", "forma", "jarra", "tempero", "shampoo", "banheiro", "sapateira", "guarda roupa", "cobertor"],
     excluir: ["capinha", "pelicula", "maquiagem", "tenis"]
   },
   {
     nome: "Eletrônicos",
-    keyword: "bluetooth",
-    incluir: ["fone", "headset", "caixa de som", "smartwatch", "relogio", "teclado", "mouse", "microfone", "bluetooth", "tws", "lampada", "camera", "adaptador"],
+    keywords: ["fone bluetooth", "caixa de som", "smartwatch", "mouse sem fio", "teclado mecanico"],
+    incluir: ["fone", "headset", "caixa de som", "smartwatch", "relogio inteligente", "teclado", "mouse", "microfone", "bluetooth", "tws", "lampada", "camera"],
     excluir: ["capinha", "pelicula", "adesivo"]
   },
   {
     nome: "Beleza",
-    keyword: "maquiagem",
-    incluir: ["batom", "base", "rimel", "mascara", "sombra", "blush", "pincel", "serum", "hidratante", "perfume", "gloss", "maquiagem", "skincare", "protetor", "oleo", "esponja"],
-    excluir: ["maleta vazia"]
+    keywords: ["maquiagem", "batom", "perfume", "hidratante facial", "pincel maquiagem"],
+    incluir: ["batom", "base", "rimel", "mascara", "sombra", "blush", "pincel", "serum", "hidratante", "perfume", "gloss", "maquiagem", "skincare", "protetor solar", "oleo capilar", "esponja"],
+    excluir: ["maleta vazia", "parede", "banheiro"]
   },
   {
     nome: "Moda",
-    keyword: "bolsa feminina",
-    incluir: ["bolsa", "mochila", "carteira", "vestido", "blusa", "calca", "jaqueta", "camiseta", "short", "saia", "conjunto", "feminina", "masculina"],
-    excluir: ["ferramenta", "maquiagem"]
+    keywords: ["bolsa feminina", "mochila", "vestido", "camiseta", "calca jeans"],
+    incluir: ["bolsa", "mochila", "carteira", "vestido", "blusa", "calca", "jaqueta", "camiseta", "short", "saia", "conjunto"],
+    excluir: ["ferramenta", "maquiagem", "cobertor", "guarda roupa"]
   },
   {
     nome: "Calçados",
-    keyword: "tenis",
+    keywords: ["tenis", "sandalia", "chinelo", "bota", "rasteirinha"],
     incluir: ["tenis", "sandalia", "chinelo", "bota", "rasteirinha", "sapatilha", "sapato", "papete", "tamanco", "calcado"],
-    excluir: ["palmilha", "cadarco"]
+    excluir: ["palmilha", "cadarco", "sapateira", "prateleira"]
   },
   {
     nome: "Celulares & Acessórios",
-    keyword: "carregador celular",
-    incluir: ["carregador", "cabo", "usb", "type c", "tipo c", "capinha", "capa", "pelicula", "power bank", "suporte", "celular", "iphone", "samsung", "xiaomi"],
-    excluir: ["cadeira"]
+    keywords: ["carregador celular", "cabo usb", "power bank", "capinha celular", "pelicula vidro"],
+    incluir: ["carregador", "cabo", "usb", "type c", "tipo c", "capinha", "pelicula", "power bank", "suporte celular", "iphone", "samsung", "xiaomi"],
+    excluir: ["cadeira", "shampoo", "banheiro"]
   },
   {
     nome: "Fitness & Saúde",
-    keyword: "academia",
-    incluir: ["garrafa", "squeeze", "elastico", "halter", "tapete", "yoga", "creatina", "whey", "corda", "academia", "treino", "faixa", "massageador", "termica"],
+    keywords: ["garrafa termica", "creatina", "elastico treino", "tapete yoga", "halter"],
+    incluir: ["garrafa", "squeeze", "elastico", "halter", "tapete yoga", "yoga", "creatina", "whey", "corda pular", "academia", "treino", "massageador"],
     excluir: ["bebe"]
   },
   {
     nome: "Papelaria & Escritório",
-    keyword: "papelaria",
-    incluir: ["organizador", "caneta", "caderno", "agenda", "suporte", "notebook", "luminaria", "mesa", "fichario", "marca texto", "lapis", "adesivo", "planner", "escritorio"],
-    excluir: ["geladeira"]
+    keywords: ["caderno", "caneta", "marca texto", "suporte notebook", "fichario"],
+    incluir: ["caneta", "caderno", "agenda", "suporte notebook", "notebook", "luminaria mesa", "fichario", "marca texto", "lapis", "planner", "escritorio", "estojo", "post it", "papelaria"],
+    excluir: ["shampoo", "banheiro", "sapateira", "guarda roupa", "cobertor", "celular", "tomada", "geladeira"]
   },
   {
     nome: "Pet Shop",
-    keyword: "pet cachorro gato",
-    incluir: ["pet", "cachorro", "gato", "caes", "coleira", "guia", "comedouro", "bebedouro", "arranhador", "caminha", "racao", "tapete higienico", "brinquedo"],
+    keywords: ["coleira cachorro", "arranhador gato", "comedouro pet", "caminha pet", "brinquedo cachorro"],
+    incluir: ["pet", "cachorro", "gato", "caes", "coleira", "guia", "comedouro", "bebedouro", "arranhador", "caminha", "racao", "tapete higienico"],
     excluir: []
   },
   {
     nome: "Automotivo",
-    keyword: "automotivo carro",
-    incluir: ["carro", "automotivo", "moto", "aspirador", "suporte veicular", "veicular", "cera", "microfibra", "led", "limpeza", "painel", "pneu"],
+    keywords: ["suporte veicular", "aspirador carro", "cera automotiva", "pano microfibra", "lampada led carro"],
+    incluir: ["carro", "automotivo", "moto", "aspirador", "veicular", "cera", "microfibra", "painel", "pneu", "parabrisa"],
     excluir: ["controle remoto"]
   }
 ];
@@ -77,11 +76,19 @@ const CATEGORIAS = [
 const esperar = (ms) => new Promise(r => setTimeout(r, ms));
 const normalizar = (txt) => (txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
-function pertenceCategoria(nomeProduto, cat) {
+function classificarProduto(nomeProduto, categoriaPreferida) {
   const titulo = normalizar(nomeProduto);
-  const temProibida = (cat.excluir || []).some(p => titulo.includes(normalizar(p)));
-  if (temProibida) return false;
-  return (cat.incluir || []).some(p => titulo.includes(normalizar(p)));
+  const listaOrdenada = categoriaPreferida
+    ? [CATEGORIAS.find(c => c.nome === categoriaPreferida), ...CATEGORIAS.filter(c => c.nome !== categoriaPreferida)].filter(Boolean)
+    : CATEGORIAS;
+
+  for (const cat of listaOrdenada) {
+    const temProibida = (cat.excluir || []).some(p => titulo.includes(normalizar(p)));
+    if (temProibida) continue;
+    const temObrigatoria = (cat.incluir || []).some(p => titulo.includes(normalizar(p)));
+    if (temObrigatoria) return cat.nome;
+  }
+  return null;
 }
 
 async function chamarGraphQL(query) {
@@ -148,9 +155,10 @@ async function verificarDisponibilidade(itemAntigo) {
     };
   }
 
+  const novaCat = classificarProduto(encontrado.productName, itemAntigo.category) || itemAntigo.category;
   return {
     ...encontrado,
-    category: itemAntigo.category,
+    category: novaCat,
     falhasVerificacao: 0,
     lastChecked: Date.now()
   };
@@ -159,10 +167,10 @@ async function verificarDisponibilidade(itemAntigo) {
 async function buscarCategoria(cat) {
   const coletados = [];
 
-  for (let page = 1; page <= PAGINAS_POR_CATEGORIA; page++) {
+  for (const kw of cat.keywords) {
     const query = `
       query {
-        productOfferV2(keyword: "${cat.keyword}", listType: 1, sortType: 2, limit: 50, page: ${page}, subIds: ["site-vitrine"]) {
+        productOfferV2(keyword: "${kw}", listType: 1, sortType: 2, limit: 50, page: 1, subIds: ["site-vitrine"]) {
           nodes {
             itemId
             productName
@@ -178,13 +186,14 @@ async function buscarCategoria(cat) {
 
     const json = await chamarGraphQL(query);
     if (json?.errors) {
-      console.log(`${cat.nome} (pág ${page}) ERRO API:`, JSON.stringify(json.errors));
-      break;
+      console.log(`${cat.nome} [${kw}] ERRO API:`, JSON.stringify(json.errors));
+      continue;
     }
 
     const nodes = json?.data?.productOfferV2?.nodes || [];
     for (const item of nodes) {
-      if (pertenceCategoria(item.productName, cat)) {
+      const catReal = classificarProduto(item.productName, cat.nome);
+      if (catReal === cat.nome) {
         coletados.push({
           ...item,
           category: cat.nome,
@@ -194,11 +203,11 @@ async function buscarCategoria(cat) {
       }
     }
 
-    await esperar(1000);
-    if (nodes.length < 50) break;
+    await esperar(750);
+    if (coletados.length >= LIMITE_POR_CATEGORIA) break;
   }
 
-  console.log(`${cat.nome}: ${coletados.length} produtos validados nas buscas`);
+  console.log(`${cat.nome}: ${coletados.length} produtos validados`);
   return coletados;
 }
 
@@ -206,7 +215,11 @@ function carregarExistentes() {
   try {
     if (!fs.existsSync('./produtos.json')) return [];
     const antigo = JSON.parse(fs.readFileSync('./produtos.json', 'utf8'));
-    return Array.isArray(antigo) ? antigo : (antigo.items || []);
+    const lista = Array.isArray(antigo) ? antigo : (antigo.items || []);
+    return lista.map(item => {
+      const catCorrigida = classificarProduto(item.productName, null);
+      return catCorrigida ? { ...item, category: catCorrigida } : item;
+    });
   } catch {
     return [];
   }
@@ -231,7 +244,7 @@ async function main() {
       } else {
         removidos++;
       }
-      await esperar(500);
+      await esperar(400);
     } else {
       mapaPorId.set(String(item.itemId), item);
     }
@@ -240,14 +253,6 @@ async function main() {
   for (const cat of CATEGORIAS) {
     const novos = await buscarCategoria(cat);
     for (const item of novos) {
-      mapaPorId.set(String(item.itemId), item);
-    }
-  }
-
-  // Trava de segurança: impede queda brusca se a API oscilar
-  if (existentes.length >= 20 && mapaPorId.size < existentes.length * 0.5) {
-    console.log("Aviso: queda brusca detectada, preservando itens anteriores.");
-    for (const item of existentes) {
       if (!mapaPorId.has(String(item.itemId))) {
         mapaPorId.set(String(item.itemId), item);
       }
