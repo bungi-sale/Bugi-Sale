@@ -1,5 +1,5 @@
 {
-  "updatedAt": "11/12/2026, 23:59:30",
+  "updatedAt": "12/12/2026, 00:04:38",
   "items": [
     {
       "itemId": 23993471317,
@@ -8,7 +8,8 @@
       "priceDiscountRate": 21,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
       "offerLink": "https://s.shopee.com.br/4fyTdEz3m0",
-      "category": "Beleza"
+      "category": "Beleza",
+      "lastChecked": 1797048264258
     },
     {
       "itemId": 21299677651,
@@ -17,7 +18,8 @@
       "priceDiscountRate": 29,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reop-m817hciex8sg71",
       "offerLink": "https://s.shopee.com.br/5AukE9x9l9",
-      "category": "Beleza"
+      "category": "Beleza",
+      "lastChecked": 1797048264822
     },
     {
       "itemId": 43533277347,
@@ -26,7 +28,8 @@
       "priceDiscountRate": 44,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134253-8259b-mrgqqti52vbg56",
       "offerLink": "https://s.shopee.com.br/1Li1f7BkXY",
-      "category": "Beleza"
+      "category": "Beleza",
+      "lastChecked": 1797048265384
     },
     {
       "itemId": 20699758504,
@@ -35,7 +38,8 @@
       "priceDiscountRate": 46,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-ma319xguvrkp75",
       "offerLink": "https://s.shopee.com.br/7fc58AAN44",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048265949
     },
     {
       "itemId": 23995790130,
@@ -44,7 +48,8 @@
       "priceDiscountRate": 42,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82598-mtbzagotnri807",
       "offerLink": "https://s.shopee.com.br/70MOPXgyRe",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048266530
     },
     {
       "itemId": 21299241591,
@@ -53,7 +58,8 @@
       "priceDiscountRate": 55,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aw-mvblgiaz92iqe9",
       "offerLink": "https://s.shopee.com.br/7AfoXFCH53",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048267094
     },
     {
       "itemId": 58267301442,
@@ -62,7 +68,8 @@
       "priceDiscountRate": 45,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-msk9f4e14tmqd9",
       "offerLink": "https://s.shopee.com.br/6fjXwKEB5y",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048267659
     },
     {
       "itemId": 19999299895,
@@ -71,7 +78,8 @@
       "priceDiscountRate": 43,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lwy27q27qmll8c",
       "offerLink": "https://s.shopee.com.br/6fjXwKaFEV",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048268225
     },
     {
       "itemId": 20199094891,
@@ -80,7 +88,8 @@
       "priceDiscountRate": 62,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-mvyqzybl6ubmb9",
       "offerLink": "https://s.shopee.com.br/907Sic5IMS",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048268790
     },
     {
       "itemId": 22198344930,
@@ -89,7 +98,8 @@
       "priceDiscountRate": 0,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5d-m7czzczu0cmu08",
       "offerLink": "https://s.shopee.com.br/9AQsuv4f1V",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048269355
     },
     {
       "itemId": 58211424394,
@@ -98,7 +108,8 @@
       "priceDiscountRate": 52,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
       "offerLink": "https://s.shopee.com.br/8fUcK06Z2Q",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048269921
     },
     {
       "itemId": 58257687130,
@@ -107,7 +118,8 @@
       "priceDiscountRate": 38,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mnndy9qsm1aafa",
       "offerLink": "https://s.shopee.com.br/8KrlvO7piO",
-      "category": "Moda"
+      "category": "Moda",
+      "lastChecked": 1797048270485
     },
     {
       "itemId": 58250594114,
@@ -116,7 +128,8 @@
       "priceDiscountRate": 33,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134211-820m0-mn5zwa9a639d3f",
       "offerLink": "https://s.shopee.com.br/3g5wRPtfCx",
-      "category": "Celulares & Acessórios"
+      "category": "Celulares & Acessórios",
+      "lastChecked": 1797048271050
     },
     {
       "itemId": 58266908272,
@@ -125,7 +138,8 @@
       "priceDiscountRate": 43,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b7-msbnf70zxfk90a",
       "offerLink": "https://s.shopee.com.br/7VIf0Sf4Qn",
-      "category": "Celulares & Acessórios"
+      "category": "Celulares & Acessórios",
+      "lastChecked": 1797048271617
     },
     {
       "itemId": 58216946431,
@@ -134,7 +148,8 @@
       "priceDiscountRate": 53,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259y-msbvor6ixyq17c",
       "offerLink": "https://s.shopee.com.br/7fc5CleR5q",
-      "category": "Celulares & Acessórios"
+      "category": "Celulares & Acessórios",
+      "lastChecked": 1797048272192
     },
     {
       "itemId": 58257659517,
@@ -143,7 +158,8 @@
       "priceDiscountRate": 67,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mm9pu77ilgcmd7",
       "offerLink": "https://s.shopee.com.br/7pvVP4dnkt",
-      "category": "Celulares & Acessórios"
+      "category": "Celulares & Acessórios",
+      "lastChecked": 1797048272756
     },
     {
       "itemId": 22099046331,
@@ -152,7 +168,8 @@
       "priceDiscountRate": 73,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
       "offerLink": "https://s.shopee.com.br/9fN9aSJ9Me",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048273327
     },
     {
       "itemId": 21797631048,
@@ -161,7 +178,8 @@
       "priceDiscountRate": 60,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
       "offerLink": "https://s.shopee.com.br/9pgZmlIW1h",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048273889
     },
     {
       "itemId": 23694425028,
@@ -170,7 +188,8 @@
       "priceDiscountRate": 60,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvo-mcb1mf1khcohec",
       "offerLink": "https://s.shopee.com.br/AKcqNgGc0q",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048274446
     },
     {
       "itemId": 20197726295,
@@ -179,7 +198,8 @@
       "priceDiscountRate": 73,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
       "offerLink": "https://s.shopee.com.br/AAJQBNHFLr",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048275014
     },
     {
       "itemId": 19999844971,
@@ -188,7 +208,8 @@
       "priceDiscountRate": 52,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdapuoptm52q5b",
       "offerLink": "https://s.shopee.com.br/5fr0p6YNU0",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048275574
     },
     {
       "itemId": 23096150316,
@@ -197,7 +218,8 @@
       "priceDiscountRate": 62,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
       "offerLink": "https://s.shopee.com.br/5qAR1PXk93",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048276162
     },
     {
       "itemId": 58268277624,
@@ -206,7 +228,8 @@
       "priceDiscountRate": 60,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-muc1k6a5xu6870",
       "offerLink": "https://s.shopee.com.br/6L6hcKVq8C",
-      "category": "Papelaria & Escritório"
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1797048276724
     }
   ]
 }
