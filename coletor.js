@@ -1,0 +1,202 @@
+const crypto = require('crypto');
+const fs = require('fs');
+
+const APP_ID = (process.env.SHOPEE_APP_ID || '').trim();
+const SECRET = (process.env.SHOPEE_SECRET || '').trim();
+const host = ['open-api', 'affiliate', 'shopee', 'com', 'br'].join('.');
+const ENDPOINT = `https://${host}/graphql`;
+
+const LIMITE_POR_CATEGORIA = 55;
+const PAGINAS_POR_KEYWORD = 3;
+
+const CATEGORIAS = [
+  {
+    nome: "Casa & Cozinha",
+    keywords: ["panela", "pote", "escorredor", "fritadeira", "tempero", "cozinha", "sapateira", "prateleira"],
+    excluir: ["capinha", "pelicula", "maquiagem", "tenis", "racao"]
+  },
+  {
+    nome: "Eletrônicos",
+    keywords: ["fone bluetooth", "caixa de som", "smartwatch", "mouse", "teclado", "headset"],
+    excluir: ["capinha", "pelicula", "adesivo", "roupa"]
+  },
+  {
+    nome: "Beleza",
+    keywords: ["maquiagem", "batom", "perfume", "hidratante", "pincel", "skincare"],
+    excluir: ["maleta vazia", "sapateira"]
+  },
+  {
+    nome: "Moda",
+    keywords: ["bolsa", "mochila", "vestido", "camiseta", "calca", "blusa"],
+    excluir: ["ferramenta", "maquiagem", "cachorro", "gato"]
+  },
+  {
+    nome: "Calçados",
+    keywords: ["tenis", "sandalia", "chinelo", "bota", "rasteirinha", "sapato"],
+    excluir: ["palmilha", "cadarco", "sapateira"]
+  },
+  {
+    nome: "Celulares & Acessórios",
+    keywords: ["carregador", "cabo usb", "power bank", "capinha", "pelicula", "suporte celular"],
+    excluir: ["cadeira", "shampoo", "sapateira"]
+  },
+  {
+    nome: "Fitness & Saúde",
+    keywords: ["garrafa termica", "creatina", "elastico", "tapete yoga", "halter", "squeeze"],
+    excluir: ["bebe", "cachorro", "gato"]
+  },
+  {
+    nome: "Papelaria & Escritório",
+    keywords: ["caderno", "caneta", "marca texto", "suporte notebook", "fichario", "estojo"],
+    excluir: ["shampoo", "banheiro", "sapateira", "guarda roupa", "cobertor", "geladeira"]
+  },
+  {
+    nome: "Pet Shop",
+    keywords: ["coleira", "arranhador", "comedouro", "caminha pet", "cachorro", "gato"],
+    excluir: ["bebe"]
+  },
+  {
+    nome: "Automotivo",
+    keywords: ["suporte veicular", "aspirador carro", "cera automotiva", "microfibra", "automotivo", "carro"],
+    excluir: ["controle remoto"]
+  }
+];
+
+const esperar = (ms) => new Promise(r => setTimeout(r, ms));
+const normalizar = (txt) => (txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+function temPalavraProibida(nomeProduto, cat) {
+  const titulo = normalizar(nomeProduto);
+  return (cat.excluir || []).some(p => titulo.includes(normalizar(p)));
+}
+
+async function chamarGraphQL(query) {
+  const timestamp = Math.floor(Date.now() / 1000);
+  const payload = JSON.stringify({ query });
+  const signature = crypto
+    .createHash('sha256')
+    .update(`${APP_ID}${timestamp}${payload}${SECRET}`)
+    .digest('hex');
+
+  const res = await fetch(ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Authorization': `SHA256 Credential=${APP_ID}, Timestamp=${timestamp}, Signature=${signature}`
+    },
+    body: payload
+  });
+
+  const rawText = await res.text();
+  if (!rawText) {
+    console.log(`Resposta HTTP vazia (status ${res.status})`);
+    return null;
+  }
+  try {
+    return JSON.parse(rawText);
+  } catch (e) {
+    console.log(`JSON invalido (status ${res.status}):`, rawText.slice(0, 200));
+    return null;
+  }
+}
+
+async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
+  const lista = [...existentesDaCategoria];
+  const idsCat = new Set(lista.map(i => String(i.itemId)));
+
+  for (const kw of cat.keywords) {
+    if (lista.length >= LIMITE_POR_CATEGORIA) break;
+
+    for (let page = 1; page <= PAGINAS_POR_KEYWORD; page++) {
+      if (lista.length >= LIMITE_POR_CATEGORIA) break;
+
+      const query = `
+        query {
+          productOfferV2(keyword: "${kw}", limit: 50, page: ${page}, subIds: ["site-vitrine"]) {
+            nodes {
+              itemId
+              productName
+              priceMin
+              priceDiscountRate
+              imageUrl
+              offerLink
+              productCatIds
+            }
+          }
+        }
+      `;
+
+      const json = await chamarGraphQL(query);
+      if (json?.errors) {
+        console.log(`ERRO [${cat.nome} | ${kw} | p${page}]:`, JSON.stringify(json.errors));
+        await esperar(1200);
+        break;
+      }
+
+      const nodes = json?.data?.productOfferV2?.nodes || [];
+      console.log(`BUSCA [${cat.nome} | ${kw} | p${page}]: retornou ${nodes.length} itens da API`);
+
+      for (const item of nodes) {
+        const id = String(item.itemId);
+        if (idsCat.has(id) || idsGlobais.has(id)) continue;
+        if (temPalavraProibida(item.productName, cat)) continue;
+
+        idsCat.add(id);
+        idsGlobais.add(id);
+        lista.push({
+          ...item,
+          category: cat.nome,
+          lastChecked: Date.now()
+        });
+
+        if (lista.length >= LIMITE_POR_CATEGORIA) break;
+      }
+
+      await esperar(550);
+      if (nodes.length === 0) break;
+    }
+  }
+
+  console.log(`RESULTADO ${cat.nome}: ${lista.length} produtos`);
+  return lista.slice(0, LIMITE_POR_CATEGORIA);
+}
+
+function carregarExistentes() {
+  try {
+    if (!fs.existsSync('./produtos.json')) return [];
+    const antigo = JSON.parse(fs.readFileSync('./produtos.json', 'utf8'));
+    return Array.isArray(antigo) ? antigo : (antigo.items || []);
+  } catch {
+    return [];
+  }
+}
+
+async function main() {
+  console.log("INICIANDO COLETOR V5 (meta: 55 por categoria)");
+  if (!APP_ID || !SECRET) {
+    console.error("ERRO: SHOPEE_APP_ID ou SHOPEE_SECRET vazios!");
+    process.exit(1);
+  }
+
+  const existentes = carregarExistentes();
+  console.log(`Itens carregados do produtos.json atual: ${existentes.length}`);
+
+  const idsGlobais = new Set(existentes.map(i => String(i.itemId)));
+  const todosProdutos = [];
+
+  for (const cat of CATEGORIAS) {
+    const daCategoria = existentes.filter(i => i.category === cat.nome);
+    const preenchida = await buscarCategoria(cat, daCategoria, idsGlobais);
+    todosProdutos.push(...preenchida);
+  }
+
+  const saida = {
+    updatedAt: new Date().toLocaleString('pt-BR', { timeZone: 'America/Cuiaba' }),
+    items: todosProdutos
+  };
+
+  fs.writeFileSync('./produtos.json', JSON.stringify(saida, null, 2));
+  console.log(`FINALIZADO: ${todosProdutos.length} produtos salvos em ${CATEGORIAS.length} categorias.`);
+}
+
+main();
