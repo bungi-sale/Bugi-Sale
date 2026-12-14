@@ -42,20 +42,19 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.15);
     }
 
-    .categories-wrapper {
+    .categories-wrap {
       position: relative;
       max-width: 1200px;
       margin: 0 auto;
       display: flex;
       align-items: center;
-      padding: 0 8px;
     }
 
     .categories {
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding: 16px 8px;
+      padding: 16px 40px;
       width: 100%;
       scroll-behavior: smooth;
       scrollbar-width: none;
@@ -64,33 +63,27 @@
     .categories::-webkit-scrollbar { display: none; }
 
     .scroll-arrow {
+      position: absolute;
+      z-index: 10;
       background: white;
       border: 1px solid #ddd;
-      color: var(--primary);
-      width: 34px;
-      height: 34px;
+      color: var(--text);
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
-      font-size: 1rem;
-      font-weight: bold;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      font-weight: bold;
       transition: all 0.2s;
-      z-index: 10;
     }
 
-    .scroll-arrow:hover {
-      background: var(--primary);
-      color: white;
-      border-color: var(--primary);
-    }
-
-    .scroll-arrow.hidden {
-      display: none;
-    }
+    .scroll-arrow:hover { background: var(--primary); color: white; border-color: var(--primary); }
+    .scroll-arrow.left { left: 8px; }
+    .scroll-arrow.right { right: 8px; }
+    .scroll-arrow.hidden { display: none; }
 
     .cat-btn {
       background: white;
@@ -200,24 +193,33 @@
 
     .btn-buy:hover { background: var(--primary-dark); }
 
-    .btn-copy {
-      display: block;
-      width: 100%;
-      text-align: center;
-      background: #f0f0f0;
-      color: #333333;
-      border: 1px solid #dcdcdc;
-      padding: 8px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.8rem;
-      cursor: pointer;
-      transition: all 0.2s;
+    .admin-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
       margin-top: 6px;
     }
 
-    .btn-copy:hover { background: #e4e4e4; }
-    .btn-copy.copied { background: #25d366; color: white; border-color: #25d366; }
+    .btn-copy {
+      width: 100%;
+      text-align: center;
+      border: none;
+      padding: 8px 4px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: white;
+    }
+
+    .btn-whats { background: #1ea851; }
+    .btn-whats:hover { background: #178a41; }
+
+    .btn-insta { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+    .btn-insta:hover { opacity: 0.9; }
+
+    .btn-copy.copied { background: #222222 !important; color: #ffe97a; }
 
     .load-more-wrap { text-align: center; margin-top: 24px; }
 
@@ -256,12 +258,12 @@
     </div>
   </header>
 
-  <div class="categories-wrapper">
-    <button type="button" class="scroll-arrow hidden" id="scrollLeftBtn" aria-label="Categorias anteriores">&#10094;</button>
+  <div class="categories-wrap">
+    <button type="button" class="scroll-arrow left hidden" id="arrowLeft" aria-label="Anterior">&#10094;</button>
     <nav class="categories" id="categoryBar">
       <button class="cat-btn active" data-cat="Todos">Todos</button>
     </nav>
-    <button type="button" class="scroll-arrow hidden" id="scrollRightBtn" aria-label="Mais categorias">&#10095;</button>
+    <button type="button" class="scroll-arrow right" id="arrowRight" aria-label="Próximo">&#10095;</button>
   </div>
 
   <main class="container">
@@ -282,6 +284,9 @@
 
   <script>
     const PAGE_SIZE = 24;
+    const INSTA_HANDLE = "@bugi_sale";
+    const VITRINE_URL = "https://bungi-sale.github.io/Bugi-Sale/";
+
     let allProducts = [];
     let currentCategory = "Todos";
     let searchTerm = "";
@@ -296,26 +301,21 @@
     const isAdmin = localStorage.getItem("bugisale_admin") === "true";
 
     const categoryBar = document.getElementById("categoryBar");
-    const scrollLeftBtn = document.getElementById("scrollLeftBtn");
-    const scrollRightBtn = document.getElementById("scrollRightBtn");
+    const arrowLeft = document.getElementById("arrowLeft");
+    const arrowRight = document.getElementById("arrowRight");
 
     function updateArrows() {
       const maxScroll = categoryBar.scrollWidth - categoryBar.clientWidth;
-      if (maxScroll <= 4) {
-        scrollLeftBtn.classList.add("hidden");
-        scrollRightBtn.classList.add("hidden");
-        return;
-      }
-      scrollLeftBtn.classList.toggle("hidden", categoryBar.scrollLeft <= 4);
-      scrollRightBtn.classList.toggle("hidden", categoryBar.scrollLeft >= maxScroll - 4);
+      arrowLeft.classList.toggle("hidden", categoryBar.scrollLeft <= 5);
+      arrowRight.classList.toggle("hidden", maxScroll <= 5 || categoryBar.scrollLeft >= maxScroll - 5);
     }
 
-    scrollLeftBtn.addEventListener("click", () => {
-      categoryBar.scrollBy({ left: -260, behavior: "smooth" });
+    arrowLeft.addEventListener("click", () => {
+      categoryBar.scrollBy({ left: -240, behavior: "smooth" });
     });
 
-    scrollRightBtn.addEventListener("click", () => {
-      categoryBar.scrollBy({ left: 260, behavior: "smooth" });
+    arrowRight.addEventListener("click", () => {
+      categoryBar.scrollBy({ left: 240, behavior: "smooth" });
     });
 
     categoryBar.addEventListener("scroll", updateArrows);
@@ -335,33 +335,66 @@
         document.getElementById("countText").textContent = "Erro ao carregar produtos.json";
       }
       render();
+      setTimeout(updateArrows, 100);
     }
 
     function buildCategoryButtons() {
       const categoriasUnicas = [...new Set(allProducts.map(p => p.category).filter(Boolean))];
       categoryBar.innerHTML = `<button class="cat-btn active" data-cat="Todos">Todos (${allProducts.length})</button>` +
         categoriasUnicas.map(cat => `<button class="cat-btn" data-cat="${cat}">${cat}</button>`).join("");
-      setTimeout(updateArrows, 50);
     }
 
-    function copyPost(btn, index) {
+    function copyTemplate(btn, index, tipo) {
       const p = window.currentFiltered[index];
       if (!p) return;
 
       const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
       const discount = Number(p.priceDiscountRate || 0);
-      const discountLine = discount > 0 ? `\n📉 Desconto de ${discount}% OFF!` : "";
+      let texto = "";
 
-      const texto = `🔥 ACHADINHO DO DIA!\n\n🛍️ ${p.productName}${discountLine}\n💰 Por apenas R$ ${price}\n\n👉 Compre aqui:\n${p.offerLink}\n\n⚠️ O preço pode mudar a qualquer momento!`;
+      if (tipo === "whats") {
+        const priceLine = discount > 0
+          ? `✅ R$ ${price} (${discount}% OFF)`
+          : `✅ R$ ${price}`;
+        texto =
+          `💡 ${p.productName}
+
+` +
+          `${priceLine}
+
+` +
+          `${p.offerLink}
+
+` +
+          `👉 Siga ${INSTA_HANDLE} no Instagram.`;
+      } else {
+        const offTag = discount > 0 ? ` (${discount}% OFF)` : "";
+        const catTag = (p.category || "achadinhos").toLowerCase().replace(/[^a-z0-9]/g, "");
+        texto =
+          `🔥 ACHADINHO DA SHOPEE${offTag}!
+
+` +
+          `🛍️ ${p.productName}
+` +
+          `💰 Por apenas R$ ${price}
+
+` +
+          `🔗 Link na bio ou comente "QUERO" que te envio!
+` +
+          `🌐 Vitrine: ${VITRINE_URL}
+
+` +
+          `#achadinhos #shopee #ofertas #promocao #${catTag}`;
+      }
 
       navigator.clipboard.writeText(texto).then(() => {
         const originalText = btn.textContent;
-        btn.textContent = "Post Copiado!";
+        btn.textContent = "Copiado!";
         btn.classList.add("copied");
         setTimeout(() => {
           btn.textContent = originalText;
           btn.classList.remove("copied");
-        }, 2000);
+        }, 1800);
       });
     }
 
@@ -395,8 +428,11 @@
         const price = Number(p.priceMin || 0).toFixed(2).replace(".", ",");
         const img = p.imageUrl || "https://placehold.co/300x300?text=Oferta";
         const link = p.offerLink || "#";
-        const adminButton = isAdmin
-          ? `<button type="button" class="btn-copy" onclick="copyPost(this, ${idx})">Copiar Post Pronto</button>`
+        const adminButtons = isAdmin
+          ? `<div class="admin-actions">
+               <button type="button" class="btn-copy btn-whats" onclick="copyTemplate(this, ${idx}, 'whats')">WhatsApp</button>
+               <button type="button" class="btn-copy btn-insta" onclick="copyTemplate(this, ${idx}, 'insta')">Instagram</button>
+             </div>`
           : "";
 
         return `
@@ -410,7 +446,7 @@
               <a href="${link}" target="_blank" rel="nofollow sponsored noopener" class="btn-buy">
                 Pegar Promoção
               </a>
-              ${adminButton}
+              ${adminButtons}
             </div>
           </article>
         `;
