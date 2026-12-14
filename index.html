@@ -42,17 +42,55 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.15);
     }
 
+    .categories-wrapper {
+      position: relative;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+    }
+
     .categories {
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding: 16px;
-      max-width: 1200px;
-      margin: 0 auto;
+      padding: 16px 8px;
+      width: 100%;
+      scroll-behavior: smooth;
       scrollbar-width: none;
     }
 
     .categories::-webkit-scrollbar { display: none; }
+
+    .scroll-arrow {
+      background: white;
+      border: 1px solid #ddd;
+      color: var(--primary);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+      transition: all 0.2s;
+      z-index: 10;
+    }
+
+    .scroll-arrow:hover {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    .scroll-arrow.hidden {
+      display: none;
+    }
 
     .cat-btn {
       background: white;
@@ -218,9 +256,13 @@
     </div>
   </header>
 
-  <nav class="categories" id="categoryBar">
-    <button class="cat-btn active" data-cat="Todos">Todos</button>
-  </nav>
+  <div class="categories-wrapper">
+    <button type="button" class="scroll-arrow hidden" id="scrollLeftBtn" aria-label="Categorias anteriores">&#10094;</button>
+    <nav class="categories" id="categoryBar">
+      <button class="cat-btn active" data-cat="Todos">Todos</button>
+    </nav>
+    <button type="button" class="scroll-arrow hidden" id="scrollRightBtn" aria-label="Mais categorias">&#10095;</button>
+  </div>
 
   <main class="container">
     <div class="status-bar">
@@ -253,6 +295,32 @@
     }
     const isAdmin = localStorage.getItem("bugisale_admin") === "true";
 
+    const categoryBar = document.getElementById("categoryBar");
+    const scrollLeftBtn = document.getElementById("scrollLeftBtn");
+    const scrollRightBtn = document.getElementById("scrollRightBtn");
+
+    function updateArrows() {
+      const maxScroll = categoryBar.scrollWidth - categoryBar.clientWidth;
+      if (maxScroll <= 4) {
+        scrollLeftBtn.classList.add("hidden");
+        scrollRightBtn.classList.add("hidden");
+        return;
+      }
+      scrollLeftBtn.classList.toggle("hidden", categoryBar.scrollLeft <= 4);
+      scrollRightBtn.classList.toggle("hidden", categoryBar.scrollLeft >= maxScroll - 4);
+    }
+
+    scrollLeftBtn.addEventListener("click", () => {
+      categoryBar.scrollBy({ left: -260, behavior: "smooth" });
+    });
+
+    scrollRightBtn.addEventListener("click", () => {
+      categoryBar.scrollBy({ left: 260, behavior: "smooth" });
+    });
+
+    categoryBar.addEventListener("scroll", updateArrows);
+    window.addEventListener("resize", updateArrows);
+
     async function loadProducts() {
       try {
         const res = await fetch("./produtos.json?v=" + Date.now());
@@ -270,10 +338,10 @@
     }
 
     function buildCategoryButtons() {
-      const bar = document.getElementById("categoryBar");
       const categoriasUnicas = [...new Set(allProducts.map(p => p.category).filter(Boolean))];
-      bar.innerHTML = `<button class="cat-btn active" data-cat="Todos">Todos (${allProducts.length})</button>` +
+      categoryBar.innerHTML = `<button class="cat-btn active" data-cat="Todos">Todos (${allProducts.length})</button>` +
         categoriasUnicas.map(cat => `<button class="cat-btn" data-cat="${cat}">${cat}</button>`).join("");
+      setTimeout(updateArrows, 50);
     }
 
     function copyPost(btn, index) {
@@ -362,7 +430,7 @@
       render();
     });
 
-    document.getElementById("categoryBar").addEventListener("click", (e) => {
+    categoryBar.addEventListener("click", (e) => {
       if (!e.target.classList.contains("cat-btn")) return;
       document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
       e.target.classList.add("active");
