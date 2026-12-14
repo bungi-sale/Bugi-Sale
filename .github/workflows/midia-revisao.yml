@@ -1,0 +1,38 @@
+name: Gerar Post e Video para Revisao
+on:
+  schedule:
+    - cron: '0 14,22 * * *' # 10h e 18h no horario de Cuiaba/Varzea Grande
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-midia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependencias (Pillow e FFmpeg)
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install pillow
+      - name: Gerar post estatico e video 9:16
+        run: python gerador-midia.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_REVIEW_CHAT_ID: ${{ secrets.TELEGRAM_REVIEW_CHAT_ID }}
+      - name: Salvar historico de midias geradas
+        run: |
+          git config user.name "Bot Midia"
+          git config user.email "bot@vitrine.com"
+          git add midia-gerados.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteracao em midia-gerados.json"
+          else
+            git commit -m "Registra midia enviada para revisao"
+            git push
+          fi
