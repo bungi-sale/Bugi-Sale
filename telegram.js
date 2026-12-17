@@ -73,29 +73,51 @@ async function main() {
   }
 
   const jaEnviados = new Set(postados.map(String));
+  const normalizar = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
-  let candidatos = produtos
-    .filter(p => !jaEnviados.has(String(p.itemId)) && p.imageUrl && p.offerLink)
+  // Sem duplicados: mesmo itemId, mesmo link ou mesmo nome so entra uma vez.
+  const vistos = new Set();
+  const unicos = produtos.filter(p => {
+    if (!p.imageUrl || !p.offerLink) return false;
+    if (jaEnviados.has(String(p.itemId))) return false;
+    const chaves = [String(p.itemId), String(p.offerLink), normalizar(p.productName)];
+    if (chaves.some(c => vistos.has(c))) return false;
+    chaves.forEach(c => vistos.add(c));
+    return true;
+  });
+
+  let candidatos = unicos
     .filter(p => Number(p.priceDiscountRate || 0) >= DESCONTO_MINIMO)
     .sort((a, b) => Number(b.priceDiscountRate || 0) - Number(a.priceDiscountRate || 0));
 
+  if (candidatos.length === 0) candidatos = unicos;
+
+  // Nunca zerar o historico: isso fazia os mesmos produtos voltarem.
   if (candidatos.length === 0) {
-    candidatos = produtos.filter(p => !jaEnviados.has(String(p.itemId)) && p.imageUrl && p.offerLink);
+    console.log('Sem produtos novos para postar. Nada enviado nesta rodada.');
+    return;
   }
 
-  if (candidatos.length === 0 && produtos.length > 0) {
-    console.log('Todos os produtos ja foram postados. Reiniciando historico...');
-    postados = [];
-    candidatos = produtos.filter(p => p.imageUrl && p.offerLink);
+  // No maximo 1 por categoria na mesma rodada.
+  const escolhidos = [];
+  const categoriasUsadas = new Set();
+  for (const item of candidatos) {
+    if (escolhidos.length >= POSTS_POR_RODADA) break;
+    if (categoriasUsadas.has(item.category)) continue;
+    categoriasUsadas.add(item.category);
+    escolhidos.push(item);
   }
-
-  const escolhidos = candidatos.slice(0, POSTS_POR_RODADA);
+  for (const item of candidatos) {
+    if (escolhidos.length >= POSTS_POR_RODADA) break;
+    if (!escolhidos.includes(item)) escolhidos.push(item);
+  }
   let enviadosAgora = 0;
 
   for (const item of escolhidos) {
     const ok = await enviarOfertaTelegram(item);
     if (ok) {
       postados.push(String(item.itemId));
+      fs.writeFileSync('./postados.json', JSON.stringify(postados.slice(-1000), null, 2));
       enviadosAgora++;
       console.log(`Postado no Telegram: ${item.productName}`);
     }
