@@ -122,7 +122,7 @@ def criar_arte(produto, hook, out_path, largura=1080, altura=1350):
 
     # Rodape CTA
     f_cta = get_font(30, bold=True)
-    cta_txt = "BUGI SALE | LINK NA BIO"
+    cta_txt = "BUNGI SALE | LINK NA BIO"
     cb = draw.textbbox((0, 0), cta_txt, font=f_cta)
     draw.text(((largura - (cb[2] - cb[0])) / 2, altura - 80), cta_txt, fill=(255, 233, 122), font=f_cta)
 
