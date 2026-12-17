@@ -12,7 +12,7 @@ const PAGINAS_POR_KEYWORD = 3;
 const CATEGORIAS = [
   {
     nome: "Casa & Cozinha",
-    keywords: ["panela", "pote", "escorredor", "fritadeira", "tempero", "cozinha", "sapateira", "prateleira"],
+    keywords: ["kit faca bainha", "faca cozinha bainha", "panela", "pote", "escorredor", "fritadeira", "tempero", "cozinha", "sapateira", "prateleira"],
     excluir: ["capinha", "pelicula", "maquiagem", "tenis", "racao"]
   },
   {
@@ -22,7 +22,7 @@ const CATEGORIAS = [
   },
   {
     nome: "Beleza",
-    keywords: ["maquiagem", "batom", "perfume", "hidratante", "pincel", "skincare"],
+    keywords: ["lixador eletrico pes", "chapinha triondas", "ondulador triondas", "maquiagem", "batom", "perfume", "hidratante", "pincel", "skincare"],
     excluir: ["maleta vazia", "sapateira"]
   },
   {
@@ -42,7 +42,7 @@ const CATEGORIAS = [
   },
   {
     nome: "Fitness & Saúde",
-    keywords: ["garrafa termica", "creatina", "elastico", "tapete yoga", "halter", "squeeze"],
+    keywords: ["garrafa termica 500ml xicaras", "garrafa termica", "creatina", "elastico", "tapete yoga", "halter", "squeeze"],
     excluir: ["bebe", "cachorro", "gato"]
   },
   {
@@ -101,8 +101,8 @@ async function chamarGraphQL(query) {
 }
 
 async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
-  const lista = [...existentesDaCategoria];
-  const idsCat = new Set(lista.map(i => String(i.itemId)));
+  const lista = [];
+  const idsCat = new Set();
 
   for (const kw of cat.keywords) {
     if (lista.length >= LIMITE_POR_CATEGORIA) break;
@@ -157,6 +157,13 @@ async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
     }
   }
 
+  for (const item of existentesDaCategoria) {
+    if (lista.length >= LIMITE_POR_CATEGORIA) break;
+    const id = String(item.itemId);
+    if (idsCat.has(id)) continue;
+    idsCat.add(id);
+    lista.push(item);
+  }
   console.log(`RESULTADO ${cat.nome}: ${lista.length} produtos`);
   return lista.slice(0, LIMITE_POR_CATEGORIA);
 }
@@ -181,7 +188,7 @@ async function main() {
   const existentes = carregarExistentes();
   console.log(`Itens carregados do produtos.json atual: ${existentes.length}`);
 
-  const idsGlobais = new Set(existentes.map(i => String(i.itemId)));
+  const idsGlobais = new Set();
   const todosProdutos = [];
 
   for (const cat of CATEGORIAS) {
