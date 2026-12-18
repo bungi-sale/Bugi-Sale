@@ -8,12 +8,19 @@ const ENDPOINT = `https://${host}/graphql`;
 
 const LIMITE_POR_CATEGORIA = 55;
 const PAGINAS_POR_KEYWORD = 3;
+// Sem teto por palavra, a 1a busca (50 itens/pagina) enche os 55 da
+// categoria e as outras palavras nunca entram. Foi o que aconteceu em
+// 18/12/2026: Beleza virou so lixador e a chapinha triondas nao entrou.
+function limitePorKeyword(cat) {
+  return Math.max(5, Math.ceil(LIMITE_POR_CATEGORIA / cat.keywords.length));
+}
 
 const CATEGORIAS = [
   {
     nome: "Casa & Cozinha",
     keywords: ["kit faca bainha", "faca cozinha bainha", "panela", "pote", "escorredor", "fritadeira", "tempero", "cozinha", "sapateira", "prateleira"],
-    excluir: ["capinha", "pelicula", "maquiagem", "tenis", "racao"]
+    // "bainha" puxa faca de caca/pesca/tatica; o kit procurado e de cozinha.
+    excluir: ["capinha", "pelicula", "maquiagem", "tenis", "racao", "caca", "pesca", "tatica", "canivete", "facao", "camping", "sobrevivencia", "bainha para", "bainha de couro"]
   },
   {
     nome: "Eletrônicos",
@@ -103,12 +110,16 @@ async function chamarGraphQL(query) {
 async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
   const lista = [];
   const idsCat = new Set();
+  const nomesCat = new Set();
+  const tetoKeyword = limitePorKeyword(cat);
 
   for (const kw of cat.keywords) {
     if (lista.length >= LIMITE_POR_CATEGORIA) break;
+    let destaKeyword = 0;
 
     for (let page = 1; page <= PAGINAS_POR_KEYWORD; page++) {
       if (lista.length >= LIMITE_POR_CATEGORIA) break;
+      if (destaKeyword >= tetoKeyword) break;
 
       const query = `
         query {
@@ -137,12 +148,17 @@ async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
       console.log(`BUSCA [${cat.nome} | ${kw} | p${page}]: retornou ${nodes.length} itens da API`);
 
       for (const item of nodes) {
+        if (destaKeyword >= tetoKeyword) break;
         const id = String(item.itemId);
+        const nome = normalizar(item.productName).trim();
         if (idsCat.has(id) || idsGlobais.has(id)) continue;
+        if (nomesCat.has(nome)) continue;
         if (temPalavraProibida(item.productName, cat)) continue;
 
         idsCat.add(id);
+        nomesCat.add(nome);
         idsGlobais.add(id);
+        destaKeyword++;
         lista.push({
           ...item,
           category: cat.nome,
@@ -160,8 +176,10 @@ async function buscarCategoria(cat, existentesDaCategoria, idsGlobais) {
   for (const item of existentesDaCategoria) {
     if (lista.length >= LIMITE_POR_CATEGORIA) break;
     const id = String(item.itemId);
-    if (idsCat.has(id)) continue;
+    const nome = normalizar(item.productName).trim();
+    if (idsCat.has(id) || nomesCat.has(nome)) continue;
     idsCat.add(id);
+    nomesCat.add(nome);
     lista.push(item);
   }
   console.log(`RESULTADO ${cat.nome}: ${lista.length} produtos`);
