@@ -1,6 +1,96 @@
 {
-  "updatedAt": "01/01/2027, 11:41:42",
+  "updatedAt": "01/01/2027, 14:28:25",
   "items": [
+    {
+      "itemId": 22997894569,
+      "productName": "Sifão Sanfonado Preto Ajustável Extensivo Flexível Pia Banheiro Cozinha Black - Astra",
+      "priceMin": "17.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ogc2n2ryip6d",
+      "offerLink": "https://s.shopee.com.br/5qAxobUw5V",
+      "productCatIds": [
+        100636,
+        100715,
+        101188
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
+    {
+      "itemId": 22399706353,
+      "productName": "Balança Digital de Cozinha 10KG SF-400B",
+      "priceMin": "45.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-msyp1tm8dszp62",
+      "offerLink": "https://s.shopee.com.br/5LEhDgWq6Q",
+      "productCatIds": [
+        100636,
+        100717,
+        101234
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
+    {
+      "itemId": 23699667473,
+      "productName": "Kit 3 Balanças Digitais de Cozinha 10kg SF-400B",
+      "priceMin": "145.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-msyp1tm8dszp62",
+      "offerLink": "https://s.shopee.com.br/5VY7PzWClT",
+      "productCatIds": [
+        100636,
+        100717,
+        101234
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
+    {
+      "itemId": 21699254020,
+      "productName": "Panela De Barro Mineira Artesanal N 0,1, e 2",
+      "priceMin": "35",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv0mn2j31iu5c0",
+      "offerLink": "https://s.shopee.com.br/50bqp4Y6mO",
+      "productCatIds": [
+        100636,
+        100717,
+        101219
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
+    {
+      "itemId": 23893575477,
+      "productName": "QUARTINHA DE BARRO ENVERNIZADO 13CM N°0 KIT 2 UNIDADES",
+      "priceMin": "44.6",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820md-mqyercuitgqtf0",
+      "offerLink": "https://s.shopee.com.br/5AvH1NXTRR",
+      "productCatIds": [
+        100636,
+        100717,
+        101237
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
+    {
+      "itemId": 19399234736,
+      "productName": "Tachinho Cobre E Dourado Puro 10 cm",
+      "priceMin": "34.8",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltclw2n7jbn86d",
+      "offerLink": "https://s.shopee.com.br/4fz0QSZNSM",
+      "productCatIds": [
+        100636,
+        100717,
+        101232
+      ],
+      "category": "Casa & Cozinha",
+      "lastChecked": 1798827948207
+    },
     {
       "itemId": 23298926085,
       "productName": "Faca Cutelo, Chef 30cm, Cabo em Madeira c/ Anel e Serrilhado em Dorso + Bainha Couro",
@@ -180,96 +270,6 @@
       ],
       "category": "Casa & Cozinha",
       "lastChecked": 1798817929640
-    },
-    {
-      "itemId": 22997894569,
-      "productName": "Sifão Sanfonado Preto Ajustável Extensivo Flexível Pia Banheiro Cozinha Black - Astra",
-      "priceMin": "17.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ogc2n2ryip6d",
-      "offerLink": "https://s.shopee.com.br/5qAxobUw5V",
-      "productCatIds": [
-        100636,
-        100715,
-        101188
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
-    },
-    {
-      "itemId": 22399706353,
-      "productName": "Balança Digital de Cozinha 10KG SF-400B",
-      "priceMin": "45.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-msyp1tm8dszp62",
-      "offerLink": "https://s.shopee.com.br/5LEhDgWq6Q",
-      "productCatIds": [
-        100636,
-        100717,
-        101234
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
-    },
-    {
-      "itemId": 23699667473,
-      "productName": "Kit 3 Balanças Digitais de Cozinha 10kg SF-400B",
-      "priceMin": "145.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-msyp1tm8dszp62",
-      "offerLink": "https://s.shopee.com.br/5VY7PzWClT",
-      "productCatIds": [
-        100636,
-        100717,
-        101234
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
-    },
-    {
-      "itemId": 21699254020,
-      "productName": "Panela De Barro Mineira Artesanal N 0,1, e 2",
-      "priceMin": "35",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv0mn2j31iu5c0",
-      "offerLink": "https://s.shopee.com.br/50bqp4Y6mO",
-      "productCatIds": [
-        100636,
-        100717,
-        101219
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
-    },
-    {
-      "itemId": 23893575477,
-      "productName": "QUARTINHA DE BARRO ENVERNIZADO 13CM N°0 KIT 2 UNIDADES",
-      "priceMin": "44.6",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820md-mqyercuitgqtf0",
-      "offerLink": "https://s.shopee.com.br/5AvH1NXTRR",
-      "productCatIds": [
-        100636,
-        100717,
-        101237
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
-    },
-    {
-      "itemId": 19399234736,
-      "productName": "Tachinho Cobre E Dourado Puro 10 cm",
-      "priceMin": "34.8",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltclw2n7jbn86d",
-      "offerLink": "https://s.shopee.com.br/4fz0QSZNSM",
-      "productCatIds": [
-        100636,
-        100717,
-        101232
-      ],
-      "category": "Casa & Cozinha",
-      "lastChecked": 1798817935787
     },
     {
       "itemId": 58214157448,
@@ -827,6 +827,456 @@
       "lastChecked": 1798775059200
     },
     {
+      "itemId": 18399885386,
+      "productName": "Fone Bluetooth 5.3 Original  Cancelamento de Ruído + Bateria 30h À Prova D’Água",
+      "priceMin": "115",
+      "priceDiscountRate": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lt-mr17lfqgpfrb78",
+      "offerLink": "https://s.shopee.com.br/4qIQcnGKrE",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58201079273,
+      "productName": "Fone De Ouvido Bluetooth PowerTech Pro 2ª Geração Sem Fio Premium Resistente Água",
+      "priceMin": "249.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjc8kkw3z0m91",
+      "offerLink": "https://s.shopee.com.br/5AvH1PF4BK",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58208551350,
+      "productName": "fone de ouvido bluetooth com cancelamento de ruido, Bluetooth 5.0 Para Android e IOS",
+      "priceMin": "43.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mmuyewr42e4k60",
+      "offerLink": "https://s.shopee.com.br/2qXMF7Nwuu",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58250649294,
+      "productName": "Óculos de Sol + Fone Bluetooth Sem Fio",
+      "priceMin": "55",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh35w8kgdjif84",
+      "offerLink": "https://s.shopee.com.br/6AnoDE6qpG",
+      "productCatIds": [
+        100009,
+        100030,
+        100151
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58261030121,
+      "productName": "Fone de Ouvido Esportivo de Pendurar na Orelha AGOLD Bluetooth 5.3 à Prova d'Água IPX5",
+      "priceMin": "180",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mogvp77bz0g67e",
+      "offerLink": "https://s.shopee.com.br/3g6TEeKmEB",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 41428737924,
+      "productName": "Fone De Ouvido Bluetooth Sem Fio Air DotsPro 2 com Display E6S 5.1 Tws Microfone Academia Preto.",
+      "priceMin": "57.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mn819ro0yp6qdf",
+      "offerLink": "https://s.shopee.com.br/5qAxoc87VE",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 23199260325,
+      "productName": "Fone De Ouvido Bluetooth Sem Fio Com Alta Qualidade e Visor Digital X51",
+      "priceMin": "149.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj27gfb5rxmr99",
+      "offerLink": "https://s.shopee.com.br/5frXcJ8kqD",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 22394305083,
+      "productName": "Fone De Ouvido Sem Fio Bluetooth TWS Wallo T23 Ultra Grave!",
+      "priceMin": "129.95",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-minhu2bknjsyb3",
+      "offerLink": "https://s.shopee.com.br/907zyszdq1",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 19398276088,
+      "productName": "Fone De Ouvido Sem Fio Bluetooth TWS PMCELL HP-32!",
+      "priceMin": "79.95",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2120za5cec64",
+      "offerLink": "https://s.shopee.com.br/8poZma0HB0",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58272153350,
+      "productName": "Fone De Ouvido Bluetooth Estéreo com Microfone Encaixe De Orelha",
+      "priceMin": "30.34",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825al-mv2rjy1l4lqhd0",
+      "offerLink": "https://s.shopee.com.br/8fV9aH0uVz",
+      "productCatIds": [
+        100535,
+        100578,
+        0
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827955116
+    },
+    {
+      "itemId": 58208946116,
+      "productName": "Caixa caixinha de som portátil Bluetooth Modelo go Resistente À Água - Tech Otoni",
+      "priceMin": "55.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuh-mn3me9grj952a4",
+      "offerLink": "https://s.shopee.com.br/115i3jmrW4",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959697
+    },
+    {
+      "itemId": 46771775908,
+      "productName": "Kit 3 Quadros Gamer Azul – Controle, Mouse e Caixa de Som",
+      "priceMin": "38.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259l-mvknud1nzxmp58",
+      "offerLink": "https://s.shopee.com.br/7KzlbNoo61",
+      "productCatIds": [
+        100636,
+        100711,
+        101156
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959697
+    },
+    {
+      "itemId": 23598856093,
+      "productName": "Carpete Com Resina Automotivo Forração Festa Caixa de Som Evento Carro 2m",
+      "priceMin": "45.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824g0-me4l8yfnt7usc6",
+      "offerLink": "https://s.shopee.com.br/6L7EcXF0wU",
+      "productCatIds": [
+        102187,
+        102249,
+        102250
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959697
+    },
+    {
+      "itemId": 22899431576,
+      "productName": "Miniatura Batmóvel 1989 Escala em Metal 1/32 - Som, Luz Edição de Luxo na Caixa Produto Licenciado",
+      "priceMin": "169.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1ovikn9n2cc8",
+      "offerLink": "https://s.shopee.com.br/Lq1GVpOs0",
+      "productCatIds": [
+        100639,
+        100737,
+        101388
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 58271308330,
+      "productName": "Lâmpada Caixa de Som Led Rgb Bluetooth + Controle Remoto PX-2321",
+      "priceMin": "39.88",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825ak-muoeinx3xszt6c",
+      "offerLink": "https://s.shopee.com.br/BWb4Cq2D1",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 58270789804,
+      "productName": "Caixa de Som Portátil Boombox 2 - Camuflada",
+      "priceMin": "301.51",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-8257s-mugzz3ro80ei7f",
+      "offerLink": "https://s.shopee.com.br/5AvH1OX041",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 58222036068,
+      "productName": "Caixa de Som LED Bluetooth Portátil 15W Altomex A-81",
+      "priceMin": "153.49",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825a6-mv0bryd8drer42",
+      "offerLink": "https://s.shopee.com.br/4qIQcmYGjz",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 58221831142,
+      "productName": "Caixa de som Mini Metal Bluetooth Sem Fio Portátil",
+      "priceMin": "36.6",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825aq-muwn1cyvjbic56",
+      "offerLink": "https://s.shopee.com.br/40jJdFbRQs",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 58220898270,
+      "productName": "CAIXA DE SOM BLUETOOTH DISTÂNCIA 10 METROS",
+      "priceMin": "140.96",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-82589-muixk6j3j3lw3d",
+      "offerLink": "https://s.shopee.com.br/4VfaEAZXPx",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 22495390078,
+      "productName": "Caixa de som LED Bluetooth Entrada Microfone P10 Altomex AL-3303 / KA-8910",
+      "priceMin": "191.07",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-8259l-mv50wpo28747ef",
+      "offerLink": "https://s.shopee.com.br/4fz0QTYu4w",
+      "productCatIds": [
+        100535,
+        100582,
+        100625
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827959698
+    },
+    {
+      "itemId": 15742991199,
+      "productName": "Mouse Gamer RGB 4 Botões 1000 DPI JK 1604A R8",
+      "priceMin": "49.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/d276ccfe78b8e6501ca070be314d55f1",
+      "offerLink": "https://s.shopee.com.br/gSrf8NKTi",
+      "productCatIds": [
+        100644,
+        101941,
+        101998
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 13172362635,
+      "productName": "Mouse Gamer RGB 7 Botões 7200 DPI SOFT PRO 1619B R8",
+      "priceMin": "78.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/8aeb06f6389de2794b95c8730d0a62d0",
+      "offerLink": "https://s.shopee.com.br/1BP8G3LQSn",
+      "productCatIds": [
+        100644,
+        101941,
+        101998
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 23699016543,
+      "productName": "CAMISETA DA MINNIE MOUSE – ESTILO, CONFORTO E DIVERSÃO!",
+      "priceMin": "100",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mftza95pcohz3c",
+      "offerLink": "https://s.shopee.com.br/AAJwyae1LI",
+      "productCatIds": [
+        100633,
+        100691,
+        101052
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 21598328561,
+      "productName": "CAMISETA MICKEY MOUSE - Qualidade Premium | Entrega Rápida | Frete Grátis",
+      "priceMin": "100",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfrnmdafxipw9c",
+      "offerLink": "https://s.shopee.com.br/A00WmHeegH",
+      "productCatIds": [
+        100017,
+        100099,
+        100352
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 23598090965,
+      "productName": "Estojo Box Mickey Mouse Com Divisória - Dac",
+      "priceMin": "124.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfh3-m40rr2grxkzf29",
+      "offerLink": "https://s.shopee.com.br/6AnoDQxXl7",
+      "productCatIds": [
+        100638,
+        100732,
+        101359
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 22098083307,
+      "productName": "Teclado Gamer Sonic Led Letron",
+      "priceMin": "259.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgs-m3gqpyhl3m07eb",
+      "offerLink": "https://s.shopee.com.br/1qep3HIt6r",
+      "productCatIds": [
+        100644,
+        101941,
+        101999
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 23193594633,
+      "productName": "Conjunto de Pintura a Dedo Mickey Mouse - Dac",
+      "priceMin": "62.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgt-m40qtp6lv5o43c",
+      "offerLink": "https://s.shopee.com.br/AKdNAtdO0N",
+      "productCatIds": [
+        100638,
+        100733,
+        101367
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 21497973921,
+      "productName": "Mouse Pad Slim Hello Kitty - Letron",
+      "priceMin": "16.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-m1hdrc2le2iw60",
+      "offerLink": "https://s.shopee.com.br/5LEhDhwQ9R",
+      "productCatIds": [
+        100644,
+        101940,
+        101996
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 20699574024,
+      "productName": "Combo Teclado e Mouse Fini Sem Fio Com Mini Receptor -Letron",
+      "priceMin": "254.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2h-m4vxmag2u0jy02",
+      "offerLink": "https://s.shopee.com.br/115i3kM3nk",
+      "productCatIds": [
+        100644,
+        101941,
+        102001
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
+      "itemId": 15343019590,
+      "productName": "Teclado Gamer USB Led Multi L-PRO 1820 R8",
+      "priceMin": "104.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/9a0ca7f25d5a132c261073675328c36e",
+      "offerLink": "https://s.shopee.com.br/1W1yefK9mp",
+      "productCatIds": [
+        100644,
+        101941,
+        101999
+      ],
+      "category": "Eletrônicos",
+      "lastChecked": 1798827965774
+    },
+    {
       "itemId": 58266007209,
       "productName": "O Casamento de Zé Teclado com Maria Escola – Crispiniano Neto | IMEPH",
       "priceMin": "14",
@@ -842,36 +1292,6 @@
       "lastChecked": 1798817952001
     },
     {
-      "itemId": 22098083307,
-      "productName": "Teclado Gamer Sonic Led Letron",
-      "priceMin": "259.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgs-m3gqpyhl3m07eb",
-      "offerLink": "https://s.shopee.com.br/1qep3HIt6r",
-      "productCatIds": [
-        100644,
-        101941,
-        101999
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817952001
-    },
-    {
-      "itemId": 15343019590,
-      "productName": "Teclado Gamer USB Led Multi L-PRO 1820 R8",
-      "priceMin": "104.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/9a0ca7f25d5a132c261073675328c36e",
-      "offerLink": "https://s.shopee.com.br/1W1yefK9mp",
-      "productCatIds": [
-        100644,
-        101941,
-        101999
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817952001
-    },
-    {
       "itemId": 10684440747,
       "productName": "Combo Gamer Teclado E Mouse USB Led X-Black 1909 R8",
       "priceMin": "101.9",
@@ -882,51 +1302,6 @@
         100644,
         101941,
         101999
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817952001
-    },
-    {
-      "itemId": 20699574024,
-      "productName": "Combo Teclado e Mouse Fini Sem Fio Com Mini Receptor -Letron",
-      "priceMin": "254.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2h-m4vxmag2u0jy02",
-      "offerLink": "https://s.shopee.com.br/115i3kM3nk",
-      "productCatIds": [
-        100644,
-        101941,
-        102001
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817952001
-    },
-    {
-      "itemId": 15742991199,
-      "productName": "Mouse Gamer RGB 4 Botões 1000 DPI JK 1604A R8",
-      "priceMin": "49.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/d276ccfe78b8e6501ca070be314d55f1",
-      "offerLink": "https://s.shopee.com.br/gSrf8NKTi",
-      "productCatIds": [
-        100644,
-        101941,
-        101998
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817952001
-    },
-    {
-      "itemId": 13172362635,
-      "productName": "Mouse Gamer RGB 7 Botões 7200 DPI SOFT PRO 1619B R8",
-      "priceMin": "78.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/8aeb06f6389de2794b95c8730d0a62d0",
-      "offerLink": "https://s.shopee.com.br/1BP8G3LQSn",
-      "productCatIds": [
-        100644,
-        101941,
-        101998
       ],
       "category": "Eletrônicos",
       "lastChecked": 1798817952001
@@ -1067,42 +1442,12 @@
       "lastChecked": 1798817956880
     },
     {
-      "itemId": 18399885386,
-      "productName": "Fone Bluetooth 5.3 Original  Cancelamento de Ruído + Bateria 30h À Prova D’Água",
-      "priceMin": "115",
-      "priceDiscountRate": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lt-mr17lfqgpfrb78",
-      "offerLink": "https://s.shopee.com.br/4qIQcnGKrE",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817956880
-    },
-    {
       "itemId": 58201101989,
       "productName": "Fone De Ouvido Sem Fio Compativel com Xiaomi, Samsung e Moto",
       "priceMin": "78",
       "priceDiscountRate": 61,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjigg3p4qh262",
       "offerLink": "https://s.shopee.com.br/4fz0QUGyCD",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798817956880
-    },
-    {
-      "itemId": 58201079273,
-      "productName": "Fone De Ouvido Bluetooth PowerTech Pro 2ª Geração Sem Fio Premium Resistente Água",
-      "priceMin": "249.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjc8kkw3z0m91",
-      "offerLink": "https://s.shopee.com.br/5AvH1PF4BK",
       "productCatIds": [
         100535,
         100578,
@@ -1125,276 +1470,6 @@
       ],
       "category": "Eletrônicos",
       "lastChecked": 1798817956880
-    },
-    {
-      "itemId": 58208946116,
-      "productName": "Caixa caixinha de som portátil Bluetooth Modelo go Resistente À Água - Tech Otoni",
-      "priceMin": "55.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuh-mn3me9grj952a4",
-      "offerLink": "https://s.shopee.com.br/115i3jmrW4",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 46771775908,
-      "productName": "Kit 3 Quadros Gamer Azul – Controle, Mouse e Caixa de Som",
-      "priceMin": "38.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259l-mvknud1nzxmp58",
-      "offerLink": "https://s.shopee.com.br/7KzlbNoo61",
-      "productCatIds": [
-        100636,
-        100711,
-        101156
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 23598856093,
-      "productName": "Carpete Com Resina Automotivo Forração Festa Caixa de Som Evento Carro 2m",
-      "priceMin": "45.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824g0-me4l8yfnt7usc6",
-      "offerLink": "https://s.shopee.com.br/6L7EcXF0wU",
-      "productCatIds": [
-        102187,
-        102249,
-        102250
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 22899431576,
-      "productName": "Miniatura Batmóvel 1989 Escala em Metal 1/32 - Som, Luz Edição de Luxo na Caixa Produto Licenciado",
-      "priceMin": "169.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1ovikn9n2cc8",
-      "offerLink": "https://s.shopee.com.br/Lq1GVpOs0",
-      "productCatIds": [
-        100639,
-        100737,
-        101388
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58271308330,
-      "productName": "Lâmpada Caixa de Som Led Rgb Bluetooth + Controle Remoto PX-2321",
-      "priceMin": "39.88",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825ak-muoeinx3xszt6c",
-      "offerLink": "https://s.shopee.com.br/BWb4Cq2D1",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58270789804,
-      "productName": "Caixa de Som Portátil Boombox 2 - Camuflada",
-      "priceMin": "301.51",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-8257s-mugzz3ro80ei7f",
-      "offerLink": "https://s.shopee.com.br/5AvH1OX041",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58222036068,
-      "productName": "Caixa de Som LED Bluetooth Portátil 15W Altomex A-81",
-      "priceMin": "153.49",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825a6-mv0bryd8drer42",
-      "offerLink": "https://s.shopee.com.br/4qIQcmYGjz",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58221831142,
-      "productName": "Caixa de som Mini Metal Bluetooth Sem Fio Portátil",
-      "priceMin": "36.6",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825aq-muwn1cyvjbic56",
-      "offerLink": "https://s.shopee.com.br/40jJdFbRQs",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58220898270,
-      "productName": "CAIXA DE SOM BLUETOOTH DISTÂNCIA 10 METROS",
-      "priceMin": "140.96",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-82589-muixk6j3j3lw3d",
-      "offerLink": "https://s.shopee.com.br/4VfaEAZXPx",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 22495390078,
-      "productName": "Caixa de som LED Bluetooth Entrada Microfone P10 Altomex AL-3303 / KA-8910",
-      "priceMin": "191.07",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-8259l-mv50wpo28747ef",
-      "offerLink": "https://s.shopee.com.br/4fz0QTYu4w",
-      "productCatIds": [
-        100535,
-        100582,
-        100625
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798807028481
-    },
-    {
-      "itemId": 58208551350,
-      "productName": "fone de ouvido bluetooth com cancelamento de ruido, Bluetooth 5.0 Para Android e IOS",
-      "priceMin": "43.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mmuyewr42e4k60",
-      "offerLink": "https://s.shopee.com.br/2qXMF7Nwuu",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 58250649294,
-      "productName": "Óculos de Sol + Fone Bluetooth Sem Fio",
-      "priceMin": "55",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh35w8kgdjif84",
-      "offerLink": "https://s.shopee.com.br/6AnoDE6qpG",
-      "productCatIds": [
-        100009,
-        100030,
-        100151
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 58261030121,
-      "productName": "Fone de Ouvido Esportivo de Pendurar na Orelha AGOLD Bluetooth 5.3 à Prova d'Água IPX5",
-      "priceMin": "180",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mogvp77bz0g67e",
-      "offerLink": "https://s.shopee.com.br/3g6TEeKmEB",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 41428737924,
-      "productName": "Fone De Ouvido Bluetooth Sem Fio Air DotsPro 2 com Display E6S 5.1 Tws Microfone Academia Preto.",
-      "priceMin": "57.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mn819ro0yp6qdf",
-      "offerLink": "https://s.shopee.com.br/5qAxoc87VE",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 23199260325,
-      "productName": "Fone De Ouvido Bluetooth Sem Fio Com Alta Qualidade e Visor Digital X51",
-      "priceMin": "149.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj27gfb5rxmr99",
-      "offerLink": "https://s.shopee.com.br/5frXcJ8kqD",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 22394305083,
-      "productName": "Fone De Ouvido Sem Fio Bluetooth TWS Wallo T23 Ultra Grave!",
-      "priceMin": "129.95",
-      "priceDiscountRate": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-minhu2bknjsyb3",
-      "offerLink": "https://s.shopee.com.br/907zyszdq1",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 19398276088,
-      "productName": "Fone De Ouvido Sem Fio Bluetooth TWS PMCELL HP-32!",
-      "priceMin": "79.95",
-      "priceDiscountRate": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2120za5cec64",
-      "offerLink": "https://s.shopee.com.br/8poZma0HB0",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
-    },
-    {
-      "itemId": 58272153350,
-      "productName": "Fone De Ouvido Bluetooth Estéreo com Microfone Encaixe De Orelha",
-      "priceMin": "30.34",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825al-mv2rjy1l4lqhd0",
-      "offerLink": "https://s.shopee.com.br/8fV9aH0uVz",
-      "productCatIds": [
-        100535,
-        100578,
-        0
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796446995
     },
     {
       "itemId": 58272063936,
@@ -1577,81 +1652,6 @@
       "lastChecked": 1798796454722
     },
     {
-      "itemId": 23194519345,
-      "productName": "Relogio Smartwatch Inteligente Rosa Bluetooth Pulseira",
-      "priceMin": "334.86",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gu-mfob2lqxm5u61e",
-      "offerLink": "https://s.shopee.com.br/5frXcJZ9dq",
-      "productCatIds": [
-        100635,
-        100703,
-        101111
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796454722
-    },
-    {
-      "itemId": 23699016543,
-      "productName": "CAMISETA DA MINNIE MOUSE – ESTILO, CONFORTO E DIVERSÃO!",
-      "priceMin": "100",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mftza95pcohz3c",
-      "offerLink": "https://s.shopee.com.br/AAJwyae1LI",
-      "productCatIds": [
-        100633,
-        100691,
-        101052
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796458763
-    },
-    {
-      "itemId": 21598328561,
-      "productName": "CAMISETA MICKEY MOUSE - Qualidade Premium | Entrega Rápida | Frete Grátis",
-      "priceMin": "100",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfrnmdafxipw9c",
-      "offerLink": "https://s.shopee.com.br/A00WmHeegH",
-      "productCatIds": [
-        100017,
-        100099,
-        100352
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796458763
-    },
-    {
-      "itemId": 23598090965,
-      "productName": "Estojo Box Mickey Mouse Com Divisória - Dac",
-      "priceMin": "124.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfh3-m40rr2grxkzf29",
-      "offerLink": "https://s.shopee.com.br/6AnoDQxXl7",
-      "productCatIds": [
-        100638,
-        100732,
-        101359
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796458763
-    },
-    {
-      "itemId": 23193594633,
-      "productName": "Conjunto de Pintura a Dedo Mickey Mouse - Dac",
-      "priceMin": "62.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgt-m40qtp6lv5o43c",
-      "offerLink": "https://s.shopee.com.br/AKdNAtdO0N",
-      "productCatIds": [
-        100638,
-        100733,
-        101367
-      ],
-      "category": "Eletrônicos",
-      "lastChecked": 1798796458763
-    },
-    {
       "itemId": 20699566337,
       "productName": "Lixador Para Pés Elétrico E Removedor De Calos Portátil Usb 110v/220v",
       "priceMin": "23.99",
@@ -1664,7 +1664,7 @@
         100866
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
     },
     {
       "itemId": 23893409488,
@@ -1679,7 +1679,7 @@
         100866
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
     },
     {
       "itemId": 22493924268,
@@ -1694,7 +1694,7 @@
         100866
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
     },
     {
       "itemId": 58262712269,
@@ -1709,22 +1709,7 @@
         100866
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
-    },
-    {
-      "itemId": 43801761060,
-      "productName": "Lixador de Pé Elétrico - Esfoliador Tira Calos Pedicure Portátil Marisa Lixa Elimina Calo Portátil",
-      "priceMin": "44.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma1sr3r6i9z681",
-      "offerLink": "https://s.shopee.com.br/80FSOcHPUp",
-      "productCatIds": [
-        100630,
-        100658,
-        100867
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
     },
     {
       "itemId": 22298659668,
@@ -1739,7 +1724,22 @@
         0
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
+    },
+    {
+      "itemId": 43801761060,
+      "productName": "Lixador de Pé Elétrico - Esfoliador Tira Calos Pedicure Portátil Marisa Lixa Elimina Calo Portátil",
+      "priceMin": "44.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma1sr3r6i9z681",
+      "offerLink": "https://s.shopee.com.br/80FSOcHPUp",
+      "productCatIds": [
+        100630,
+        100658,
+        100867
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827972375
     },
     {
       "itemId": 23394144128,
@@ -1754,7 +1754,322 @@
         100866
       ],
       "category": "Beleza",
-      "lastChecked": 1798817960856
+      "lastChecked": 1798827972375
+    },
+    {
+      "itemId": 22894693777,
+      "productName": "Chapinha Triondas Ondulador Formador Triplo 22mm Modelador de Cachos Onda Cabelo Cerâmica 200°C",
+      "priceMin": "76",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821du-mh80w1ay79xkfc",
+      "offerLink": "https://s.shopee.com.br/4VfaEBi0Hl",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977219
+    },
+    {
+      "itemId": 58270435388,
+      "productName": "Ondulador Triplo de Cabelo 22mm Modelador de Triondas Cerâmico 200°C para Cabelos Longos e Curtos",
+      "priceMin": "46.99",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-muaij6sp34sh11",
+      "offerLink": "https://s.shopee.com.br/6L7EPYsh0Y",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 22097380307,
+      "productName": "Chapinha Triondas Ondulador Formador Triplo 25mm 22mm 32MM Modelador de Cachos Onda Cabelo Cerâmica 200°C",
+      "priceMin": "79.99",
+      "priceDiscountRate": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mov5ppapz7yb26",
+      "offerLink": "https://s.shopee.com.br/6VQebrs3fb",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 20599716782,
+      "productName": "Chapinha Triondas Ondulador Formador Triplo  22mm 25mm 32MM Modelador de Cachos Onda Cabelo Cerâmica 200°C",
+      "priceMin": "79.99",
+      "priceDiscountRate": 27,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mov64o1duha81c",
+      "offerLink": "https://s.shopee.com.br/40jJdH1Zk8",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 19597624668,
+      "productName": "Chapinha Triondas Ondulador Formador Triplo Cerâmica Para Cabelo Longo E Curto 200°C - A702",
+      "priceMin": "52.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrhnbb6ondhp69",
+      "offerLink": "https://s.shopee.com.br/4B2jpa0wPB",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 23499322039,
+      "productName": "Chapinha Modelador Cachos Triondas Ondulador Cacheador 25Mm",
+      "priceMin": "189",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbongfc8kxuf9",
+      "offerLink": "https://s.shopee.com.br/4VfaEBzfjH",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 58254678930,
+      "productName": "Chapinha Triondas Rosa Bivolt 25Mm Ondulador Profissional",
+      "priceMin": "189",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbslv7486pv93",
+      "offerLink": "https://s.shopee.com.br/4LMA1t0J4E",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827977220
+    },
+    {
+      "itemId": 23798008577,
+      "productName": "Kit Escova Progressiva Grace Unique 100ml com Cumbuca + Espátula - Prático e Completo",
+      "priceMin": "72",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reng-m283tho1gfk07f",
+      "offerLink": "https://s.shopee.com.br/3qPtQzWSqg",
+      "productCatIds": [
+        100630,
+        100659,
+        100871
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 23598111513,
+      "productName": "Paleta de Tinta Princesas Aquarela 12 Cores C/ Pincel - Dac",
+      "priceMin": "31.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra39-m4qeg90oabycb5",
+      "offerLink": "https://s.shopee.com.br/3g6TEgX6Bf",
+      "productCatIds": [
+        100638,
+        100733,
+        101363
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 21099567063,
+      "productName": "Estojo c/ Tintas p/Tecido Harry Potter 5 cores + Pincel  Dac",
+      "priceMin": "64.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rff7-m3cljlqe6c4lfd",
+      "offerLink": "https://s.shopee.com.br/W9RT1J7GV",
+      "productCatIds": [
+        100638,
+        100733,
+        101370
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 23494955932,
+      "productName": "✨ PINCEL Nº 6 PARA ILUMINADOR ✨",
+      "priceMin": "8.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mo4lkt747b41b7",
+      "offerLink": "https://s.shopee.com.br/6q3VDGMq6v",
+      "productCatIds": [
+        100630,
+        100663,
+        100885
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 54316613454,
+      "productName": "Porta Caneta Decorativo 3D com Corações – Organizador de Mesa e Porta Pincel de Maquiagem",
+      "priceMin": "14.31",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82592-msatgtjhhb7n9a",
+      "offerLink": "https://s.shopee.com.br/3BACdlZ0Cc",
+      "productCatIds": [
+        100636,
+        100711,
+        101161
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 23897895420,
+      "productName": "Escovinha Descartável para Sobrancelha 50 Un. Menela",
+      "priceMin": "14.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd4t-m7te5ofl69wn38",
+      "offerLink": "https://s.shopee.com.br/4qIQcpSeoy",
+      "productCatIds": [
+        100630,
+        100663,
+        100885
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 58252685812,
+      "productName": "KIT 30 PINCEIS  PROFISSIONAIS E NECESSÁIRE",
+      "priceMin": "157.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj3ltdo3m1hdd1",
+      "offerLink": "https://s.shopee.com.br/4fz0QWTI9x",
+      "productCatIds": [
+        100630,
+        100663,
+        100885
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827987518
+    },
+    {
+      "itemId": 22894243172,
+      "productName": "ÓLEO DE EUCALIPTO CONCENTRADO 1x500ML + SPRAY 120ML - REPELENTE",
+      "priceMin": "34.9",
+      "priceDiscountRate": 8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgk0wvi9lpu36",
+      "offerLink": "https://s.shopee.com.br/2VuVqXxCBf",
+      "productCatIds": [
+        100630,
+        100664,
+        100905
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 40132285181,
+      "productName": "Kit  C/2  Loção De Limpeza Leite de Colônia - Nota",
+      "priceMin": "39.87",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mq81waim8glc7a",
+      "offerLink": "https://s.shopee.com.br/1LiYSP1dYS",
+      "productCatIds": [
+        100630,
+        100664,
+        100891
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 22498810783,
+      "productName": "PROTETOR SOLAR CORPORAL DERMOSOL 60 ML",
+      "priceMin": "19.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-moh5ft3m800670",
+      "offerLink": "https://s.shopee.com.br/1W1yei10DV",
+      "productCatIds": [
+        100630,
+        100664,
+        100901
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 58255656332,
+      "productName": "Kit 3 Sérum Facial LizzSOFT 30ml Vitamina C Ácido Hialurônico LizzSell",
+      "priceMin": "167.16",
+      "priceDiscountRate": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825au-mwz3c7yseadz06",
+      "offerLink": "https://s.shopee.com.br/1gLOr10MsY",
+      "productCatIds": [
+        100630,
+        100664,
+        100896
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 22894309682,
+      "productName": "Protetor Solar Corporal Dermosol FPS 30",
+      "priceMin": "25.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-moh5ft3m2dqecf",
+      "offerLink": "https://s.shopee.com.br/1qep3JzjXb",
+      "productCatIds": [
+        100630,
+        100664,
+        100901
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 23798809264,
+      "productName": "Tatuagem creme Pomada para Revitalizar e Cicatrizar Tatuagem Dermopele Tatto",
+      "priceMin": "50",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhjca3n47wm17",
+      "offerLink": "https://s.shopee.com.br/9ARPmnXof2",
+      "productCatIds": [
+        100630,
+        100664,
+        100905
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
+    },
+    {
+      "itemId": 13247243454,
+      "productName": "Fortalecedor Bioaqua Para Crescimento De Cílios - 7 Ml",
+      "priceMin": "39.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3h1da76w5dkb3",
+      "offerLink": "https://s.shopee.com.br/907zaUYS01",
+      "productCatIds": [
+        100630,
+        100664,
+        100899
+      ],
+      "category": "Beleza",
+      "lastChecked": 1798827992442
     },
     {
       "itemId": 22892884298,
@@ -1785,111 +2100,6 @@
       ],
       "category": "Beleza",
       "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 22894693777,
-      "productName": "Chapinha Triondas Ondulador Formador Triplo 22mm Modelador de Cachos Onda Cabelo Cerâmica 200°C",
-      "priceMin": "76",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821du-mh80w1ay79xkfc",
-      "offerLink": "https://s.shopee.com.br/4VfaEBi0Hl",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 22097380307,
-      "productName": "Chapinha Triondas Ondulador Formador Triplo 25mm 22mm 32MM Modelador de Cachos Onda Cabelo Cerâmica 200°C",
-      "priceMin": "79.99",
-      "priceDiscountRate": 19,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mov5ppapz7yb26",
-      "offerLink": "https://s.shopee.com.br/6VQebrs3fb",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 20599716782,
-      "productName": "Chapinha Triondas Ondulador Formador Triplo  22mm 25mm 32MM Modelador de Cachos Onda Cabelo Cerâmica 200°C",
-      "priceMin": "79.99",
-      "priceDiscountRate": 27,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mov64o1duha81c",
-      "offerLink": "https://s.shopee.com.br/40jJdH1Zk8",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 19597624668,
-      "productName": "Chapinha Triondas Ondulador Formador Triplo Cerâmica Para Cabelo Longo E Curto 200°C - A702",
-      "priceMin": "52.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrhnbb6ondhp69",
-      "offerLink": "https://s.shopee.com.br/4B2jpa0wPB",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 23499322039,
-      "productName": "Chapinha Modelador Cachos Triondas Ondulador Cacheador 25Mm",
-      "priceMin": "189",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbongfc8kxuf9",
-      "offerLink": "https://s.shopee.com.br/4VfaEBzfjH",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817964466
-    },
-    {
-      "itemId": 58270435388,
-      "productName": "Ondulador Triplo de Cabelo 22mm Modelador de Triondas Cerâmico 200°C para Cabelos Longos e Curtos",
-      "priceMin": "46.99",
-      "priceDiscountRate": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-muaij6sp34sh11",
-      "offerLink": "https://s.shopee.com.br/6L7EPYsh0Y",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817968727
-    },
-    {
-      "itemId": 58254678930,
-      "productName": "Chapinha Triondas Rosa Bivolt 25Mm Ondulador Profissional",
-      "priceMin": "189",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbslv7486pv93",
-      "offerLink": "https://s.shopee.com.br/4LMA1t0J4E",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798817968727
     },
     {
       "itemId": 22593016476,
@@ -2267,214 +2477,454 @@
       "lastChecked": 1798817983644
     },
     {
-      "itemId": 21241579430,
-      "productName": "Perfume Colonia Pega e Não Me Larga",
-      "priceMin": "15",
+      "itemId": 22893509508,
+      "productName": "Mochila Executiva Unisex (202291-202292) De Viagem Impermeável USB de grande capacidade",
+      "priceMin": "149.9",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-lhxl9q54ww269a",
-      "offerLink": "https://s.shopee.com.br/40jJdHnu1M",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m22tax04b5yc3c",
+      "offerLink": "https://s.shopee.com.br/qmHrULcaJ",
       "productCatIds": [
-        100630,
-        100661,
+        100016,
+        100090,
+        100336
+      ],
+      "category": "Moda",
+      "lastChecked": 1798827998312
+    },
+    {
+      "itemId": 46321684394,
+      "productName": "Mochila casual E Moderna Masculina , Modelo 2026",
+      "priceMin": "649.45",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mvikxhx20emaef",
+      "offerLink": "https://s.shopee.com.br/5LEhDlQLlO",
+      "productCatIds": [
+        100016,
+        100089,
         0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798817983644
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 22293141805,
-      "productName": "Goma de Tapioca Hidro- nutritiva Ação Hidratante Umectante Anti frizz e muito Brilho 1 Kg",
-      "priceMin": "89.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m9-mqxmh3uljvnoe1",
-      "offerLink": "https://s.shopee.com.br/60UO0y2M6R",
+      "itemId": 22597156068,
+      "productName": "Organizador Chaves Bobino Key Clip Acessório Prático para Bolsa Mochila",
+      "priceMin": "18.49",
+      "priceDiscountRate": 6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbl1-loeevfxqt96pbf",
+      "offerLink": "https://s.shopee.com.br/5VY7Q43r7m",
       "productCatIds": [
-        100630,
-        100659,
-        100871
+        100636,
+        100721,
+        101262
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 15118355405,
-      "productName": "1 Creme Reduz Redutor de Queixo Duplo Papada by Essencial + Faixa",
-      "priceMin": "59.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/c92f312edef3e7f93e6759f939b9ba14",
-      "offerLink": "https://s.shopee.com.br/8poZOBZ5L0",
+      "itemId": 20615447264,
+      "productName": "Clip para Chaves Bobino Original - Gancho Organizador para Bolsa e Mochila",
+      "priceMin": "18.49",
+      "priceDiscountRate": 6,
+      "imageUrl": "https://cf.shopee.com.br/file/e6a49fbb7d3346ea3789b7762daae33c",
+      "offerLink": "https://s.shopee.com.br/5frXcN3Dmn",
       "productCatIds": [
-        100630,
-        100664,
-        100893
+        100636,
+        100721,
+        101256
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 58258908341,
-      "productName": "Beijo Molhado - Hidratante Labial com Brilho e Vitamina E. ",
-      "priceMin": "29.98",
+      "itemId": 51268597022,
+      "productName": "Mochila Casual Masculina Moda 2026",
+      "priceMin": "752.16",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mn37zm3a6kn645",
-      "offerLink": "https://s.shopee.com.br/8VBizZaM0y",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825az-mtq4nkkff3sx89",
+      "offerLink": "https://s.shopee.com.br/Lq1f1DpiN",
       "productCatIds": [
-        100630,
-        100664,
-        100900
+        100533,
+        100564,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 58212811912,
-      "productName": "Kit Limpa Couro Hidratante Couro Cadillac Limpador Condicionador Evita Rachadura Couvin Jaqueta Bolsa Bota",
-      "priceMin": "79.9",
+      "itemId": 45368424155,
+      "productName": "2026 Mochila Feminina Moda Simples Novo Estilo",
+      "priceMin": "645.34",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824hl-mpmv9m4ho3cy8f",
-      "offerLink": "https://s.shopee.com.br/907zaXkqoC",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259n-mtiwuezz4hdt3b",
+      "offerLink": "https://s.shopee.com.br/1qepRm87fm",
       "productCatIds": [
-        102187,
-        102272,
-        102570
+        100016,
+        100089,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 20699574687,
-      "productName": "Kit Tok Intense Shampoo Condicionador, Mascara Hidratante e Fluido Multifuncional Zuher Cosméticos",
-      "priceMin": "182",
+      "itemId": 54218384919,
+      "productName": "Mochila Masculina 2026 Simples E Elegante , Novo Modelo",
+      "priceMin": "688",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1jy6hxssg3e3",
-      "offerLink": "https://s.shopee.com.br/6fk4oBzokd",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259i-mtiwevfszlkx59",
+      "offerLink": "https://s.shopee.com.br/1W1z3A9OLg",
       "productCatIds": [
-        100630,
-        100659,
-        100871
+        100533,
+        100564,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 22892972910,
-      "productName": "Mascara Hidratante De Mandioca 500g",
-      "priceMin": "78.82",
+      "itemId": 54118384910,
+      "productName": "Mochila Simples E Elegante Para Homens 2026",
+      "priceMin": "648.75",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd71-lugsqiuxu2dq28",
-      "offerLink": "https://s.shopee.com.br/7pw2CKvNNs",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258k-mtiwev6p47igdf",
+      "offerLink": "https://s.shopee.com.br/115iSFBIMZ",
       "productCatIds": [
-        100630,
-        100659,
-        100871
+        100533,
+        100564,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 20497672605,
-      "productName": "Shampoo Hidratante Óleo de Argan 300ml Nutrição Maciez e Brilho para os Fios",
-      "priceMin": "50.38",
+      "itemId": 54318384827,
+      "productName": "Mochila Masculina Moda 2026",
+      "priceMin": "648.75",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-mlm7genmx3wk1f",
-      "offerLink": "https://s.shopee.com.br/7VJBniwe3q",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mtiwewhboumd78",
+      "offerLink": "https://s.shopee.com.br/1BP8eYAf1a",
       "productCatIds": [
-        100630,
-        100659,
-        100869
+        100533,
+        100564,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796485616
+      "category": "Moda",
+      "lastChecked": 1798827998312
     },
     {
-      "itemId": 22894243172,
-      "productName": "ÓLEO DE EUCALIPTO CONCENTRADO 1x500ML + SPRAY 120ML - REPELENTE",
-      "priceMin": "34.9",
+      "itemId": 40734844677,
+      "productName": "2026 Novos Modelos De Mochilas Femininas Simples E Elegantes",
+      "priceMin": "861.49",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aw-mtq7wxwnpafc58",
+      "offerLink": "https://s.shopee.com.br/2BHfqO6qzs",
+      "productCatIds": [
+        100016,
+        100089,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798827998312
+    },
+    {
+      "itemId": 20798031398,
+      "productName": "Vestido Feminino Curto Rodado Camponesa Alcinha Estampado com  Bojo e Forro  Regulável",
+      "priceMin": "57.72",
+      "priceDiscountRate": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhkgczey3h8h38",
+      "offerLink": "https://s.shopee.com.br/8fV9BtVKQm",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 42422906786,
+      "productName": "Vestido Feminina Curta Babado em Saia Elegante",
+      "priceMin": "78.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfg7w802mu4n15",
+      "offerLink": "https://s.shopee.com.br/8poZOCUh5p",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 18698016194,
+      "productName": "Vestido Camponesa Regata Feminino Com Elástex nas Costas Fenda Lateral Rodado Florido Regulável",
+      "priceMin": "105",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4eoxlwzb64h41",
+      "offerLink": "https://s.shopee.com.br/907zaVU3ks",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 23193499277,
+      "productName": "Vestido 3 Marias Liso Longo Com Botões Forrados e Cinto com Detalhe em Babado Moda Evangélica Casual",
+      "priceMin": "105",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reos-m1x3xtva5buwda",
+      "offerLink": "https://s.shopee.com.br/9ARPmoTQPv",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 23893071127,
+      "productName": "Vestido Longo Florido Babado Manga Botao Frontal Alça Dupla",
+      "priceMin": "115",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m29kz6mt0sp2a6",
+      "offerLink": "https://s.shopee.com.br/9Kkpz7Sn4y",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 45952969076,
+      "productName": "Vestido Elegante de Brilho com manga Vuol charmosa...",
+      "priceMin": "55.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mumytmahlhc0fb",
+      "offerLink": "https://s.shopee.com.br/9V4GBQS9k1",
+      "productCatIds": [
+        100017,
+        100104,
+        0
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 21098319061,
+      "productName": "ABADA, VESTIDO, KAFTAN LONGO INDIANO/ AFRICANO",
+      "priceMin": "89",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meub8sskjbb7ed",
+      "offerLink": "https://s.shopee.com.br/9fNgNjRWP4",
+      "productCatIds": [
+        100017,
+        100114,
+        100403
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 23793695186,
+      "productName": "Vestido Infantil Menina Estampado Borboleta Cinto Colorido Princesa",
+      "priceMin": "108.43",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblm-m630q98ps87411",
+      "offerLink": "https://s.shopee.com.br/9ph6a2Qt47",
+      "productCatIds": [
+        100633,
+        100691,
+        101056
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828003388
+    },
+    {
+      "itemId": 23898327846,
+      "productName": "Kit 2 Peças de Vestido Feminino Midi com Manga Princesa com forro e Fenda na Frente Elegância - Moda Casual",
+      "priceMin": "119.6",
       "priceDiscountRate": 8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgk0wvi9lpu36",
-      "offerLink": "https://s.shopee.com.br/2VuVqXxCBf",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7mmwbtsphuc45",
+      "offerLink": "https://s.shopee.com.br/A00WmLQFjA",
       "productCatIds": [
-        100630,
-        100664,
-        100905
+        100017,
+        100104,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
+      "category": "Moda",
+      "lastChecked": 1798828003388
     },
     {
-      "itemId": 40132285181,
-      "productName": "Kit  C/2  Loção De Limpeza Leite de Colônia - Nota",
-      "priceMin": "39.87",
+      "itemId": 23198440108,
+      "productName": "Vestido Feminino Ombro Único Tuli Manga Cumprida",
+      "priceMin": "137",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mq81waim8glc7a",
-      "offerLink": "https://s.shopee.com.br/1LiYSP1dYS",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rff4-m966dtr3awmf92",
+      "offerLink": "https://s.shopee.com.br/AAJwyePcOD",
       "productCatIds": [
-        100630,
-        100664,
-        100891
+        100017,
+        100104,
+        0
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
+      "category": "Moda",
+      "lastChecked": 1798828003388
     },
     {
-      "itemId": 22498810783,
-      "productName": "PROTETOR SOLAR CORPORAL DERMOSOL 60 ML",
-      "priceMin": "19.9",
+      "itemId": 22297997965,
+      "productName": "Conjunto Infantil menino kit camiseta e bermuda 2 a 12 anos a pronta Entrega",
+      "priceMin": "36.9",
+      "priceDiscountRate": 18,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1k15cly7a2292",
+      "offerLink": "https://s.shopee.com.br/5VY7Q52yD6",
+      "productCatIds": [
+        100633,
+        100690,
+        101046
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 23397978478,
+      "productName": "Conjunto Verão kit Infantil juvenil camisa e bermuda Lançamento 2 a 12 anos",
+      "priceMin": "40.92",
+      "priceDiscountRate": 18,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1lg6zztge5mdc",
+      "offerLink": "https://s.shopee.com.br/5LEhDm3bY5",
+      "productCatIds": [
+        100633,
+        100690,
+        101046
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 20097973367,
+      "productName": "Camisa Manga Longa Feminina Social y Casual Listrada em crepinho blusinha soltinha larga Boho",
+      "priceMin": "85",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-moh5ft3m800670",
-      "offerLink": "https://s.shopee.com.br/1W1yei10DV",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7req2-m29n7sio6unw71",
+      "offerLink": "https://s.shopee.com.br/5qAxoh1hXC",
       "productCatIds": [
-        100630,
-        100664,
-        100901
+        100017,
+        100099,
+        100353
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
+      "category": "Moda",
+      "lastChecked": 1798828011222
     },
     {
-      "itemId": 58255656332,
-      "productName": "Kit 3 Sérum Facial LizzSOFT 30ml Vitamina C Ácido Hialurônico LizzSell",
-      "priceMin": "167.16",
-      "priceDiscountRate": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825au-mwz3c7yseadz06",
-      "offerLink": "https://s.shopee.com.br/1gLOr10MsY",
-      "productCatIds": [
-        100630,
-        100664,
-        100896
-      ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
-    },
-    {
-      "itemId": 22894309682,
-      "productName": "Protetor Solar Corporal Dermosol FPS 30",
-      "priceMin": "25.9",
+      "itemId": 18099663222,
+      "productName": "Camisa Cropped Feminina Manga Longa Social Casual Botão Tecido Crepinho Blusa Soltinha Larga Look",
+      "priceMin": "85",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-moh5ft3m2dqecf",
-      "offerLink": "https://s.shopee.com.br/1qep3JzjXb",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3rubkn5fned26",
+      "offerLink": "https://s.shopee.com.br/5frXcO2KsB",
       "productCatIds": [
-        100630,
-        100664,
-        100901
+        100017,
+        100099,
+        100353
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
+      "category": "Moda",
+      "lastChecked": 1798828011222
     },
     {
-      "itemId": 23798809264,
-      "productName": "Tatuagem creme Pomada para Revitalizar e Cicatrizar Tatuagem Dermopele Tatto",
-      "priceMin": "50",
+      "itemId": 23998075190,
+      "productName": "Camisa Feminina Cropped Manga Longa Social Casual Botão Tecido Crepinho Blusa Soltinha Larga Look",
+      "priceMin": "85",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhjca3n47wm17",
-      "offerLink": "https://s.shopee.com.br/9ARPmnXof2",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3rt5jltfarc90",
+      "offerLink": "https://s.shopee.com.br/4qIQcr5VZ2",
       "productCatIds": [
-        100630,
-        100664,
-        100905
+        100017,
+        100099,
+        100353
       ],
-      "category": "Beleza",
-      "lastChecked": 1798796491773
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 40102997637,
+      "productName": "BODY TOMARA QUE CAIA RECORTE NA BARRIGA suplex FORRADO ZERO TRASNPARENCIA",
+      "priceMin": "25.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-maiq390yr5hrb1",
+      "offerLink": "https://s.shopee.com.br/7AgLP9aDqk",
+      "productCatIds": [
+        100017,
+        100099,
+        100355
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 23597171609,
+      "productName": "Blusa Cropped Dray Feminina Fitness Confortavel Ideal Para Malhar Na Academia Crossfit",
+      "priceMin": "60.36",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mpb7auy9a41sdc",
+      "offerLink": "https://s.shopee.com.br/70MvCqarBj",
+      "productCatIds": [
+        100637,
+        100727,
+        101311
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 23393537201,
+      "productName": "Camiseta Infantil Básica Vermelha 100% Algodão – 1, 2 ou 4 Unidades",
+      "priceMin": "23.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfj6ng4ei49374",
+      "offerLink": "https://s.shopee.com.br/7VJBnlYxAq",
+      "productCatIds": [
+        100633,
+        100690,
+        101043
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 19898015446,
+      "productName": "Kit 3 Camisetas Infantis Algodão Preto Cinza e Branco – 4 a 12 Anos",
+      "priceMin": "63",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me051fkynd36d6",
+      "offerLink": "https://s.shopee.com.br/7KzlbSZaVp",
+      "productCatIds": [
+        100633,
+        100690,
+        101043
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
+    },
+    {
+      "itemId": 18699585515,
+      "productName": "Kit 5 Camisetas Infantis Azul Royal 100% Algodão – 4 a 12 Anos",
+      "priceMin": "105",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me05mm4v2xab39",
+      "offerLink": "https://s.shopee.com.br/7pw2CNXgUw",
+      "productCatIds": [
+        100633,
+        100690,
+        101043
+      ],
+      "category": "Moda",
+      "lastChecked": 1798828011222
     },
     {
       "itemId": 23494954415,
@@ -2502,21 +2952,6 @@
         100637,
         100728,
         101319
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817992582
-    },
-    {
-      "itemId": 22893509508,
-      "productName": "Mochila Executiva Unisex (202291-202292) De Viagem Impermeável USB de grande capacidade",
-      "priceMin": "149.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m22tax04b5yc3c",
-      "offerLink": "https://s.shopee.com.br/qmHrULcaJ",
-      "productCatIds": [
-        100016,
-        100090,
-        100336
       ],
       "category": "Moda",
       "lastChecked": 1798817992582
@@ -2625,156 +3060,6 @@
       ],
       "category": "Moda",
       "lastChecked": 1798817992582
-    },
-    {
-      "itemId": 20798031398,
-      "productName": "Vestido Feminino Curto Rodado Camponesa Alcinha Estampado com  Bojo e Forro  Regulável",
-      "priceMin": "57.72",
-      "priceDiscountRate": 22,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhkgczey3h8h38",
-      "offerLink": "https://s.shopee.com.br/8fV9BtVKQm",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 42422906786,
-      "productName": "Vestido Feminina Curta Babado em Saia Elegante",
-      "priceMin": "78.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfg7w802mu4n15",
-      "offerLink": "https://s.shopee.com.br/8poZOCUh5p",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 18698016194,
-      "productName": "Vestido Camponesa Regata Feminino Com Elástex nas Costas Fenda Lateral Rodado Florido Regulável",
-      "priceMin": "105",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4eoxlwzb64h41",
-      "offerLink": "https://s.shopee.com.br/907zaVU3ks",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 23193499277,
-      "productName": "Vestido 3 Marias Liso Longo Com Botões Forrados e Cinto com Detalhe em Babado Moda Evangélica Casual",
-      "priceMin": "105",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reos-m1x3xtva5buwda",
-      "offerLink": "https://s.shopee.com.br/9ARPmoTQPv",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 23893071127,
-      "productName": "Vestido Longo Florido Babado Manga Botao Frontal Alça Dupla",
-      "priceMin": "115",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m29kz6mt0sp2a6",
-      "offerLink": "https://s.shopee.com.br/9Kkpz7Sn4y",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 45952969076,
-      "productName": "Vestido Elegante de Brilho com manga Vuol charmosa...",
-      "priceMin": "55.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mumytmahlhc0fb",
-      "offerLink": "https://s.shopee.com.br/9V4GBQS9k1",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 21098319061,
-      "productName": "ABADA, VESTIDO, KAFTAN LONGO INDIANO/ AFRICANO",
-      "priceMin": "89",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meub8sskjbb7ed",
-      "offerLink": "https://s.shopee.com.br/9fNgNjRWP4",
-      "productCatIds": [
-        100017,
-        100114,
-        100403
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 23793695186,
-      "productName": "Vestido Infantil Menina Estampado Borboleta Cinto Colorido Princesa",
-      "priceMin": "108.43",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblm-m630q98ps87411",
-      "offerLink": "https://s.shopee.com.br/9ph6a2Qt47",
-      "productCatIds": [
-        100633,
-        100691,
-        101056
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 23898327846,
-      "productName": "Kit 2 Peças de Vestido Feminino Midi com Manga Princesa com forro e Fenda na Frente Elegância - Moda Casual",
-      "priceMin": "119.6",
-      "priceDiscountRate": 8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7mmwbtsphuc45",
-      "offerLink": "https://s.shopee.com.br/A00WmLQFjA",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
-    },
-    {
-      "itemId": 23198440108,
-      "productName": "Vestido Feminino Ombro Único Tuli Manga Cumprida",
-      "priceMin": "137",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rff4-m966dtr3awmf92",
-      "offerLink": "https://s.shopee.com.br/AAJwyePcOD",
-      "productCatIds": [
-        100017,
-        100104,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798817998993
     },
     {
       "itemId": 21097972140,
@@ -2927,141 +3212,6 @@
       "lastChecked": 1798818005324
     },
     {
-      "itemId": 46321684394,
-      "productName": "Mochila casual E Moderna Masculina , Modelo 2026",
-      "priceMin": "649.45",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mvikxhx20emaef",
-      "offerLink": "https://s.shopee.com.br/5LEhDlQLlO",
-      "productCatIds": [
-        100016,
-        100089,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 22597156068,
-      "productName": "Organizador Chaves Bobino Key Clip Acessório Prático para Bolsa Mochila",
-      "priceMin": "18.49",
-      "priceDiscountRate": 6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbl1-loeevfxqt96pbf",
-      "offerLink": "https://s.shopee.com.br/5VY7Q43r7m",
-      "productCatIds": [
-        100636,
-        100721,
-        101262
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 20615447264,
-      "productName": "Clip para Chaves Bobino Original - Gancho Organizador para Bolsa e Mochila",
-      "priceMin": "18.49",
-      "priceDiscountRate": 6,
-      "imageUrl": "https://cf.shopee.com.br/file/e6a49fbb7d3346ea3789b7762daae33c",
-      "offerLink": "https://s.shopee.com.br/5frXcN3Dmn",
-      "productCatIds": [
-        100636,
-        100721,
-        101256
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 51268597022,
-      "productName": "Mochila Casual Masculina Moda 2026",
-      "priceMin": "752.16",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825az-mtq4nkkff3sx89",
-      "offerLink": "https://s.shopee.com.br/Lq1f1DpiN",
-      "productCatIds": [
-        100533,
-        100564,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 54218384919,
-      "productName": "Mochila Masculina 2026 Simples E Elegante , Novo Modelo",
-      "priceMin": "688",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259i-mtiwevfszlkx59",
-      "offerLink": "https://s.shopee.com.br/1W1z3A9OLg",
-      "productCatIds": [
-        100533,
-        100564,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 45368424155,
-      "productName": "2026 Mochila Feminina Moda Simples Novo Estilo",
-      "priceMin": "645.34",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259n-mtiwuezz4hdt3b",
-      "offerLink": "https://s.shopee.com.br/1qepRm87fm",
-      "productCatIds": [
-        100016,
-        100089,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 54318384827,
-      "productName": "Mochila Masculina Moda 2026",
-      "priceMin": "648.75",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mtiwewhboumd78",
-      "offerLink": "https://s.shopee.com.br/1BP8eYAf1a",
-      "productCatIds": [
-        100533,
-        100564,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 54118384910,
-      "productName": "Mochila Simples E Elegante Para Homens 2026",
-      "priceMin": "648.75",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258k-mtiwev6p47igdf",
-      "offerLink": "https://s.shopee.com.br/115iSFBIMZ",
-      "productCatIds": [
-        100533,
-        100564,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
-      "itemId": 40734844677,
-      "productName": "2026 Novos Modelos De Mochilas Femininas Simples E Elegantes",
-      "priceMin": "861.49",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aw-mtq7wxwnpafc58",
-      "offerLink": "https://s.shopee.com.br/2BHfqO6qzs",
-      "productCatIds": [
-        100016,
-        100089,
-        0
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807068059
-    },
-    {
       "itemId": 22197323627,
       "productName": "Colchonete Mochila Para Camping Com Alça Solteiro Ortobom",
       "priceMin": "79.9",
@@ -3077,81 +3227,6 @@
       "lastChecked": 1798807068059
     },
     {
-      "itemId": 22297997965,
-      "productName": "Conjunto Infantil menino kit camiseta e bermuda 2 a 12 anos a pronta Entrega",
-      "priceMin": "36.9",
-      "priceDiscountRate": 18,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1k15cly7a2292",
-      "offerLink": "https://s.shopee.com.br/5VY7Q52yD6",
-      "productCatIds": [
-        100633,
-        100690,
-        101046
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 23397978478,
-      "productName": "Conjunto Verão kit Infantil juvenil camisa e bermuda Lançamento 2 a 12 anos",
-      "priceMin": "40.92",
-      "priceDiscountRate": 18,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1lg6zztge5mdc",
-      "offerLink": "https://s.shopee.com.br/5LEhDm3bY5",
-      "productCatIds": [
-        100633,
-        100690,
-        101046
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 20097973367,
-      "productName": "Camisa Manga Longa Feminina Social y Casual Listrada em crepinho blusinha soltinha larga Boho",
-      "priceMin": "85",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7req2-m29n7sio6unw71",
-      "offerLink": "https://s.shopee.com.br/5qAxoh1hXC",
-      "productCatIds": [
-        100017,
-        100099,
-        100353
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 18099663222,
-      "productName": "Camisa Cropped Feminina Manga Longa Social Casual Botão Tecido Crepinho Blusa Soltinha Larga Look",
-      "priceMin": "85",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3rubkn5fned26",
-      "offerLink": "https://s.shopee.com.br/5frXcO2KsB",
-      "productCatIds": [
-        100017,
-        100099,
-        100353
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 23998075190,
-      "productName": "Camisa Feminina Cropped Manga Longa Social Casual Botão Tecido Crepinho Blusa Soltinha Larga Look",
-      "priceMin": "85",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3rt5jltfarc90",
-      "offerLink": "https://s.shopee.com.br/4qIQcr5VZ2",
-      "productCatIds": [
-        100017,
-        100099,
-        100353
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
       "itemId": 58212990232,
       "productName": "Camiseta Masculina Lisa Básica Confort Fit para Dia a Dia",
       "priceMin": "150",
@@ -3165,81 +3240,6 @@
       ],
       "category": "Moda",
       "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 23597171609,
-      "productName": "Blusa Cropped Dray Feminina Fitness Confortavel Ideal Para Malhar Na Academia Crossfit",
-      "priceMin": "60.36",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mpb7auy9a41sdc",
-      "offerLink": "https://s.shopee.com.br/70MvCqarBj",
-      "productCatIds": [
-        100637,
-        100727,
-        101311
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 23393537201,
-      "productName": "Camiseta Infantil Básica Vermelha 100% Algodão – 1, 2 ou 4 Unidades",
-      "priceMin": "23.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfj6ng4ei49374",
-      "offerLink": "https://s.shopee.com.br/7VJBnlYxAq",
-      "productCatIds": [
-        100633,
-        100690,
-        101043
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 19898015446,
-      "productName": "Kit 3 Camisetas Infantis Algodão Preto Cinza e Branco – 4 a 12 Anos",
-      "priceMin": "63",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me051fkynd36d6",
-      "offerLink": "https://s.shopee.com.br/7KzlbSZaVp",
-      "productCatIds": [
-        100633,
-        100690,
-        101043
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 18699585515,
-      "productName": "Kit 5 Camisetas Infantis Azul Royal 100% Algodão – 4 a 12 Anos",
-      "priceMin": "105",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me05mm4v2xab39",
-      "offerLink": "https://s.shopee.com.br/7pw2CNXgUw",
-      "productCatIds": [
-        100633,
-        100690,
-        101043
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807077981
-    },
-    {
-      "itemId": 40102997637,
-      "productName": "BODY TOMARA QUE CAIA RECORTE NA BARRIGA suplex FORRADO ZERO TRASNPARENCIA",
-      "priceMin": "25.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-maiq390yr5hrb1",
-      "offerLink": "https://s.shopee.com.br/7AgLP9aDqk",
-      "productCatIds": [
-        100017,
-        100099,
-        100355
-      ],
-      "category": "Moda",
-      "lastChecked": 1798807084494
     },
     {
       "itemId": 42974573840,
@@ -3314,7 +3314,7 @@
         101068
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 20899775442,
@@ -3329,7 +3329,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 23798732360,
@@ -3344,7 +3344,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 22593935467,
@@ -3359,7 +3359,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 23994027621,
@@ -3374,7 +3374,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 22393925133,
@@ -3389,7 +3389,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 58254660586,
@@ -3404,7 +3404,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 58254619836,
@@ -3419,7 +3419,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 22793931166,
@@ -3434,7 +3434,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 23794426813,
@@ -3449,7 +3449,7 @@
         100593
       ],
       "category": "Calçados",
-      "lastChecked": 1798818016484
+      "lastChecked": 1798828020823
     },
     {
       "itemId": 58254653296,
@@ -4952,6 +4952,126 @@
       "lastChecked": 1798786362366
     },
     {
+      "itemId": 23097295319,
+      "productName": "Copo Térmico One Piece Gelado Quente 500ml Com Tampa Abridor Garrafas Oficial Toei Animation Bebida Geek Nerd Anime",
+      "priceMin": "139.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lshijq4h7ku38c",
+      "offerLink": "https://s.shopee.com.br/8poZOHJSiZ",
+      "productCatIds": [
+        100636,
+        100718,
+        101240
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 23898780763,
+      "productName": "CINZA - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
+      "priceMin": "199.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdw1-md27a4t4foon55",
+      "offerLink": "https://s.shopee.com.br/8VBizfKjOX",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 23893657420,
+      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável - Bege",
+      "priceMin": "97.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdwt-mcnzn6tgo9hc08",
+      "offerLink": "https://s.shopee.com.br/8KsInMLMjU",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 23198687489,
+      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável -PRETO",
+      "priceMin": "199.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdvs-mbpp1hjj525885",
+      "offerLink": "https://s.shopee.com.br/8AYsb3M04V",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 21398272363,
+      "productName": "ROSA - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
+      "priceMin": "199.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdxo-md204swh1ji805",
+      "offerLink": "https://s.shopee.com.br/AKdNB2Dkfw",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 21299845729,
+      "productName": "VERDE - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
+      "priceMin": "199.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdyq-md204dbpu3lj61",
+      "offerLink": "https://s.shopee.com.br/AUwnNLD7Kz",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 23694288833,
+      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável- Azul Marinho",
+      "priceMin": "199.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdwp-md204y37g8jy39",
+      "offerLink": "https://s.shopee.com.br/80FSOkMdPS",
+      "productCatIds": [
+        100637,
+        100725,
+        101271
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
+      "itemId": 58220997869,
+      "productName": "Kit Garrafa Térmica 500ml + 3 Xícaras em Aço Inoxidável  - Preto",
+      "priceMin": "49.29",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825a3-mukpses009hf08",
+      "offerLink": "https://s.shopee.com.br/8fV9ByK63W",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828033463
+    },
+    {
       "itemId": 22892866409,
       "productName": "Garrafa Térmica Copão Personalizado",
       "priceMin": "119.9",
@@ -4964,7 +5084,7 @@
         101241
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 22997367615,
@@ -4979,7 +5099,7 @@
         101240
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 23298314424,
@@ -4994,7 +5114,7 @@
         101379
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 19799095127,
@@ -5009,7 +5129,7 @@
         102248
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 21197497527,
@@ -5024,7 +5144,7 @@
         101238
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 7073284682,
@@ -5039,7 +5159,7 @@
         101241
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 23833481520,
@@ -5054,7 +5174,7 @@
         101241
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
     },
     {
       "itemId": 23833331452,
@@ -5069,7 +5189,367 @@
         101241
       ],
       "category": "Fitness & Saúde",
-      "lastChecked": 1798818034261
+      "lastChecked": 1798828038395
+    },
+    {
+      "itemId": 58261076148,
+      "productName": "Kit 2x Creatina Monohidratada 100% Pura 300g Action + Camisa Dry Fit Cinza Slim Brinde",
+      "priceMin": "199.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mtabkz1m8x6o0f",
+      "offerLink": "https://s.shopee.com.br/7AgLPE3sxh",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 23099494900,
+      "productName": "Creatina Monohidratada 100% Pura 300g Action + Camisa Dry Fit Preta Slim Brinde",
+      "priceMin": "99.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwn6y05yfcow88",
+      "offerLink": "https://s.shopee.com.br/6fk4oJ5myc",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 58261853793,
+      "productName": "Creatina Monohidratada matéria-prima importada 100% Pura 300g 4Action",
+      "priceMin": "99.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mo689ku0d24gc5",
+      "offerLink": "https://s.shopee.com.br/70MvCv4WIe",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 22798845793,
+      "productName": "3  potes de Creatina Gumy samurai Nutrition sabor maçã verde",
+      "priceMin": "239",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdxx0h4a2y9te3",
+      "offerLink": "https://s.shopee.com.br/6q3V0c59df",
+      "productCatIds": [
+        100001,
+        100002,
+        100003
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 58200549594,
+      "productName": "kit Creatina Gummy+ vitamina C Samurai Nutrition 60 cápsulas",
+      "priceMin": "110",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgyesowbgzr9ac",
+      "offerLink": "https://s.shopee.com.br/6L7EPh73ea",
+      "productCatIds": [
+        100001,
+        100002,
+        100003
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 58264561050,
+      "productName": "5 potes Creatina Gummy  - Laboratório ghmuscle",
+      "priceMin": "459.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m1-mqx4isbzrojp4f",
+      "offerLink": "https://s.shopee.com.br/6VQec06QJd",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 58221267465,
+      "productName": "3 Ghdrol + 1 Creatina - Ghmuscle",
+      "priceMin": "329.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-muo57t05li4hd0",
+      "offerLink": "https://s.shopee.com.br/60UO158KKY",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 58271288427,
+      "productName": "2 Ghdrol + 2 Creatina - Ghmuscle",
+      "priceMin": "299.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-muo57t0bygoyd6",
+      "offerLink": "https://s.shopee.com.br/6AnoDO7gzb",
+      "productCatIds": [
+        100001,
+        100002,
+        100005
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828042998
+    },
+    {
+      "itemId": 13738502010,
+      "productName": "Colchonete Profissional Academia Exercícios treino Fitness FIT yoga impermeável colchão tapete",
+      "priceMin": "48.61",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mflfmn8d845hc4",
+      "offerLink": "https://s.shopee.com.br/3Vn32UqySp",
+      "productCatIds": [
+        100637,
+        100725,
+        101294
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 23498667651,
+      "productName": "Colchonete Saco Dormir para Camping Com Zíper Campo Praia Azul Solteir Resistente FA Maringá",
+      "priceMin": "78.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbfensvzvtnmf9",
+      "offerLink": "https://s.shopee.com.br/2VuVqeumUj",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 23394075372,
+      "productName": "Colchonete Saco De Dormir Acampamento 192x75x4cm",
+      "priceMin": "64.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rat2-mao94fbt13hvb5",
+      "offerLink": "https://s.shopee.com.br/30qmRZssTk",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 22892817549,
+      "productName": "Colchonete Alveolado D20 Ortobom (80X190X07) Em Espuma",
+      "priceMin": "49.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx5-lxe65qpdi6hs99",
+      "offerLink": "https://s.shopee.com.br/2gDw2xu99i",
+      "productCatIds": [
+        100636,
+        100724,
+        0
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 22593417070,
+      "productName": "Colchonete Mont Long Acampamento Camping Solteiro Pesca Retiro Ginástica 190x60cm Camuflado",
+      "priceMin": "42.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdw1-m14e1d4xapi615",
+      "offerLink": "https://s.shopee.com.br/2qXMFGtVol",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 22197323627,
+      "productName": "Colchonete Mochila Para Camping Com Alça Solteiro Ortobom",
+      "priceMin": "79.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqw42vowjrxgdf",
+      "offerLink": "https://s.shopee.com.br/2VuWF05aJy",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 20899302678,
+      "productName": "Colchonete Casca De Ovo Confortável Recuperação Massagem D20 Ortobom Solteiro Cor Cinza",
+      "priceMin": "54.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820mb-mqxeddmpfmdh74",
+      "offerLink": "https://s.shopee.com.br/2Lb5eLvPpg",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049183
+    },
+    {
+      "itemId": 23097308803,
+      "productName": "Kit 2 Colchonete Mochila Camping Blue Solteiro 55x175x4cm Ortobom",
+      "priceMin": "199.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwm-lz8zejk1f9sy8f",
+      "offerLink": "https://s.shopee.com.br/20yFe57UKr",
+      "productCatIds": [
+        100637,
+        100725,
+        101273
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828049184
+    },
+    {
+      "itemId": 22693819699,
+      "productName": "Bessie Smith CD Duplo Squeeze Me",
+      "priceMin": "48.93",
+      "priceDiscountRate": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd6z-m79skvy6hl9s2d",
+      "offerLink": "https://s.shopee.com.br/70MvCwCqZi",
+      "productCatIds": [
+        100639,
+        100740,
+        0
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 58264240203,
+      "productName": "Bolsa De Óculos De Sol De Couro Squeeze Retro Pintura A Óleo Padrão PU Com Fechamento Automático Organizador De Capa Pro",
+      "priceMin": "11.98",
+      "priceDiscountRate": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mt02mxidowlh27",
+      "offerLink": "https://s.shopee.com.br/7AgLPFCDEl",
+      "productCatIds": [
+        100009,
+        100030,
+        100153
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 21499229570,
+      "productName": "Garrafa Squeeze Infantil 700ml Stitch Ideal para Escola Passeios e Atividades Externas",
+      "priceMin": "32.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-ltfo7fl7rcswee",
+      "offerLink": "https://s.shopee.com.br/60UO16GebY",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 23892990371,
+      "productName": "Garrafa Squeeze 500ml Patrulha Canina Skye Infantil Escolar Bico Retrátil Rosa Prática e Colorida",
+      "priceMin": "25.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-m0vmm0hbuhyv10",
+      "offerLink": "https://s.shopee.com.br/6L7EPiFNve",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 23733481801,
+      "productName": "GARRAFA SQUEEZE 500ML KIDS DINOSSAURO AZUL",
+      "priceMin": "25.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23030-no3dcbx39vov4d",
+      "offerLink": "https://s.shopee.com.br/6VQec1Ekah",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 23694048847,
+      "productName": "Garrafa Squeeze 750ml Bob Esponja Amarelo Infantil Escolar Esportiva Plástica",
+      "priceMin": "26.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-maabylou2rp246",
+      "offerLink": "https://s.shopee.com.br/5LEhDsJBxU",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 22793133197,
+      "productName": "GARRAFA SQUEEZE 750ML CHARM KITTY",
+      "priceMin": "26.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-lxchujcw256ncf",
+      "offerLink": "https://s.shopee.com.br/5frXcUHvHa",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
+    },
+    {
+      "itemId": 22292594651,
+      "productName": "SQUEEZE PET RED C/ ALCA 600 ML",
+      "priceMin": "26.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-lnd12tprhuq737",
+      "offerLink": "https://s.shopee.com.br/5qAxonHHwd",
+      "productCatIds": [
+        100636,
+        100718,
+        101241
+      ],
+      "category": "Fitness & Saúde",
+      "lastChecked": 1798828055361
     },
     {
       "itemId": 22398521466,
@@ -5192,126 +5672,6 @@
       "lastChecked": 1798818040227
     },
     {
-      "itemId": 13738502010,
-      "productName": "Colchonete Profissional Academia Exercícios treino Fitness FIT yoga impermeável colchão tapete",
-      "priceMin": "48.61",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mflfmn8d845hc4",
-      "offerLink": "https://s.shopee.com.br/3Vn32UqySp",
-      "productCatIds": [
-        100637,
-        100725,
-        101294
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 23498667651,
-      "productName": "Colchonete Saco Dormir para Camping Com Zíper Campo Praia Azul Solteir Resistente FA Maringá",
-      "priceMin": "78.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbfensvzvtnmf9",
-      "offerLink": "https://s.shopee.com.br/2VuVqeumUj",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 23394075372,
-      "productName": "Colchonete Saco De Dormir Acampamento 192x75x4cm",
-      "priceMin": "64.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rat2-mao94fbt13hvb5",
-      "offerLink": "https://s.shopee.com.br/30qmRZssTk",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 22892817549,
-      "productName": "Colchonete Alveolado D20 Ortobom (80X190X07) Em Espuma",
-      "priceMin": "49.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx5-lxe65qpdi6hs99",
-      "offerLink": "https://s.shopee.com.br/2gDw2xu99i",
-      "productCatIds": [
-        100636,
-        100724,
-        0
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 22593417070,
-      "productName": "Colchonete Mont Long Acampamento Camping Solteiro Pesca Retiro Ginástica 190x60cm Camuflado",
-      "priceMin": "42.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdw1-m14e1d4xapi615",
-      "offerLink": "https://s.shopee.com.br/2qXMFGtVol",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 22197323627,
-      "productName": "Colchonete Mochila Para Camping Com Alça Solteiro Ortobom",
-      "priceMin": "79.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqw42vowjrxgdf",
-      "offerLink": "https://s.shopee.com.br/2VuWF05aJy",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 20899302678,
-      "productName": "Colchonete Casca De Ovo Confortável Recuperação Massagem D20 Ortobom Solteiro Cor Cinza",
-      "priceMin": "54.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820mb-mqxeddmpfmdh74",
-      "offerLink": "https://s.shopee.com.br/2Lb5eLvPpg",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
-      "itemId": 23097308803,
-      "productName": "Kit 2 Colchonete Mochila Camping Blue Solteiro 55x175x4cm Ortobom",
-      "priceMin": "199.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwm-lz8zejk1f9sy8f",
-      "offerLink": "https://s.shopee.com.br/20yFe57UKr",
-      "productCatIds": [
-        100637,
-        100725,
-        101273
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818044361
-    },
-    {
       "itemId": 22498726557,
       "productName": "Aplique Decorativo Academia Coração com Halteres em MDF 3mm | Decoração Fitness de Parede",
       "priceMin": "38.1",
@@ -5417,364 +5777,604 @@
       "lastChecked": 1798818049515
     },
     {
-      "itemId": 23135012180,
-      "productName": "Peso de Academia  Sextavado Pintado 2 5 e 7Kg  Musculação e Homegym - Total 28kg",
-      "priceMin": "439.9",
-      "priceDiscountRate": 40,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mvwf3tqxxrsxb4",
-      "offerLink": "https://s.shopee.com.br/2VuVqf7ynU",
+      "itemId": 22398645456,
+      "productName": "Suporte Para Caneta Marcadora Touch 120 Canetas, Box Empilhavel com Colmeia",
+      "priceMin": "43.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfnd7bevkld5f",
+      "offerLink": "https://s.shopee.com.br/7AgLPFgwTl",
       "productCatIds": [
-        100637,
-        100725,
-        101295
+        100636,
+        100721,
+        101258
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818049515
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
     },
     {
-      "itemId": 22693819699,
-      "productName": "Bessie Smith CD Duplo Squeeze Me",
-      "priceMin": "48.93",
-      "priceDiscountRate": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd6z-m79skvy6hl9s2d",
-      "offerLink": "https://s.shopee.com.br/70MvCwCqZi",
+      "itemId": 23493853106,
+      "productName": "Carimbo Marcador Personalizado Para Marcar Bolas De Beach Tennis Substitui Caneta",
+      "priceMin": "39.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qv5p4171xw05",
+      "offerLink": "https://s.shopee.com.br/6fk4oKiqUg",
+      "productCatIds": [
+        100638,
+        100732,
+        101353
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
+    },
+    {
+      "itemId": 23000519481,
+      "productName": "Caneta Personalizada com SEU NOME gravado à laser",
+      "priceMin": "24.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt08cq6ylbhr57",
+      "offerLink": "https://s.shopee.com.br/6q3V0diD9j",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
+    },
+    {
+      "itemId": 58215107156,
+      "productName": "Caneta Cheyenne Hawk Pen  Profissional+ Cabo",
+      "priceMin": "223.97",
+      "priceDiscountRate": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mr6hihdjmpz885",
+      "offerLink": "https://s.shopee.com.br/3g6TEouGa8",
+      "productCatIds": [
+        100630,
+        100663,
+        100890
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
+    },
+    {
+      "itemId": 15223266483,
+      "productName": "Caneta Posca Pc-5m Ponta 2,5mm Branca - Uniball",
+      "priceMin": "42.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra30-m54qznpdospk1a",
+      "offerLink": "https://s.shopee.com.br/3LTcqCvXG6",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
+    },
+    {
+      "itemId": 14074519463,
+      "productName": "Caneta Posca Pc-5M Ponta 2,5mm Kit Com 4 Cores - Uniball",
+      "priceMin": "139.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/373ff46ac97566f3ccab19736fea2746",
+      "offerLink": "https://s.shopee.com.br/3Vn32Vutv9",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061515
+    },
+    {
+      "itemId": 13706358579,
+      "productName": "Caneta Posca Pc-7m Ponta 4.5mm Branca - Uniball",
+      "priceMin": "49.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/7f05dacfcf06a590efcf47a4e4da53ec",
+      "offerLink": "https://s.shopee.com.br/3qPtR7tdFB",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061516
+    },
+    {
+      "itemId": 23597901310,
+      "productName": "Caneta Pompom Com Aplique Hello Kitty Kit C/2un - Leo&Leo",
+      "priceMin": "54.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyg-m0yt6nhh3hhdef",
+      "offerLink": "https://s.shopee.com.br/30qmRawnw4",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061516
+    },
+    {
+      "itemId": 23497066098,
+      "productName": "Caneta Stabilo Point 88 Fineliner - 5 Cores Neon",
+      "priceMin": "54.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbm1-ln3bq6u98s3058",
+      "offerLink": "https://s.shopee.com.br/3BACdtwAb7",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061516
+    },
+    {
+      "itemId": 23197906358,
+      "productName": "Caneta Pompom Personagens Looney Tunes Kit C/2un - Leo&Leo",
+      "priceMin": "54.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdww-m0yt6xiggnlz91",
+      "offerLink": "https://s.shopee.com.br/2gDw2yy4c2",
+      "productCatIds": [
+        100638,
+        100731,
+        101337
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828061516
+    },
+    {
+      "itemId": 22498143525,
+      "productName": "Marca-Texto C/ Pingente Fini Marshmallow -  Leoarte",
+      "priceMin": "21.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra1v-m50ivymkg4wa43",
+      "offerLink": "https://s.shopee.com.br/3Vn32WH2L9",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 17514415306,
+      "productName": "Marca Texto Lumini Ink Estojo com 6 Cores - Cis",
+      "priceMin": "44.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/9133e3bf13a714ab25ccadd08c014ade",
+      "offerLink": "https://s.shopee.com.br/115i3wHDFe",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 15097222389,
+      "productName": "Marca Texto Staedtler Textsurfer Fluorescente Verde",
+      "priceMin": "12.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvfg-lfprof0e36ha26",
+      "offerLink": "https://s.shopee.com.br/7AgLPG34tt",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 58219292416,
+      "productName": "Kit Papelaria no Estojo Zip Zap Cores com itens sortidos | Lápis, caneta, borracha, marca texto, bloco adesivo",
+      "priceMin": "37.13",
+      "priceDiscountRate": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mul15xz2720w59",
+      "offerLink": "https://s.shopee.com.br/6fk4oL4yuo",
+      "productCatIds": [
+        100638,
+        100731,
+        101342
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 23498057543,
+      "productName": "Caneta Marca Texto Destaq Mentos 3660 Compactor - 4UN",
+      "priceMin": "22.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3711jhrqa7p31",
+      "offerLink": "https://s.shopee.com.br/6q3V0e4LZr",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 23298148814,
+      "productName": "Marca Texto BIC Cores Pastéis - Kit com 4 Unidades, Ideal para Escritório e Escola",
+      "priceMin": "39.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m585ockjlsgg4a",
+      "offerLink": "https://s.shopee.com.br/7fcc0B1At2",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 18598013516,
+      "productName": "Pincel marca texto 6 cores pastel Oval",
+      "priceMin": "29.89",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3p6bw768g1kcf",
+      "offerLink": "https://s.shopee.com.br/7pw2CU0XY5",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 58222395552,
+      "productName": "PILOT Kireina Kit Marca-textos 5 Cores Direto do Japão",
+      "priceMin": "52",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82580-mvrkfp5tinerc0",
+      "offerLink": "https://s.shopee.com.br/7KzlbZ2RZ0",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 58222386286,
+      "productName": "Zebra Mildliner Kit Marca-textos 25 Cores WKT7-25C Direto do Japão",
+      "priceMin": "345",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259r-mvrawz8w97uq63",
+      "offerLink": "https://s.shopee.com.br/7VJBns1oE3",
+      "productCatIds": [
+        100638,
+        100731,
+        101341
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 58272426016,
+      "productName": "Zebra Mildliner Kit Marca-textos 40 Cores WKT7-40-CAKE Direto do Japão",
+      "priceMin": "573",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82593-mvradtbj2rrca5",
+      "offerLink": "https://s.shopee.com.br/9fNgNqtYpc",
+      "productCatIds": [
+        100638,
+        100734,
+        101380
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828066234
+    },
+    {
+      "itemId": 18801791176,
+      "productName": "Fichário Universitário Harry Potter com 48fls - Dac",
+      "priceMin": "229.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ib-mf9u2h0x80zt24",
+      "offerLink": "https://s.shopee.com.br/AUwnNOP6Xy",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 18797349902,
+      "productName": "Fichário Pequeno Enjoy Com Elástico - Dac",
+      "priceMin": "119.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reot-m2toykc567sp7f",
+      "offerLink": "https://s.shopee.com.br/AKdNB5Pjsx",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 18396982869,
+      "productName": "30 Folhas Plástica P/ Pasta Fichário Álbum Pokémon -  Dac",
+      "priceMin": "74.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdx-lh9gl6jbpp1o0a",
+      "offerLink": "https://s.shopee.com.br/9V4GBYSuZo",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 13396487893,
+      "productName": "Fichário Universitário Cristal Mickey C/192 flhs - Dac",
+      "priceMin": "209.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824iw-mfiry1cmqm18cc",
+      "offerLink": "https://s.shopee.com.br/9ph6aARdtu",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 12380766892,
+      "productName": "Fichário Universitário Stitch C/48 Folhas Dac",
+      "priceMin": "229.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824in-mfb9feytznrja1",
+      "offerLink": "https://s.shopee.com.br/9KkpzFTXun",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 21197982590,
+      "productName": "Fichário Homem Aranha Universitário Com Zíper - Dac",
+      "priceMin": "159.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfg4-m33kpuoc6yrocc",
+      "offerLink": "https://s.shopee.com.br/A00WmTR0Yr",
+      "productCatIds": [
+        100638,
+        100732,
+        101356
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 23893091677,
+      "productName": "Refil De Folhas P/ Fichário Universitário Stitch - Dac",
+      "priceMin": "38.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7repg-m2v11xxxayu9c4",
+      "offerLink": "https://s.shopee.com.br/5LEhDtim29",
+      "productCatIds": [
+        100638,
+        100734,
+        101375
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 23393645620,
+      "productName": "Refil De Folhas Para Fichário Universitário Stitch - Dac",
+      "priceMin": "38.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2h-m54u4c4bnlzrd5",
+      "offerLink": "https://s.shopee.com.br/9fNgNrSHEt",
+      "productCatIds": [
+        100638,
+        100734,
+        101375
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 19897982390,
+      "productName": "Papel De Carta Enjoy Para Fichário Universitário - Dac",
+      "priceMin": "32.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffo-m311avdcgflybd",
+      "offerLink": "https://s.shopee.com.br/60UO17gEgD",
+      "productCatIds": [
+        100638,
+        100734,
+        101375
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
+    },
+    {
+      "itemId": 19396976230,
+      "productName": "50 Folhas Plástica P/ Pasta Fichário Álbum Pokémon -  Dac",
+      "priceMin": "129.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdx-lh9gl6jbpp1o0a",
+      "offerLink": "https://s.shopee.com.br/6VQec2eKfK",
       "productCatIds": [
         100639,
-        100740,
-        0
+        100739,
+        101400
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828072288
     },
     {
-      "itemId": 58264240203,
-      "productName": "Bolsa De Óculos De Sol De Couro Squeeze Retro Pintura A Óleo Padrão PU Com Fechamento Automático Organizador De Capa Pro",
-      "priceMin": "11.98",
-      "priceDiscountRate": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mt02mxidowlh27",
-      "offerLink": "https://s.shopee.com.br/7AgLPFCDEl",
+      "itemId": 58260469185,
+      "productName": "Kit 100 Estojo Porta Escova de Dente – Capa Protetora Escova Dental Portátil, Higiene e Organização",
+      "priceMin": "77.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mo43fobjt69sb6",
+      "offerLink": "https://s.shopee.com.br/9ph6aAjaJf",
+      "productCatIds": [
+        100630,
+        100663,
+        100889
+      ],
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
+    },
+    {
+      "itemId": 23297146476,
+      "productName": "Clip Automotivo para Óculos Verde - Bobino",
+      "priceMin": "18.49",
+      "priceDiscountRate": 6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbl1-loeesle2vk2k0f",
+      "offerLink": "https://s.shopee.com.br/3qPtdwOX0m",
       "productCatIds": [
         100009,
         100030,
         100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 21499229570,
-      "productName": "Garrafa Squeeze Infantil 700ml Stitch Ideal para Escola Passeios e Atividades Externas",
-      "priceMin": "32.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-ltfo7fl7rcswee",
-      "offerLink": "https://s.shopee.com.br/60UO16GebY",
+      "itemId": 23297146474,
+      "productName": "Clip Automotivo para Óculos Rosa - Bobino",
+      "priceMin": "18.49",
+      "priceDiscountRate": 6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-loeeskbig06o98",
+      "offerLink": "https://s.shopee.com.br/2qXMS6SL2Y",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100009,
+        100030,
+        100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23993620185,
-      "productName": "SQUEEZE SLEEVE 450 ML STITCH",
-      "priceMin": "21.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-m4z1ycrmvslhd1",
-      "offerLink": "https://s.shopee.com.br/6AnoDPG1Gb",
+      "itemId": 23292649989,
+      "productName": "Estojo Case Óculos Bobino Glasses Case Vermelho com Gancho Organizador Bolsa",
+      "priceMin": "24.9",
+      "priceDiscountRate": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblk-loeeqh9u9kg1bb",
+      "offerLink": "https://s.shopee.com.br/AKdNB5hgIo",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100009,
+        100030,
+        100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23892990371,
-      "productName": "Garrafa Squeeze 500ml Patrulha Canina Skye Infantil Escolar Bico Retrátil Rosa Prática e Colorida",
-      "priceMin": "25.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-m0vmm0hbuhyv10",
-      "offerLink": "https://s.shopee.com.br/6L7EPiFNve",
+      "itemId": 23292649985,
+      "productName": "Estojo Case Óculos Bobino Glasses Case Preto com Gancho Organizador Bolsa",
+      "priceMin": "24.9",
+      "priceDiscountRate": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkl-loeeqfksqwhobe",
+      "offerLink": "https://s.shopee.com.br/AUwnNOh2xr",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100009,
+        100030,
+        100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23733481801,
-      "productName": "GARRAFA SQUEEZE 500ML KIDS DINOSSAURO AZUL",
-      "priceMin": "25.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23030-no3dcbx39vov4d",
-      "offerLink": "https://s.shopee.com.br/6VQec1Ekah",
+      "itemId": 23292649983,
+      "productName": "Estojo Case Óculos Bobino Glasses Case Branco com Gancho Organizador Bolsa",
+      "priceMin": "24.9",
+      "priceDiscountRate": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbnd-loeeqes7wpj1e1",
+      "offerLink": "https://s.shopee.com.br/5LEhDu0iRs",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100009,
+        100030,
+        100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23694048847,
-      "productName": "Garrafa Squeeze 750ml Bob Esponja Amarelo Infantil Escolar Esportiva Plástica",
-      "priceMin": "26.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-maabylou2rp246",
-      "offerLink": "https://s.shopee.com.br/5LEhDsJBxU",
+      "itemId": 23292649981,
+      "productName": "Estojo Case Óculos Bobino Glasses Case Turquesa com Gancho Organizador Bolsa",
+      "priceMin": "24.9",
+      "priceDiscountRate": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkj-loeeqe4wutls78",
+      "offerLink": "https://s.shopee.com.br/5VY7QD056v",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100009,
+        100030,
+        100153
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23397897453,
-      "productName": "SQUEEZE PET CONSTELACAO 700ML SORT RED.",
-      "priceMin": "26.99",
+      "itemId": 18498995173,
+      "productName": "Estojo Grande em PVC Cristal Warner 100 Anos - Dac",
+      "priceMin": "44.9",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-m0ubhont7fs029",
-      "offerLink": "https://s.shopee.com.br/5VY7QBIYcX",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkg-lmf373r8rq6160",
+      "offerLink": "https://s.shopee.com.br/4VfaEN3t99",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100638,
+        100732,
+        101359
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798818054548
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 58220997869,
-      "productName": "Kit Garrafa Térmica 500ml + 3 Xícaras em Aço Inoxidável  - Preto",
-      "priceMin": "49.29",
+      "itemId": 23993323408,
+      "productName": "Estojo Com Elástico Stitch Disney Para Fixar Em Caderno– DAC",
+      "priceMin": "32.9",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-825a3-mukpses009hf08",
-      "offerLink": "https://s.shopee.com.br/8fV9ByK63W",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8227r-mhm5eax2ai2t26",
+      "offerLink": "https://s.shopee.com.br/40jJdS5nA0",
       "productCatIds": [
-        100636,
-        100718,
-        101241
+        100638,
+        100732,
+        101359
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
-      "itemId": 23097295319,
-      "productName": "Copo Térmico One Piece Gelado Quente 500ml Com Tampa Abridor Garrafas Oficial Toei Animation Bebida Geek Nerd Anime",
-      "priceMin": "139.9",
+      "itemId": 23798061816,
+      "productName": "Estojo Minnie Com Zíper Trator - Dac",
+      "priceMin": "72.9",
       "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lshijq4h7ku38c",
-      "offerLink": "https://s.shopee.com.br/8poZOHJSiZ",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m3e0zq5fb9ph7c",
+      "offerLink": "https://s.shopee.com.br/5frXcVzRly",
       "productCatIds": [
-        100636,
-        100718,
-        101240
+        100638,
+        100732,
+        101359
       ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 23898780763,
-      "productName": "CINZA - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
-      "priceMin": "199.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdw1-md27a4t4foon55",
-      "offerLink": "https://s.shopee.com.br/8VBizfKjOX",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 23893657420,
-      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável - Bege",
-      "priceMin": "97.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdwt-mcnzn6tgo9hc08",
-      "offerLink": "https://s.shopee.com.br/8KsInMLMjU",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 23694288833,
-      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável- Azul Marinho",
-      "priceMin": "199.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdwp-md204y37g8jy39",
-      "offerLink": "https://s.shopee.com.br/80FSOkMdPS",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 23198687489,
-      "productName": "Jogo de Garrafa Térmica 500ML+ 3 Xícaras Aço Inoxidável -PRETO",
-      "priceMin": "199.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdvs-mbpp1hjj525885",
-      "offerLink": "https://s.shopee.com.br/8AYsb3M04V",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 21398272363,
-      "productName": "ROSA - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
-      "priceMin": "199.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdxo-md204swh1ji805",
-      "offerLink": "https://s.shopee.com.br/AKdNB2Dkfw",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 21299845729,
-      "productName": "VERDE - Jogo de Garrafa Térmica 500ML + 3 Xícaras Aço Inoxidável",
-      "priceMin": "199.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdyq-md204dbpu3lj61",
-      "offerLink": "https://s.shopee.com.br/AUwnNLD7Kz",
-      "productCatIds": [
-        100637,
-        100725,
-        101271
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798807106927
-    },
-    {
-      "itemId": 58261853793,
-      "productName": "Creatina Monohidratada matéria-prima importada 100% Pura 300g 4Action",
-      "priceMin": "99.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mo689ku0d24gc5",
-      "offerLink": "https://s.shopee.com.br/70MvCv4WIe",
-      "productCatIds": [
-        100001,
-        100002,
-        100005
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 58261076148,
-      "productName": "Kit 2x Creatina Monohidratada 100% Pura 300g Action + Camisa Dry Fit Cinza Slim Brinde",
-      "priceMin": "199.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mtabkz1m8x6o0f",
-      "offerLink": "https://s.shopee.com.br/7AgLPE3sxh",
-      "productCatIds": [
-        100001,
-        100002,
-        100005
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 23099494900,
-      "productName": "Creatina Monohidratada 100% Pura 300g Action + Camisa Dry Fit Preta Slim Brinde",
-      "priceMin": "99.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwn6y05yfcow88",
-      "offerLink": "https://s.shopee.com.br/6fk4oJ5myc",
-      "productCatIds": [
-        100001,
-        100002,
-        100005
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 22798845793,
-      "productName": "3  potes de Creatina Gumy samurai Nutrition sabor maçã verde",
-      "priceMin": "239",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdxx0h4a2y9te3",
-      "offerLink": "https://s.shopee.com.br/6q3V0c59df",
-      "productCatIds": [
-        100001,
-        100002,
-        100003
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 58200549594,
-      "productName": "kit Creatina Gummy+ vitamina C Samurai Nutrition 60 cápsulas",
-      "priceMin": "110",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgyesowbgzr9ac",
-      "offerLink": "https://s.shopee.com.br/6L7EPh73ea",
-      "productCatIds": [
-        100001,
-        100002,
-        100003
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 58264561050,
-      "productName": "5 potes Creatina Gummy  - Laboratório ghmuscle",
-      "priceMin": "459.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m1-mqx4isbzrojp4f",
-      "offerLink": "https://s.shopee.com.br/6VQec06QJd",
-      "productCatIds": [
-        100001,
-        100002,
-        100005
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
-    },
-    {
-      "itemId": 58221267465,
-      "productName": "3 Ghdrol + 1 Creatina - Ghmuscle",
-      "priceMin": "329.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-muo57t05li4hd0",
-      "offerLink": "https://s.shopee.com.br/60UO158KKY",
-      "productCatIds": [
-        100001,
-        100002,
-        100005
-      ],
-      "category": "Fitness & Saúde",
-      "lastChecked": 1798796559146
+      "category": "Papelaria & Escritório",
+      "lastChecked": 1798828076926
     },
     {
       "itemId": 21774896879,
@@ -5942,306 +6542,6 @@
       "lastChecked": 1798807126220
     },
     {
-      "itemId": 22398645456,
-      "productName": "Suporte Para Caneta Marcadora Touch 120 Canetas, Box Empilhavel com Colmeia",
-      "priceMin": "43.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfnd7bevkld5f",
-      "offerLink": "https://s.shopee.com.br/7AgLPFgwTl",
-      "productCatIds": [
-        100636,
-        100721,
-        101258
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 23493853106,
-      "productName": "Carimbo Marcador Personalizado Para Marcar Bolas De Beach Tennis Substitui Caneta",
-      "priceMin": "39.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qv5p4171xw05",
-      "offerLink": "https://s.shopee.com.br/6fk4oKiqUg",
-      "productCatIds": [
-        100638,
-        100732,
-        101353
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 23000519481,
-      "productName": "Caneta Personalizada com SEU NOME gravado à laser",
-      "priceMin": "24.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt08cq6ylbhr57",
-      "offerLink": "https://s.shopee.com.br/6q3V0diD9j",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 58215107156,
-      "productName": "Caneta Cheyenne Hawk Pen  Profissional+ Cabo",
-      "priceMin": "223.97",
-      "priceDiscountRate": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mr6hihdjmpz885",
-      "offerLink": "https://s.shopee.com.br/3g6TEouGa8",
-      "productCatIds": [
-        100630,
-        100663,
-        100890
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 15223266483,
-      "productName": "Caneta Posca Pc-5m Ponta 2,5mm Branca - Uniball",
-      "priceMin": "42.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra30-m54qznpdospk1a",
-      "offerLink": "https://s.shopee.com.br/3LTcqCvXG6",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 14074519463,
-      "productName": "Caneta Posca Pc-5M Ponta 2,5mm Kit Com 4 Cores - Uniball",
-      "priceMin": "139.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/373ff46ac97566f3ccab19736fea2746",
-      "offerLink": "https://s.shopee.com.br/3Vn32Vutv9",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 13706358579,
-      "productName": "Caneta Posca Pc-7m Ponta 4.5mm Branca - Uniball",
-      "priceMin": "49.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/7f05dacfcf06a590efcf47a4e4da53ec",
-      "offerLink": "https://s.shopee.com.br/3qPtR7tdFB",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 23597901310,
-      "productName": "Caneta Pompom Com Aplique Hello Kitty Kit C/2un - Leo&Leo",
-      "priceMin": "54.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyg-m0yt6nhh3hhdef",
-      "offerLink": "https://s.shopee.com.br/30qmRawnw4",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 23497066098,
-      "productName": "Caneta Stabilo Point 88 Fineliner - 5 Cores Neon",
-      "priceMin": "54.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbm1-ln3bq6u98s3058",
-      "offerLink": "https://s.shopee.com.br/3BACdtwAb7",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 23197906358,
-      "productName": "Caneta Pompom Personagens Looney Tunes Kit C/2un - Leo&Leo",
-      "priceMin": "54.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdww-m0yt6xiggnlz91",
-      "offerLink": "https://s.shopee.com.br/2gDw2yy4c2",
-      "productCatIds": [
-        100638,
-        100731,
-        101337
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807130762
-    },
-    {
-      "itemId": 22498143525,
-      "productName": "Marca-Texto C/ Pingente Fini Marshmallow -  Leoarte",
-      "priceMin": "21.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra1v-m50ivymkg4wa43",
-      "offerLink": "https://s.shopee.com.br/3Vn32WH2L9",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 17514415306,
-      "productName": "Marca Texto Lumini Ink Estojo com 6 Cores - Cis",
-      "priceMin": "44.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/9133e3bf13a714ab25ccadd08c014ade",
-      "offerLink": "https://s.shopee.com.br/115i3wHDFe",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 15097222389,
-      "productName": "Marca Texto Staedtler Textsurfer Fluorescente Verde",
-      "priceMin": "12.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvfg-lfprof0e36ha26",
-      "offerLink": "https://s.shopee.com.br/7AgLPG34tt",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 58219292416,
-      "productName": "Kit Papelaria no Estojo Zip Zap Cores com itens sortidos | Lápis, caneta, borracha, marca texto, bloco adesivo",
-      "priceMin": "37.13",
-      "priceDiscountRate": 38,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mul15xz2720w59",
-      "offerLink": "https://s.shopee.com.br/6fk4oL4yuo",
-      "productCatIds": [
-        100638,
-        100731,
-        101342
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 23498057543,
-      "productName": "Caneta Marca Texto Destaq Mentos 3660 Compactor - 4UN",
-      "priceMin": "22.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3711jhrqa7p31",
-      "offerLink": "https://s.shopee.com.br/6q3V0e4LZr",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 23298148814,
-      "productName": "Marca Texto BIC Cores Pastéis - Kit com 4 Unidades, Ideal para Escritório e Escola",
-      "priceMin": "39.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m585ockjlsgg4a",
-      "offerLink": "https://s.shopee.com.br/7fcc0B1At2",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 18598013516,
-      "productName": "Pincel marca texto 6 cores pastel Oval",
-      "priceMin": "29.89",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3p6bw768g1kcf",
-      "offerLink": "https://s.shopee.com.br/7pw2CU0XY5",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 58222395552,
-      "productName": "PILOT Kireina Kit Marca-textos 5 Cores Direto do Japão",
-      "priceMin": "52",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82580-mvrkfp5tinerc0",
-      "offerLink": "https://s.shopee.com.br/7KzlbZ2RZ0",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 58222386286,
-      "productName": "Zebra Mildliner Kit Marca-textos 25 Cores WKT7-25C Direto do Japão",
-      "priceMin": "345",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259r-mvrawz8w97uq63",
-      "offerLink": "https://s.shopee.com.br/7VJBns1oE3",
-      "productCatIds": [
-        100638,
-        100731,
-        101341
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
-      "itemId": 58272426016,
-      "productName": "Zebra Mildliner Kit Marca-textos 40 Cores WKT7-40-CAKE Direto do Japão",
-      "priceMin": "573",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82593-mvradtbj2rrca5",
-      "offerLink": "https://s.shopee.com.br/9fNgNqtYpc",
-      "productCatIds": [
-        100638,
-        100734,
-        101380
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807135161
-    },
-    {
       "itemId": 15288687186,
       "productName": "Prateleira Bobino Screen Shelf Vermelha para Monitor TV Suporte Organizador Ajustável Smart TV",
       "priceMin": "29.99",
@@ -6302,306 +6602,6 @@
       "lastChecked": 1798807140046
     },
     {
-      "itemId": 14046133109,
-      "productName": "Suporte notebook monitor Maxcril Ventilado Ajustável elevador home office mesinha Waleu",
-      "priceMin": "71.9",
-      "priceDiscountRate": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mnfnfcmerk028e",
-      "offerLink": "https://s.shopee.com.br/4fz0QfU7ql",
-      "productCatIds": [
-        100644,
-        101940,
-        101991
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 22194272280,
-      "productName": "SUPORTE NOTEBOOK - Base Refrigerada Ventilação Silenciosa BM-763",
-      "priceMin": "136",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134202-7rdxt-mckooojg7et3d8",
-      "offerLink": "https://s.shopee.com.br/4LMA23VOWj",
-      "productCatIds": [
-        100644,
-        101934,
-        101960
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 23698165195,
-      "productName": "Apoio De Dedo Suporte Livro Inspirado Em Senhor Do Anéis",
-      "priceMin": "15.92",
-      "priceDiscountRate": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mr8to22npgqt49",
-      "offerLink": "https://s.shopee.com.br/4B2jpkW1ri",
-      "productCatIds": [
-        100638,
-        100734,
-        101371
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 13832860945,
-      "productName": "Organizador mesa porta documentos Maxcril 3 Divisórias Triplo Office Escritório livros Waleu",
-      "priceMin": "93.9",
-      "priceDiscountRate": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mnfnfcmf9tdw59",
-      "offerLink": "https://s.shopee.com.br/40jJdRWfCh",
-      "productCatIds": [
-        100636,
-        100721,
-        101258
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 58256565936,
-      "productName": "Suporte GPU Vertical para Placa de Vídeo - Altura Regulável Branco/Preto/Vermelho",
-      "priceMin": "13.99",
-      "priceDiscountRate": 72,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mwvgsn6e445d24",
-      "offerLink": "https://s.shopee.com.br/3qPtR8XIXg",
-      "productCatIds": [
-        100644,
-        101934,
-        101960
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 22598939965,
-      "productName": "Kit 03 Suporte Multifuncional Para Celular Notebook Ergonômico Portátil Ajustável",
-      "priceMin": "29.99",
-      "priceDiscountRate": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf03ha1p9ipzdf",
-      "offerLink": "https://s.shopee.com.br/3g6TEpXvsf",
-      "productCatIds": [
-        100013,
-        100075,
-        100279
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807140046
-    },
-    {
-      "itemId": 13396487893,
-      "productName": "Fichário Universitário Cristal Mickey C/192 flhs - Dac",
-      "priceMin": "209.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824iw-mfiry1cmqm18cc",
-      "offerLink": "https://s.shopee.com.br/9ph6aARdtu",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 21197982590,
-      "productName": "Fichário Homem Aranha Universitário Com Zíper - Dac",
-      "priceMin": "159.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfg4-m33kpuoc6yrocc",
-      "offerLink": "https://s.shopee.com.br/A00WmTR0Yr",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 18801791176,
-      "productName": "Fichário Universitário Harry Potter com 48fls - Dac",
-      "priceMin": "229.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ib-mf9u2h0x80zt24",
-      "offerLink": "https://s.shopee.com.br/AUwnNOP6Xy",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 18797349902,
-      "productName": "Fichário Pequeno Enjoy Com Elástico - Dac",
-      "priceMin": "119.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reot-m2toykc567sp7f",
-      "offerLink": "https://s.shopee.com.br/AKdNB5Pjsx",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 18396982869,
-      "productName": "30 Folhas Plástica P/ Pasta Fichário Álbum Pokémon -  Dac",
-      "priceMin": "74.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdx-lh9gl6jbpp1o0a",
-      "offerLink": "https://s.shopee.com.br/9V4GBYSuZo",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 12380766892,
-      "productName": "Fichário Universitário Stitch C/48 Folhas Dac",
-      "priceMin": "229.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824in-mfb9feytznrja1",
-      "offerLink": "https://s.shopee.com.br/9KkpzFTXun",
-      "productCatIds": [
-        100638,
-        100732,
-        101356
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 23393645620,
-      "productName": "Refil De Folhas Para Fichário Universitário Stitch - Dac",
-      "priceMin": "38.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2h-m54u4c4bnlzrd5",
-      "offerLink": "https://s.shopee.com.br/9fNgNrSHEt",
-      "productCatIds": [
-        100638,
-        100734,
-        101375
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 23893091677,
-      "productName": "Refil De Folhas P/ Fichário Universitário Stitch - Dac",
-      "priceMin": "38.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7repg-m2v11xxxayu9c4",
-      "offerLink": "https://s.shopee.com.br/5LEhDtim29",
-      "productCatIds": [
-        100638,
-        100734,
-        101375
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 23096197701,
-      "productName": "80 Folhas Plástica P/ Pasta Fichário Álbum Pokémon -  Dac",
-      "priceMin": "164.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvd4-liw0rrx62bnzba",
-      "offerLink": "https://s.shopee.com.br/6AnoDQfbLE",
-      "productCatIds": [
-        100639,
-        100739,
-        101400
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 19396976230,
-      "productName": "50 Folhas Plástica P/ Pasta Fichário Álbum Pokémon -  Dac",
-      "priceMin": "129.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdx-lh9gl6jbpp1o0a",
-      "offerLink": "https://s.shopee.com.br/6VQec2eKfK",
-      "productCatIds": [
-        100639,
-        100739,
-        101400
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807144757
-    },
-    {
-      "itemId": 58260469185,
-      "productName": "Kit 100 Estojo Porta Escova de Dente – Capa Protetora Escova Dental Portátil, Higiene e Organização",
-      "priceMin": "77.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mo43fobjt69sb6",
-      "offerLink": "https://s.shopee.com.br/9ph6aAjaJf",
-      "productCatIds": [
-        100630,
-        100663,
-        100889
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807149480
-    },
-    {
-      "itemId": 23297146476,
-      "productName": "Clip Automotivo para Óculos Verde - Bobino",
-      "priceMin": "18.49",
-      "priceDiscountRate": 6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbl1-loeesle2vk2k0f",
-      "offerLink": "https://s.shopee.com.br/3qPtdwOX0m",
-      "productCatIds": [
-        100009,
-        100030,
-        100153
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807149480
-    },
-    {
-      "itemId": 23297146474,
-      "productName": "Clip Automotivo para Óculos Rosa - Bobino",
-      "priceMin": "18.49",
-      "priceDiscountRate": 6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-loeeskbig06o98",
-      "offerLink": "https://s.shopee.com.br/2qXMS6SL2Y",
-      "productCatIds": [
-        100009,
-        100030,
-        100153
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807149480
-    },
-    {
-      "itemId": 23292649989,
-      "productName": "Estojo Case Óculos Bobino Glasses Case Vermelho com Gancho Organizador Bolsa",
-      "priceMin": "24.9",
-      "priceDiscountRate": 36,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblk-loeeqh9u9kg1bb",
-      "offerLink": "https://s.shopee.com.br/AKdNB5hgIo",
-      "productCatIds": [
-        100009,
-        100030,
-        100153
-      ],
-      "category": "Papelaria & Escritório",
-      "lastChecked": 1798807149480
-    },
-    {
       "itemId": 58265539731,
       "productName": "Torre de Gato Pequena Ambipet Sustentável Arranhador Playground 95% Reciclada Resistente para Gatos Interior",
       "priceMin": "399.9",
@@ -6614,7 +6614,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 15370974681,
@@ -6629,7 +6629,7 @@
         0
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 58207445302,
@@ -6644,7 +6644,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 20797431558,
@@ -6659,7 +6659,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 23593620770,
@@ -6674,7 +6674,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 58207176626,
@@ -6689,7 +6689,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 58201064542,
@@ -6704,7 +6704,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 58200742087,
@@ -6719,7 +6719,7 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
     },
     {
       "itemId": 22993106457,
@@ -6734,7 +6734,472 @@
         100920
       ],
       "category": "Pet Shop",
-      "lastChecked": 1798818071403
+      "lastChecked": 1798828082694
+    },
+    {
+      "itemId": 20799545746,
+      "productName": "Arranhador Carpete para Gato Protetor Sofá Cama luxo",
+      "priceMin": "34.99",
+      "priceDiscountRate": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m230r1u6fqzj60",
+      "offerLink": "https://s.shopee.com.br/3g6TEqgGAa",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828082694
+    },
+    {
+      "itemId": 58265401116,
+      "productName": "Tapete para Comedouro Pet Impermeável Antiderrapante para Cachorro e Gato Proteção para Piso Sustentável",
+      "priceMin": "69.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mswxudu3zyf948",
+      "offerLink": "https://s.shopee.com.br/7VJC0ey7W9",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 58267739208,
+      "productName": "Tapete para Comedouro Pet Antiderrapante Cães e Gatos Protetor de Piso Fácil de Limpar Sustentável",
+      "priceMin": "69.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mswwlq0oibrb4d",
+      "offerLink": "https://s.shopee.com.br/5LEhQg6Mum",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 23394892435,
+      "productName": "Comedouro Pet Elevado Duplo em Madeira com Cubas Removíveis – Cães e Gatos",
+      "priceMin": "39.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260m-mlwns5qsn2f4d5",
+      "offerLink": "https://s.shopee.com.br/907znPsPTq",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 23998742205,
+      "productName": "Comedouro Pet  Grande Animais 1L Plastico Gato Cachorro Coelho Resistente com Cores",
+      "priceMin": "7.99",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm0yjclbsxc5",
+      "offerLink": "https://s.shopee.com.br/1LiYfKLb2O",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 23693096023,
+      "productName": "Comedouro Automático Galão",
+      "priceMin": "42.5",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyauligmua0518",
+      "offerLink": "https://s.shopee.com.br/AUwnNPcJWu",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 51061825963,
+      "productName": "Comedouro Redondo Inox Antiderrapante Refeições Fácil Segura Cães Gatos 18cm",
+      "priceMin": "59.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp74jkbthuyo08",
+      "offerLink": "https://s.shopee.com.br/AAJwyndaCs",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 18397521316,
+      "productName": "Tapete para Comedouro Jogo Americano Impermeável Lavável Pet",
+      "priceMin": "39.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-loh6s81yhkfda8",
+      "offerLink": "https://s.shopee.com.br/A00WmUeDXr",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 58212229478,
+      "productName": "Comedouro Elevado Pet Design Gato 13cm Facil Limpeza Duravel Alimentacao Confortavel Sortido gato cachorrro",
+      "priceMin": "23.29",
+      "priceDiscountRate": 10,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823q1-mpaqhq96ubk0c3",
+      "offerLink": "https://s.shopee.com.br/8AYsb7lCGY",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 16992913132,
+      "productName": "Bacia GIGANTE para comedouro regulável",
+      "priceMin": "25",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23020-cks4p5g39unv60",
+      "offerLink": "https://s.shopee.com.br/9ARPmxhOEm",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 8430911654,
+      "productName": "Comedouro Duplo Regulável MÉDIO",
+      "priceMin": "65.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lydwaf1lxcphf6",
+      "offerLink": "https://s.shopee.com.br/907zaei1Zl",
+      "productCatIds": [
+        100631,
+        100668,
+        100916
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828086954
+    },
+    {
+      "itemId": 22794753922,
+      "productName": "Caminha Pet Super Macia – Conforto Máximo para o Descanso do Seu Cão | Lavável e Impermeável | P/M/G",
+      "priceMin": "32.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjbyf4u5gd8mcf",
+      "offerLink": "https://s.shopee.com.br/W9RT2NBJj",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 22198150612,
+      "productName": "Cama Pet Caminha para Cachorro ou Gato",
+      "priceMin": "58.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4xsyke6akz6e9",
+      "offerLink": "https://s.shopee.com.br/gSrfLe4pd",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 18499299274,
+      "productName": "CAMA PET NUVEM COBERTA DONUT FECHADA CAMINHA COM COBERTURA PELUCIA IGLU PLUSH CASINHA  M 50 OU G 60",
+      "priceMin": "129.9",
+      "priceDiscountRate": 24,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mp31zvjuegau97",
+      "offerLink": "https://s.shopee.com.br/qmHreLudp",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 23897992186,
+      "productName": "CAMA CAMINHA COLCHONETE CACHORRO E GATO Porte Grande tamanho P ao GG",
+      "priceMin": "24.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m25lwyx2n6fa21",
+      "offerLink": "https://s.shopee.com.br/115i3xLHIs",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 23797983702,
+      "productName": "CAMINHA  CAMA PET CAMA EUROPA CACHORRO E GATO",
+      "priceMin": "48.1",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hkm35nnf024c",
+      "offerLink": "https://s.shopee.com.br/1BP8GGKdxv",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 22398136337,
+      "productName": "Cama Pet Caminha Estampada para Cachorro ou Gato Lavável",
+      "priceMin": "64.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6pik46unyuo29",
+      "offerLink": "https://s.shopee.com.br/AUwnNPl71k",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 22093552346,
+      "productName": "Caminha De Cachorro Iglu Cama Pet Toca para Cachorro e Gato Quentinha Toca Pet Confortável Pequeno Médio Grande",
+      "priceMin": "47.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjltzra13klf48",
+      "offerLink": "https://s.shopee.com.br/AKdNB6lkMj",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 58253698980,
+      "productName": "Cama Pet Toca para Cachorro e Gato Caminha De Cachorro Confortável",
+      "priceMin": "47.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjltzra14z5v92",
+      "offerLink": "https://s.shopee.com.br/AAJwynmNhi",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 18799556233,
+      "productName": "Cama Toca Iglu 2 x 1 Para Cachorro e Gato Caminha Pet Cabana",
+      "priceMin": "76.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2skmqqljq3926",
+      "offerLink": "https://s.shopee.com.br/9ph6aBneNg",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 21799550812,
+      "productName": "Cama Caminha Cachorro e Gato Europa  tamanho do 1 ao 5",
+      "priceMin": "22.98",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2v8jns43cp1dd",
+      "offerLink": "https://s.shopee.com.br/A00WmUn12h",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828091566
+    },
+    {
+      "itemId": 58254380070,
+      "productName": "Cama Para Pet Em MDF Tipo Sofá Multiuso Para Gato Cachorro PERSONALIZADO",
+      "priceMin": "90.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk44ucydds00df",
+      "offerLink": "https://s.shopee.com.br/4VfaEOPU2p",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 58267744052,
+      "productName": "Casinha para Cachorro Pequeno Ambipet Sustentável Tamanho P Resistente Reciclável 57x34x43cm",
+      "priceMin": "399.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mswwlq0ofimfb8",
+      "offerLink": "https://s.shopee.com.br/6AnoDSJ8fB",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 58265177097,
+      "productName": "Casa Pet Cachorro Pequeno Ambipet Sustentável Casinha Cão Porte P Ambiplast Reciclado Resistente Lavável 57cm",
+      "priceMin": "399.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mswxudu3j3lzc2",
+      "offerLink": "https://s.shopee.com.br/6L7EPlIVKE",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 58217739296,
+      "productName": "Cama para Cachorro e Gato Ambipet Sustentável Retangular Capa Removível Espuma Reciclada P M G",
+      "priceMin": "259.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mswwlq0obax300",
+      "offerLink": "https://s.shopee.com.br/6L7EcW2Yt4",
+      "productCatIds": [
+        100631,
+        100668,
+        100920
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 18999839661,
+      "productName": "Coleira Identifica Pets Cachorros e Gatos Fita de Seda Estampadas G M P",
+      "priceMin": "14",
+      "priceDiscountRate": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbe8pjdbhc3zff",
+      "offerLink": "https://s.shopee.com.br/9ph6mwpEmp",
+      "productCatIds": [
+        100631,
+        100668,
+        100918
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 23099246374,
+      "productName": "Saquinho Cata Caca Biodegradável Pet Ninho Refil 30 x 22 cm | 45 a 225 Saquinhos",
+      "priceMin": "16.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mukygql9h8ua61",
+      "offerLink": "https://s.shopee.com.br/80FSbZwDVY",
+      "productCatIds": [
+        100631,
+        100669,
+        100927
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 21897632868,
+      "productName": "Plaquinha LUXO DOURADA (Cachorro e Gato) - Plaquinha de identificação para PET personalizada a laser",
+      "priceMin": "49.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsbovj7knwh06e",
+      "offerLink": "https://s.shopee.com.br/8KsJ0Buwpe",
+      "productCatIds": [
+        100631,
+        100671,
+        100936
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 13884743438,
+      "productName": "Colar Medalha Personalizada Pet Frente Verso Aço Presente Gato Cachorro",
+      "priceMin": "89.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmqkv5zdusy89",
+      "offerLink": "https://s.shopee.com.br/8VBjCUuJUh",
+      "productCatIds": [
+        100631,
+        100671,
+        100936
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 23394149216,
+      "productName": "Roupa Cachorro Pet Inverno Tecido Grosso Soft Quentinho Porte Pequeno, Porte Medio e Porte Grande",
+      "priceMin": "29.9",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcaprta8pbsb1c",
+      "offerLink": "https://s.shopee.com.br/7KzlbbEhIW",
+      "productCatIds": [
+        100631,
+        100671,
+        100933
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
+    },
+    {
+      "itemId": 22793917523,
+      "productName": "Roupa Tricot Para Cachorro Inverno Quente Confortável Para Dias Frios Tecido Macio Cores Sortidas",
+      "priceMin": "37.1",
+      "priceDiscountRate": 0,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m7-mqxxt6ycqryc98",
+      "offerLink": "https://s.shopee.com.br/7VJBnuE3xZ",
+      "productCatIds": [
+        100631,
+        100671,
+        100933
+      ],
+      "category": "Pet Shop",
+      "lastChecked": 1798828095823
     },
     {
       "itemId": 23925692291,
@@ -6750,171 +7215,6 @@
       ],
       "category": "Pet Shop",
       "lastChecked": 1798818071403
-    },
-    {
-      "itemId": 22794753922,
-      "productName": "Caminha Pet Super Macia – Conforto Máximo para o Descanso do Seu Cão | Lavável e Impermeável | P/M/G",
-      "priceMin": "32.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjbyf4u5gd8mcf",
-      "offerLink": "https://s.shopee.com.br/W9RT2NBJj",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 22198150612,
-      "productName": "Cama Pet Caminha para Cachorro ou Gato",
-      "priceMin": "58.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4xsyke6akz6e9",
-      "offerLink": "https://s.shopee.com.br/gSrfLe4pd",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 18499299274,
-      "productName": "CAMA PET NUVEM COBERTA DONUT FECHADA CAMINHA COM COBERTURA PELUCIA IGLU PLUSH CASINHA  M 50 OU G 60",
-      "priceMin": "129.9",
-      "priceDiscountRate": 24,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mp31zvjuegau97",
-      "offerLink": "https://s.shopee.com.br/qmHreLudp",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 23897992186,
-      "productName": "CAMA CAMINHA COLCHONETE CACHORRO E GATO Porte Grande tamanho P ao GG",
-      "priceMin": "24.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m25lwyx2n6fa21",
-      "offerLink": "https://s.shopee.com.br/115i3xLHIs",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 23797983702,
-      "productName": "CAMINHA  CAMA PET CAMA EUROPA CACHORRO E GATO",
-      "priceMin": "48.1",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hkm35nnf024c",
-      "offerLink": "https://s.shopee.com.br/1BP8GGKdxv",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 22398136337,
-      "productName": "Cama Pet Caminha Estampada para Cachorro ou Gato Lavável",
-      "priceMin": "64.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6pik46unyuo29",
-      "offerLink": "https://s.shopee.com.br/AUwnNPl71k",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 22093552346,
-      "productName": "Caminha De Cachorro Iglu Cama Pet Toca para Cachorro e Gato Quentinha Toca Pet Confortável Pequeno Médio Grande",
-      "priceMin": "47.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjltzra13klf48",
-      "offerLink": "https://s.shopee.com.br/AKdNB6lkMj",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 58253698980,
-      "productName": "Cama Pet Toca para Cachorro e Gato Caminha De Cachorro Confortável",
-      "priceMin": "47.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjltzra14z5v92",
-      "offerLink": "https://s.shopee.com.br/AAJwynmNhi",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 18799556233,
-      "productName": "Cama Toca Iglu 2 x 1 Para Cachorro e Gato Caminha Pet Cabana",
-      "priceMin": "76.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2skmqqljq3926",
-      "offerLink": "https://s.shopee.com.br/9ph6aBneNg",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 21799550812,
-      "productName": "Cama Caminha Cachorro e Gato Europa  tamanho do 1 ao 5",
-      "priceMin": "22.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2v8jns43cp1dd",
-      "offerLink": "https://s.shopee.com.br/A00WmUn12h",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818077070
-    },
-    {
-      "itemId": 58254380070,
-      "productName": "Cama Para Pet Em MDF Tipo Sofá Multiuso Para Gato Cachorro PERSONALIZADO",
-      "priceMin": "90.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk44ucydds00df",
-      "offerLink": "https://s.shopee.com.br/4VfaEOPU2p",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818083307
     },
     {
       "itemId": 21299673093,
@@ -6962,21 +7262,6 @@
       "lastChecked": 1798818083307
     },
     {
-      "itemId": 58265401116,
-      "productName": "Tapete para Comedouro Pet Impermeável Antiderrapante para Cachorro e Gato Proteção para Piso Sustentável",
-      "priceMin": "69.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mswxudu3zyf948",
-      "offerLink": "https://s.shopee.com.br/7VJC0ey7W9",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818083307
-    },
-    {
       "itemId": 58267747440,
       "productName": "Torre para Gatos Ambipet Sustentável Pequena 62,2cm para Brincar Descansar e Observar Reciclável",
       "priceMin": "399.9",
@@ -6998,21 +7283,6 @@
       "priceDiscountRate": 0,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mswwlq0ol4w747",
       "offerLink": "https://s.shopee.com.br/7pw2PGwqqF",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798818083307
-    },
-    {
-      "itemId": 58267739208,
-      "productName": "Tapete para Comedouro Pet Antiderrapante Cães e Gatos Protetor de Piso Fácil de Limpar Sustentável",
-      "priceMin": "69.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mswwlq0oibrb4d",
-      "offerLink": "https://s.shopee.com.br/5LEhQg6Mum",
       "productCatIds": [
         100631,
         100668,
@@ -7052,126 +7322,6 @@
       "lastChecked": 1798818083307
     },
     {
-      "itemId": 23394892435,
-      "productName": "Comedouro Pet Elevado Duplo em Madeira com Cubas Removíveis – Cães e Gatos",
-      "priceMin": "39.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260m-mlwns5qsn2f4d5",
-      "offerLink": "https://s.shopee.com.br/907znPsPTq",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 23998742205,
-      "productName": "Comedouro Pet  Grande Animais 1L Plastico Gato Cachorro Coelho Resistente com Cores",
-      "priceMin": "7.99",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm0yjclbsxc5",
-      "offerLink": "https://s.shopee.com.br/1LiYfKLb2O",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 23693096023,
-      "productName": "Comedouro Automático Galão",
-      "priceMin": "42.5",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyauligmua0518",
-      "offerLink": "https://s.shopee.com.br/AUwnNPcJWu",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 51061825963,
-      "productName": "Comedouro Redondo Inox Antiderrapante Refeições Fácil Segura Cães Gatos 18cm",
-      "priceMin": "59.98",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp74jkbthuyo08",
-      "offerLink": "https://s.shopee.com.br/AAJwyndaCs",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 18397521316,
-      "productName": "Tapete para Comedouro Jogo Americano Impermeável Lavável Pet",
-      "priceMin": "39.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-loh6s81yhkfda8",
-      "offerLink": "https://s.shopee.com.br/A00WmUeDXr",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 58212229478,
-      "productName": "Comedouro Elevado Pet Design Gato 13cm Facil Limpeza Duravel Alimentacao Confortavel Sortido gato cachorrro",
-      "priceMin": "23.29",
-      "priceDiscountRate": 10,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823q1-mpaqhq96ubk0c3",
-      "offerLink": "https://s.shopee.com.br/8AYsb7lCGY",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 16992913132,
-      "productName": "Bacia GIGANTE para comedouro regulável",
-      "priceMin": "25",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23020-cks4p5g39unv60",
-      "offerLink": "https://s.shopee.com.br/9ARPmxhOEm",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
-      "itemId": 8430911654,
-      "productName": "Comedouro Duplo Regulável MÉDIO",
-      "priceMin": "65.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lydwaf1lxcphf6",
-      "offerLink": "https://s.shopee.com.br/907zaei1Zl",
-      "productCatIds": [
-        100631,
-        100668,
-        100916
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807160151
-    },
-    {
       "itemId": 22599659704,
       "productName": "Casa de Gato Ambipet Sustentável Casinha Toca Pet Nicho Ambiplast Reciclado Resistente Lavável 47cm",
       "priceMin": "327.9",
@@ -7185,36 +7335,6 @@
       ],
       "category": "Pet Shop",
       "lastChecked": 1798807170647
-    },
-    {
-      "itemId": 58217739296,
-      "productName": "Cama para Cachorro e Gato Ambipet Sustentável Retangular Capa Removível Espuma Reciclada P M G",
-      "priceMin": "259.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mswwlq0obax300",
-      "offerLink": "https://s.shopee.com.br/6L7EcW2Yt4",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798807170647
-    },
-    {
-      "itemId": 18999839661,
-      "productName": "Coleira Identifica Pets Cachorros e Gatos Fita de Seda Estampadas G M P",
-      "priceMin": "14",
-      "priceDiscountRate": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbe8pjdbhc3zff",
-      "offerLink": "https://s.shopee.com.br/9ph6mwpEmp",
-      "productCatIds": [
-        100631,
-        100668,
-        100918
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796596123
     },
     {
       "itemId": 22793529442,
@@ -7305,126 +7425,6 @@
       ],
       "category": "Pet Shop",
       "lastChecked": 1798796596123
-    },
-    {
-      "itemId": 23494305181,
-      "productName": "coleira para cachorro + plaquinha de identificação pet reforçada com trava  ajustável",
-      "priceMin": "35",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-muuv4tcoogzla0",
-      "offerLink": "https://s.shopee.com.br/3LTcqEPzx2",
-      "productCatIds": [
-        100631,
-        100668,
-        100918
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796596123
-    },
-    {
-      "itemId": 23998706677,
-      "productName": "coleira para cachorro + plaquinha de identificação pet ajustável e regulável com fecho resistente",
-      "priceMin": "22.02",
-      "priceDiscountRate": 37,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-muv9i57104jme1",
-      "offerLink": "https://s.shopee.com.br/3Vn32XPMc5",
-      "productCatIds": [
-        100631,
-        100668,
-        100918
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796596123
-    },
-    {
-      "itemId": 22193921882,
-      "productName": "Coleira para Cachorro Ajustável Resistente Estilosa Pet Pequeno médio e grande porte",
-      "priceMin": "20.26",
-      "priceDiscountRate": 66,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjtzjkat1xc669",
-      "offerLink": "https://s.shopee.com.br/3g6TEqOjH8",
-      "productCatIds": [
-        100631,
-        100668,
-        100918
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796596123
-    },
-    {
-      "itemId": 58204501373,
-      "productName": "Brinquedo Arranhador Gato Tunel Carpete Duplo Protetor Rampa Premium",
-      "priceMin": "54.99",
-      "priceDiscountRate": 45,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mmt2p5c8owsgce",
-      "offerLink": "https://s.shopee.com.br/6q3V0fUCkA",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796599150
-    },
-    {
-      "itemId": 58267744052,
-      "productName": "Casinha para Cachorro Pequeno Ambipet Sustentável Tamanho P Resistente Reciclável 57x34x43cm",
-      "priceMin": "399.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mswwlq0ofimfb8",
-      "offerLink": "https://s.shopee.com.br/6AnoDSJ8fB",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796612341
-    },
-    {
-      "itemId": 58265177097,
-      "productName": "Casa Pet Cachorro Pequeno Ambipet Sustentável Casinha Cão Porte P Ambiplast Reciclado Resistente Lavável 57cm",
-      "priceMin": "399.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mswxudu3j3lzc2",
-      "offerLink": "https://s.shopee.com.br/6L7EPlIVKE",
-      "productCatIds": [
-        100631,
-        100668,
-        100920
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796612341
-    },
-    {
-      "itemId": 23099246374,
-      "productName": "Saquinho Cata Caca Biodegradável Pet Ninho Refil 30 x 22 cm | 45 a 225 Saquinhos",
-      "priceMin": "16.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mukygql9h8ua61",
-      "offerLink": "https://s.shopee.com.br/80FSbZwDVY",
-      "productCatIds": [
-        100631,
-        100669,
-        100927
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796612341
-    },
-    {
-      "itemId": 21897632868,
-      "productName": "Plaquinha LUXO DOURADA (Cachorro e Gato) - Plaquinha de identificação para PET personalizada a laser",
-      "priceMin": "49.9",
-      "priceDiscountRate": 0,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsbovj7knwh06e",
-      "offerLink": "https://s.shopee.com.br/8KsJ0Buwpe",
-      "productCatIds": [
-        100631,
-        100671,
-        100936
-      ],
-      "category": "Pet Shop",
-      "lastChecked": 1798796612341
     },
     {
       "itemId": 58254152431,
